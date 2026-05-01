@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afar Culture - Traditions, Customs & Heritage</title>
+    <meta name="description" content="Explore the rich cultural traditions of the Afar people, including social structure, traditional attire, ceremonies, and oral traditions">
+    <link rel="icon" href="../assets/images/favicon.png" type="image/x-icon">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/afar-book.css">
+    
+    <style>
+        :root {
+            --primary-blue: #1a3a5c;
+            --secondary-blue: #2c5f7c;
+            --accent-gold: #ffd700;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f9fa;
+        }
+        
+        /* Navigation */
+        .navbar {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            padding: 15px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand img {
+            height: 50px;
+        }
+        
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: var(--accent-gold) !important;
+        }
+        
+        .language-selector {
+            display: flex;
+            gap: 10px;
+            margin-left: 20px;
+        }
+        
+        .lang-btn {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .lang-btn:hover, .lang-btn.active {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+        
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(rgba(26,58,92,0.85), rgba(44,95,124,0.9)), url('https://images.unsplash.com/photo-1590073242678-70ee3fc28f8a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        /* Content Sections */
+        .culture-section {
+            padding: 80px 0;
+        }
+        
+        .culture-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            height: 100%;
+            transition: all 0.3s ease;
+            border-bottom: 4px solid var(--secondary-blue);
+        }
+        
+        .culture-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(26,58,92,0.15);
+        }
+        
+        .culture-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .culture-icon i {
+            font-size: 30px;
+            color: var(--accent-gold);
+        }
+        
+        .culture-card h3 {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .culture-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        /* Tradition Timeline */
+        .timeline {
+            position: relative;
+            padding: 40px 0;
+        }
+        
+        .timeline-item {
+            display: flex;
+            margin-bottom: 40px;
+        }
+        
+        .timeline-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-gold);
+            font-size: 24px;
+            margin-right: 30px;
+            flex-shrink: 0;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            flex-grow: 1;
+        }
+        
+        .timeline-content h4 {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        /* Image Gallery */
+        .culture-gallery {
+            margin-top: 30px;
+        }
+        
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Footer */
+        .footer {
+            background: #0f2640;
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer h5 {
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent-gold);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: #aaa;
+        }
+        
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-blue);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 99;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .timeline-item {
+                flex-direction: column;
+            }
+            
+            .timeline-icon {
+                margin-bottom: 15px;
+            }
+        }
+
+        /* Image Card Styling */
+.culture-card-image {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.culture-card-image:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(26, 58, 92, 0.15);
+}
+
+.culture-card-image .card-img {
+    height: 200px;
+    overflow: hidden;
+}
+
+.culture-card-image .card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.culture-card-image:hover .card-img img {
+    transform: scale(1.1);
+}
+
+.culture-card-image .card-content {
+    padding: 25px 20px 20px;
+}
+
+.culture-card-image h3 {
+    color: var(--primary-blue);
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.culture-card-image p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Read More Button */
+.btn-read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--primary-blue);
+    border: 2px solid var(--primary-blue);
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-read-more:hover {
+    background: var(--primary-blue);
+    color: white;
+}
+
+.btn-read-more i {
+    transition: transform 0.3s ease;
+}
+
+.btn-read-more:hover i {
+    transform: translateX(5px);
+}
+
+/* Modal Popup Styling */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 9999;
+    overflow-y: auto;
+    padding: 20px;
+    backdrop-filter: blur(5px);
+}
+
+.modal-container {
+    background: white;
+    border-radius: 20px;
+    max-width: 800px;
+    margin: 50px auto;
+    position: relative;
+    animation: modalSlideIn 0.4s ease;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.modal-close:hover {
+    background: var(--accent-gold);
+    color: var(--primary-blue);
+    transform: rotate(90deg);
+}
+
+.modal-header {
+    padding: 0;
+}
+
+.modal-header img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-body h2 {
+    color: var(--primary-blue);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.modal-body h4 {
+    color: var(--primary-blue);
+    font-weight: 600;
+    margin: 20px 0 10px;
+}
+
+.modal-body p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.modal-body ul {
+    color: #666;
+    line-height: 1.8;
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.modal-body li {
+    margin-bottom: 8px;
+}
+
+/* Hide all modal content by default */
+.modal-content {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .modal-container {
+        margin: 20px auto;
+    }
+    
+    .modal-body {
+        padding: 20px;
+    }
+}
+    </style>
+   
+
+<script>
+// Modal Functions
+function openModal(modalId) {
+    document.getElementById('modalOverlay').style.display = 'block';
+    document.getElementById('modal-' + modalId).style.display = 'block';
+    document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+    document.getElementById('modalOverlay').style.display = 'none';
+    document.querySelectorAll('.modal-content').forEach(content => {
+        content.style.display = 'none';
+    });
+    document.body.style.overflow = 'auto';
+}
+
+// Close with Escape key
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeModal();
+    }
+});
+</script>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="canonical" href="https://YOUR-DOMAIN.com/am/culture.html">
+    <meta property="og:title" content="Afar Culture - Traditions, Customs &amp; Heritage">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://YOUR-DOMAIN.com/assets/images/culture/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 50'%3E%3Crect width='150' height='50' rx='5' fill='%23ffd700'/%3E%3Ctext x='75' y='30' font-family='Arial' font-size='14' fill='%231a3a5c' text-anchor='middle' font-weight='bold'%3EAfar Culture%3C/text%3E%3C/svg%3E" alt="Afar Culture" loading="lazy" decoding="async">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                 <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">መነሻ ገጽ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="culture.html">ባህላዊ ዕሴቶች</a></li>
+                    <li class="nav-item"><a class="nav-link" href="customs.html">ባህላዊ ህግ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">ፎቶ ጋላሪ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">ይጻፉልን</a></li>
+                </ul>
+                <div class="language-selector">
+                    <a href="../afar/culture.html" class="lang-btn">Afar</a>
+                    <a href="../am/culture.html" class="lang-btn">አማርኛ</a>
+                    <a href="../en/index.html" class="lang-btn active">English</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Amharic Culture Digital Book Reader -->
+    <section class="ac-book-launch-section am-book-launch" id="preview">
+        <div class="container">
+            <div class="preview-card am-preview-card" data-aos="fade-up">
+                <div class="doc-meta">
+                    <span>📄 የአፋር ባህላዊ ዕሴቶች</span>
+                    <span>📚 የባህል ማህደር</span>
+                </div>
+                <h2 class="book-category">Culture</h2>
+                <img class="book-cover" src="../assets/images/culture/laale.png" alt="የአፋር ባህላዊ እሴቶች" loading="lazy" decoding="async">
+                <p class="eyebrow">የአፋር ባህላዊ እሴቶች</p>
+                <h2>የአፋር ባህላዊ እሴቶች</h2>
+                <p>የአፋር ባህል፣ ዘፈንና ጭፈራ፣ ባህላዊ አልባሳት፣ የእጅ ጥበብ ውጤቶች እና ተረትና ምሳሌያዊ አነጋገሮችን የሚያቀርብ የአማርኛ ዲጂታል ሰነድ።</p>
+                <div class="hero-actions" style="justify-content:flex-start;">
+                    <button class="primary-btn small" id="openReader" type="button">መጽሐፉን ክፈት</button>
+                    <button class="ghost-btn" id="scrollPreview" type="button">የመጽሐፉ መግቢያ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="reader-modal" id="readerModal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="reader-shell">
+        <aside class="sidebar" id="sidebar">
+          <div class="sidebar-header">
+            <h2>የመጽሐፉ ክፍሎች</h2>
+            <button class="icon-btn" id="closeSidebar" type="button" title="Close navigation">×</button>
+          </div>
+          <div class="search-box">
+            <input type="search" id="searchInput" placeholder="በመጽሐፉ ውስጥ ፈልግ...">
+            <span id="resultCount">0</span>
+          </div>
+          <nav class="toc-nav">
+            <a href="#am-sec-1" class="toc-link" data-target="am-sec-1">የአፋር ባህላዊ እሴቶች</a>
+<a href="#am-sec-2" class="toc-link" data-target="am-sec-2">ክፍል-አንድ</a>
+<a href="#am-sec-3" class="toc-link" data-target="am-sec-3">ክፍል -ሁለት</a>
+<a href="#am-sec-4" class="toc-link" data-target="am-sec-4">ክፍል ሶስት</a>
+<a href="#am-sec-5" class="toc-link" data-target="am-sec-5">ክፍል -አራት</a>
+          </nav>
+        </aside>
+
+        <article class="reader-panel">
+          <header class="reader-toolbar">
+            <button class="icon-btn menu-btn" id="openSidebar" type="button" title="Open navigation">☰</button>
+            <div class="reader-title">
+              <h2>የአፋር ባህላዊ እሴቶች</h2>
+              <p>Amharic digital book reading mode</p>
+            </div>
+            <div class="toolbar-actions">
+              <button class="tool-btn" id="decreaseFont" type="button">A−</button>
+              <button class="tool-btn" id="increaseFont" type="button">A+</button>
+              <button class="tool-btn" id="themeToggle" type="button">Dark</button>
+              <button class="icon-btn close-reader" id="closeReader" type="button" title="Close book">ዝጋ</button>
+            </div>
+          </header>
+          <div class="progress-track"><span id="readingProgress"></span></div>
+          <div class="book-pages amharic-book-pages" id="bookPages" tabindex="0">
+            <section id="am-sec-1" class="book-section amharic-book-section">
+<h1>የአፋር ባህላዊ እሴቶች</h1>
+<p>አፋር በማበራዊ አኗኗሩ አኩሪ የሆነ ባህል ወግና የራሱ የሆነ ስርዓት ሲኖረው ከዘመን ሲወርድና ሲዋረድ ሳይበረዝና ሳይከለስ መሰረቱን ሳይለቅ ቱባነቱን /ኦርጅናልነቱን/እንደያዘ ያለ ነው፡፡በብዙ ዘርፍ እራሱን ከሚገልጽባቸው ሰፊ ባህሉ ለዛና ውበቱን የተላበሰ ጨዋታውን ዘፈንና ጭፈራውን እንዲሁም ከማንም ከምንም ጋር ያልተቀያጠ የራሱን አእምሮና እጅ የጥበብ አሻራ የሚመሰክር ባህላዊ የወግ እቃዎችን በመጠኑም ቢሆን እንደሚከተለው ለማስተዋወቅ እንሞክራለን፡፡</p>
+<p>ከዚህ በታች የሚናቀርባቸው የአፋር ባህላዊ እሴቶች በአስር ክፍል የተመደቡ ሲሆን በክፍል-አንድ ባህላዊ ህግ፤በክፍል-ሁለት ባህላዊ ጭፋራዎችና ጨዋታዎች፤</p>
+</section>
+<section id="am-sec-2" class="book-section amharic-book-section">
+<h1>ክፍል-አንድ</h1>
+<h2>ባህላዊ ዘፈንና ጭፈራው</h2>
+<p>የአፋር ባህላዊ አጨ ዋወት ዘፈንና ጭ ፈራው አይነቱ የበዛና የሰፋ ቢሆንም በዋነኛነት የሚ ታወ ቁት በሰርግ፤በሃይማ ኖገታዊና ማህበራዊ በአላት እድ ሜና ጾታ ን በመ ለየት እንዲሁም ሁሉም በጋራ ተሳት ፎ የሚ ያደርጉበት አንኳር የአጨ ዋወት ስልት መ ታወቂያዎች እንደሚ ከተለው ይገልጻሉ፡፡</p>
+<p>1. ሆራ፡- ከድሮ ጀም ሮ የመ ታ ባህላዊ ዘፋን ነው ፡፡ ጨ ዋታ ዉ የሚ ጨ ወቱ ወንዶች ብዛታቸው ከስድስት ማ ነስ የለባቸው ም፡፡መ ጀመ ርያ ጨ ዋታ ዉን የመ ጀሚ ረው ከወንድ ነው ፡፡ አጨ ወወቱም፡-ጊሌ በቀኝ እጅ ይያዛል፤ከዚያ እግር መ ንሳት ይ ጀም ራ ል፤የሁ ሉ ም እግር በእኩል አነሳስ አለው ፡፡ እግር በጉልበት ላይ በመታጠፍ እስካ መ ቀመ ጫ ይነሳል፡፡ጨ ዋታው ወደ ጦርነት ሲኬድ ፤ በኢድ ፤በሰርግ ወዘተ ጊዜ ይጨ ዋሩታል፡፡</p>
+<h3>ሆራ</h3>
+<p>2. ሰደአ፡- የሚ ባለው ደግሞ ሁ ሉንም ጾታ ዎች የሚ ያሳት ፉ ቢሆንም ል ጃገረዶች    ብ ቻቸው ን የሚ ጨ ፍሩበት እንዲሁም ለአካለ መ ጠ ን የደረሱና ከዚ ያም በላይ የሆኑ ግን ከጾታ ተቃራ ኒያቸው ጋር አብረው መ ጫወ ት የሚ ችሉበት የጨ ዋታ አይነት ነው ፡፡</p>
+<h3>ሰዳእ</h3>
+<p>3. ትርትራ፡ - የሚባለው    ለጦርነት    ሲሄዱና    ድል    አድርገው    ሲመለሱ    የጀግንነት    ስሜት    የሚገልጹበት    አንድ    ፉከራና    ቀረርቶ    ዓይነት አጨዋወት ሲሆን አብዛኛው በጎሳ ጎሳዎች በእድሜ በሰል ብለው በሚገኙ ሰዎች ዘንድ ይታወቃል፡፡</p>
+<h3>ትርትራ</h3>
+<p>4. ላሌ፡ - በመባል የሚታወቀው    ጨዋታ በየትኛውም    የበዓል ጊዜ የሚዘፈንና በተቀባባይ አቀንቃኝ /ዘፋኝ / እድሜ ሳይለይ ወንዶች ብቻ የሚጨፍሩበት በድምጽ በጭብጨባና በእግር ዝላይ እንቅስቃሴ ይታጀባል፡፡</p>
+<h3>ላሌ</h3>
+<p>5. ኬኬ ፡- በመባል    የሚታወቀው    ጨዋታ    በየትኛውም    የበዓል ጊዜ የሚዘፈንና    በተቀባባይ    አቀንቃኝ    /ዘፋኝ / እድሜ    ሳይለይ    ወንዶች ከሴቶች ጋር    የሚጨፍሩበት በድምጽ በጭብጨባና በእግር ዝላይ እንቅስቃሴ የታጀበ የጨዋታ አይነት ነው፡፡</p>
+<h3>ኬኬ</h3>
+<p>6. መላቦ  ጨዋታ ወንዶችን የሚያሳትፉ ሳይሆን ሴቶች ብቻቸውን በመሆን አብዛኛውን ጊዜ በሰርግና በኢድ በአል ጊዜ በተቀባባይ አቀንቃኝ እና በሁለት ረድፍ ተሰልፈው ጊሌ /ሰይፍ / በመያዝ እንደቦታው ስፋትና ጥበት የመዞር እንቅስቃሴ እያደረጉ የሚጫወቱበት የጨዋታ አይነት  ነው፡፡</p>
+<h3>መላቦ</h3>
+<p>ከዚህ በላይ የተጠቀሱት አበይት የብሄረሰቡ ባህላዊ የዘፈንና የጭፍራ ዓይነቶች በመጠኑም በሆነ ለማስተዋወቅ እንጂ በእያንዳንዱ ዘርፍ በተለያዩ መጠሪያ የሚጠቀሱ አያሌ የአጨዋወት ስልቶች መኖራቸውን ለማስገንዘብ እንወዳለን፡፡</p>
+<p>6. ኮዕሶ፤-    ከተለያዩ    ጎሳዎች    በተውጣጡ        በሁለት    ተቃራኒ            ቡድኖች        መካካል    የሚካሄድና ጉልበትንና    ትንፋሽን    የሚፋታትን    ሲሆን        በተጨማሪም    ፈጣን    ሯጭ            መሆን        የሚፋልግ እድሜያቸው    ከ 18-27 የሚገኙ        ወጣት        ወንዶች    የሚጨወቱት    የጨዋታ    አይነት    ነው፡፡            የጨዋታ ግዜ    በበአል            ቃናት፤በስርግ፤        በመኸር    ወቅት        ወዘተ    ነው፡፡        መጨረሻ        የእለቱን  ጨዋታና ውድድር በመከታተል የሀገር ሽማግሌዎች አሸናፊውን ቡድን በመለየት ውጤቱን የበስራሉ፡፡</p>
+<p>ባህላዊ    የኮዕሶ ጨዋታ 1</p>
+</section>
+<section id="am-sec-3" class="book-section amharic-book-section">
+<h1>ክፍል -ሁለት</h1>
+<h2>የአፋር ባህላዊ አልባሳትና ጌጣ ጌጦች</h2>
+<p>የአፋር ህዝብ የራሱ የሆኔ ባህላዊ አልባሳትና ጌጣጌጦች ያሉት ሲሆን ከወረቅ፤ ከብር፤ ከነሀስ፤ ከመዳብ ፤ከዛጎልና ከስንድድ ጌጣጌጦችን በመስራት ራሱን ያስውባል፡፡ እነዚህ ጌጣጌጥ በራስ ፣በጆሮ ፣በጣት ፣በክንድ በእግር ላይ ያደርጋሉ፡፡</p>
+<h3>ሀ.ባህላዊ አልባሳት</h3>
+<p>-ኡቡኬ፤- የሴት ልብስ ሲሆን ከወገብ በታች እንደ ጉርድ የሚታጠቁት ልብስ አይነት ሲሆን ዝርግ ነው</p>
+<p>-መስነፋ፤-የወንድ ልብስ ሲሆን እንደ ሽርጥ የሚታጠቁት ዝርግና ነጭ ከለር ያለው የልብስ አይነት ነው</p>
+<p>-ረራይቶ፤-የወንድ ልብስ ሲሆን በትካሻ ላይ የሚደረግ ነጠላ ልብስ ነው ለ.ጌጣጌጦች</p>
+<p>ፌራንቶ፡-/ferranto/:- ቀለበት የእጅ ጌጥ</p>
+<p>አልቦ፡- የሴቶች የእግር ጌጥ</p>
+<p>በጊ አሩሙ፡- ከቆዳ የተሠራ ሴቶች በወገብ ላይ የሚታጠቁት ቀበቶ ነው፡፤ ሀሌይታ፡- የሴቶች መቀነት ነው</p>
+<p>አግቢ ከቤላ፡- የሴቶች ጫማ ኪርዶ ፡- የሴቶች አግር ጌጥ</p>
+<p>ሀረይ ቢርታ ፡- የወንዶች የእጅ ጌጥ ሶኮይታ፡- የወንዶች የእጅ ጌጥ › ሃራይ ረጋድ ፡- የህፃናት የእጅ ጌጥ</p>
+<p>ሶፎኑ ፡- የህፃናት አንገት ጌጥ፤ከቆዳ የተሠራ ሆኖ ጫፎቹ በስንድድ ያተዋበ ነው፡፡</p>
+<p>ከላይ ከተጠቀሱት በተጨማሪ ወንዶች ጊሌ ፣ጩቤ በመታጠቅ ጠመንጃ ና ዱላ በመያዝ ራሣቸውን ያሰውባሉ ፀጉራቸውን ወንዶች ለማስወብ የሚጠቀሙት ከእንጨት የተሠራች ለስላሣ ቀጭን ማበጠሪያነች እርሷም ፊሌይና ትባላለች ወንዶች ለውበት ያስጌጡት ፀጉራቸው እንዳይበላሽ እንዳይተጣጠፍ ፀጉሩ የያዘው ቅባት እንደታበሳ ከእንጨት የተሠራ ትራስ ብርኩማ /ፊዴና ይጠቀማሉ ፡፡</p>
+</section>
+<section id="am-sec-4" class="book-section amharic-book-section">
+<h1>ክፍል ሶስት</h1>
+<h2>ባህላዊ የእደ ጥበብ ውጤቶች</h2>
+<p>የአፋር ሴቶች በእጃቸው ከተለያዩ ነገሮች ከቆዳ፣ከኡንጋ የተለያዩ የቤት ውስጥ መገልገያ ቁሳቁሶችን ይሰራሉ፣ ኡንጋን /ዘምባባን/ የተለያዩ ቀለማት በመንከር፣በማቅለም ለስፌት ያዘጋጁታል፣ መገልገያ ቁሳቁሶች ወብና ያማሩ እንዲሆኑ/ ማድረግ ኡንጋ/ ከማማቅለማቸውም ሌላ የቆዳ ነት/ለስላሳ ቆዳ/ የተለያዩ መልክ ያላቸው ስንድዶችና ዛጎሎችን በመጠቀም ያጌጡና ማራኪ ያደረጓቸውል፡፤</p>
+<p>ሙዴይና እና መካሮ የተባሉ መስፊያዎችን ለማያያዥነት ይጠቀማሉ እንጅ ሁሉም የስፌት እቃዎች ሲዘጋጁ በእጅ እንጂ ሌላ መሳሪያ አይጠቀሙም</p>
+<p>፣የአሠራራቸው ትውፈታዊ የእደ ጥበብ እውቀትና ክህሎት ሲወርድ ሲዋረድ ቤተሰብ ቤተሰብን /እናት ልጇን/በማስተማር የመጣ የእወቀት ጥበብ ነው፡፡</p>
+<p>በአሁኑ ጊዜ ይህ ባህላዊ የእደ ጥበብ የእወቀትና ክህሎት ዘርፍ ሴቶች በማህር እየተደራጁ በተለያዩ ከተሞች ምርታቸውን እያቀረቡ ነው፡</p>
+<p>፤በመሆኑም የአፋር ብህረሰብ የሚ ጠቀሙ ባቸው ዋና ዋና ባህላዊ የወግ እቃዎችን አይነታቸው እንደየ አገልግሎታ ቸው ከዚህ በታች እናስተዋው ቃለን፡፡</p>
+<p>1.ለምንጣፍና ምኝታ የሚያገለግል ቁሳቁሶች</p>
+<p>ወሉ /wallu/- ለመኝታ ወይንም ለምንጣፍ የሚገልግል ከከብት ቆዳ የተሰራ ነው፡፡ ሰላት ፊዶ፤- ከኡንጋ ለመስገጃ አገልግሎት የተሠራ</p>
+<p>ዲቦራ ፡- ከኡንጋ የተሰራ ለግመል መጫኛ የሚያገልግል ግመሉ በሚጫንበት ወቅት ወገቡን ጭነቱ እንዳልጠው መከላከያ መደልድል /ዳውላ/ነው፡፡</p>
+<p>ፊዲማ ፡- አገልግ ሎቱ ለመ ሬት ምንጣፍ የሚ ው ል ሲ ሆን የሚ ሰራውም ከሰሌን /ኡንጋ/ ነው ፡፡ ሰሌኑ ቀለም ሳይነከርና እንዲሁም ቀለም ተነክሮ ለምንጣፍ ው በት ሊሰጥ በሚ ችል መ ልኩ የተለያዩ ቅርጽ በማ ው ጣ ት ይሰራል፡፡</p>
+<p>ፊዲማ (ም ንጣፍ)</p>
+<p>2.የአፋር የወተት ዕቃዎች</p>
+<p>አፋር ብሄረሰብ የወተት መጠቀሚያ /ማለቢያና መጠጫ/ እቃዎች የተሠሩት ከእንጨት ፣ከኡንጋ ስፌት ከቆዳ ሲሆን ውበት እንዲኖራቸው ያማሩና ያሸበረቁ ለማድረግ ለፋ ቆዳ/ነት ቀለም/ ያልተነከረ የተለያዩ መልክ ያላቸው ስንድዶችና ዛጎሎች ይጠቀማሉ፡፡</p>
+<p>ሀ. አይኒ ፤ለከብ ቶች ማ ለቢያ የሚ ጠቀሙ በት - ለ. አሙ ር ለግመ ል ማ ለቢያ የሚ ጠ ቀሙ በት</p>
+<p>አይኒ    አሙ ሩ</p>
+<p>ሐ. አራሪ፡- የታ ለበው የከብ ቶች ወተት ማ ጠ ራቀሚ ያ ከስፌት የሚ ሰሩ</p>
+<h3>አራሪ</h3>
+<p>መ . ኮራ ከእንጨት ተጠርቦ የሚሰራ ሲሆን ይሄም ለወተት መጠራቀሚያነት ያገላግላል</p>
+<h3>ኮራ</h3>
+<h3>ለ. ኮዳ /ወተት መናጫ /፤-</h3>
+<p>ይህ የወተት መናጫ / ቅቤ ማውጫ / እቃ የሚሰራው ከትንሽ የፍየል ግልገል / በከል / ቆዳ ነው ፡፡የግልገሉ ቆዳ በወተት ፤ በአሬራና ከላይ በተጠቀሱት ቅጠላ</p>
+<p>ቅጠል ቅመሞች በውሀ ተዘፍዝፎ መሬት ውስጥ ለተወሰነ ጊዜ ይቀበራል ፡፡ የቆዳው ጸጉር ይነጫል፤ በቆዳው ላ የቀረው ስጋ ይነጫል ፤ በሁለቱም በኩል በውስጥም በውጭም ይነጫል ፤ይፋቃል በመቀጠልም በእጅም ሆነ በእግር ማልፋት ነው ፡፡</p>
+<p>ወተቱን ቁጭ ብለው ፤ ቆመው መናጥ ሲችሉ ስራም እየሰሩ እየተንቀሳቀሱና መንገድ እየሄዱ ወተቱን ይንጣሉ ፡፡</p>
+<h3>ኮዳ</h3>
+<p>3.የውሀ መጠራቀሚያ መገልገያዎች</p>
+<p>የውሃ ማቀዝቀዣና መያዣ/</p>
+<p>ይህ የውሀ መያዣና ማቀዝቀዣ ከትንሽ ፍየል ግልገል ( በከል ) ቆዳ ተለፍቶ የተሰራ ነው፡፡ ብዙውን ግዜ ውሀ ለማቀዝቀዝ ሲጠቀሙበት ረጅም መንገድ ሲጓዙ ለው መያዣነት ይጠቀሙበታል ፤ ረጅም መንገድ ሲጓዙ በብትራቸው / በዘንጋቸው / ጫፍ አንጠልጥለው ነፋስ እያስመቱት ስለሚጓዙ ውሀው በፍጥነት ይቀዘቅዛል፤ በቤት / አሪ/ አካባቢም ከፍ/ ረዘም/ ካለ ቦታ ላይ ስለሚያስቀምጡት ውሀው በፍጥነት ይቀዘቅዛል፡፡</p>
+<p>ቆዳው ውሀ ሳይጨመርበት ሲቀር ይደርቃል ይሁን እንጂ በመቆርፈድ አያበላሽም፤ምክንያቱም መጀመሪያ የተለያዩ እጽዋቶች ቅጠላ ቅጠልን በመቀመም ተዘፍዝፎ ስለተዘጋጀ ነው ፡፡አንድ ጊዜ ቆዳው ከተዘጋጀ በኋላ ከመታጠብ በስተቀር ሌላ እንክብካቤ አይደረግለትም፡፡</p>
+<p>1    ሣር/ የውሀ መቅጃ /</p>
+<p>ይህ የውሀ መቅጃና መያዣ ከትልቅ ፍየል ቆዳ የሚዘጋጅ ነው ፡፡ሴቶች በጀርባቸው ተሸክመው ከወንዝ ፤ከኤላ፤ወ.ዘ.ተ ውሀ የሚቀዱበት ሲሆን አህያ ወይም ግመል ላይ በመጫንም ሊቀዱበት ይችላሉ ፡፡ውሀ የመቅዳት ስራ የሴቶች የስራ ድርሻ ንው፡፡</p>
+<p>ሀ.አፍ ሌይታ፡ -ራቅ ብ ለው ሲጓዙ ደግሞ እንደ ኮዳ የሚጠቀሙበ ት የው ሃ መያዣ ከበግና ፍየል ግልገል ቆዳ የወጣ /ስልቻ/ ነው ፡፡</p>
+<h3>አፍ ሌይታ</h3>
+<p>አፍሌይታና ሣር/ውሃ ማያዣ/ለመስራት የሚጠቀሙባቸው ቅጠላ ቅጠሎች ፡-</p>
+<p>1. ራዓይሻ 2. ደባካን 3. ሣሣካ 4. ኣዳን ገሊ</p>
+<p>እነዚህ ቅጠላ ቅጠሎች በአንድነት ተወቅጠው ለትንሽጊዜ ውሀ ጨምሮ በመዘፍዘፍ ማልፋት ነው ፡፤የቅጠላ ቅጠሎቹ ቅመም በውሀ መቅጃው በውጪም በውስጥም ነፍሳት / ባክቴሪያ ወ.ዘ.ተ / ምንግዜም እንዳይፈጥሩ ያደርጋል ፡፡ እንዲሁም ቆዳው በመቆርፈድ ተቀዶ እንዳይበላሽ ያለሰልሰዋል</p>
+<p>o የውሀው ጣዕም እንዳይቀየር ፤ እንዳይበላሽ የማድረግ ባህሪ አለው ፡፡</p>
+<p>4.የስለት እቃዎች</p>
+<p>ከብረት የሚሰሩ የተለያዩ አይነት የስለት እቃዎች ሲኖሩ በተለያም ለብሄረሰቡ እንደ ጦር መሳሪያ ባህላዊ ጌጥና ገመልንና የቀንድ ከብቶችን ለማረድ የሚጠቀሙበት ጊሌ /ሰይፍ / በሚል መጠሪያ ይታወቃል፡፡ይህም እንደየ አጠቃቀሙ ይለያያል፡፡</p>
+<p>ሀ . ላክኦ ጊሌ በመባል የሚታወቀው ከጠንካራ ብረት የተሰራና ቅርጹ ከጉራዴና ከሰይፍ ለየት ያለ መሀሉ ሰፋ ጎበጥ ብሎ በሁለቱም ጎን ስለት ያለው ጫፉ ሹል ሲሆን እጀታው ከእንጨት የተሰራ ሆኖ ከብር የተሰራ ጌጣጌጥ ይለብሳል፡፡</p>
+<h3>ላክኦ ጊሌ</h3>
+<p>ለ. ታጎሪታ፡ -በመባል የሚታወቀው ከጠንካራ ብረት የተሰራና ቅርጹ ከጉራዴና ከሰይፍ ለየት ያለ መሀሉ ሰፋ ጎበጥ ብሎ በሁለቱም ጎን ስለት ያለው ጫፉ ሹል ሲሆን እጀታው ከእንጨት የተሰራ ሆኖ ሽቦ የተሰራ ጌጣጌጥ ይለብሳል፡፡</p>
+<h3>ታጎሪታ</h3>
+<p>ሌሎች የተለያዩ እቃዎችን መያዣ /ማስቀመጫዎች</p>
+<p>ከትሆ/katho/ ከእንጨት የተሠራ ቆፊ ሲሆን ለንፍሮ ለወተት ምግብ ተፈረፍሮም ይበለበታል፡፡</p>
+<p>ሲፋላ፡ - ከኡንጋ በተለያዩ ዲዛይንበዝርግ መልክ የተሠሩ ለግድግዳ ጌጥ፣ ለደረቅ ምግቦች መያዣና ለክዳን የሚያገለግሉ ናቸው፡፤</p>
+<p>ሚድራ፤- ከኡንጋ ለእጣንና ለሌሎች ነገሮች መያዣ የተሠራ</p>
+<p>ገድቦ፡- ለደረቅ ምግቦች መያዣ የሚያገለግል ከኡንጋ የተሰራ</p>
+<p>ኦካስ፡- ከበግና ፍየል ግልገል ቆዳ የወጣ /ስልቻ/ ሲሆን ለቅቤ ወይንም ለማር መያዣ ያገለግላል፡፡</p>
+<h3>ኦካሳ</h3>
+<p>ኡዊ ሃዳ፡- ለቤት ቁሳቁሶች መስቀመጫ ማጠልጠያ ነው</p>
+<p>ኦሊ፡- ከክብት ቆዳ የተሠራ ፣ለልብስ ወይም ሌሎች እቃዎች መያዣ /ማስቀመጫ/</p>
+<p>ጊሪቢ፡- ከቆዳ የተሰራ አቅማዳ /ስልቻ/ ነው፡፤</p>
+<p>ሰሮ ሀዳ፡- ልብሶችን ለማጠኒያ የሚያገለግል ከእንጨት የተሠራ ነው፡፤</p>
+<p>የግድግዳ ጌጣጌጦች  መረወሀ፡ - ከኡንጋ የተሠራ ሆኖ ከአየር ማራገቢያ ለሙቀት ማቀዝቀዣ ለግድግዳ ጌጥ የሚውል ነው  ሲፋላ፡- ለግድግዳ ጌጥነትና ለሌሎች አገልግሎቶች የሚውል /ከዘንባባ የተሰራ /</p>
+<p>Gidar sifala /ጊዳር ሲፋላ/ ለቤት ውስጥ ግድግዳ ጌጥነት የሚውል በተለያዩ ዲዛይኖች /ዚግዛግ/ቅርፅ ከዘንባባ የተሠራ ጊራ ፋኖ/Giira falu/ ;-የመሣሪያ /ጠመንጃ / ማንጠልጠያ ማስቀመጫ ሲሆን በጌጥነትም ያገለግላል በዛጎል ያሸበረቀ ነው፡፡</p>
+<p>5.የመዝናኛ መጫዎቻዎች ፡-</p>
+<p>ሱሲ/ዳቡዳ/ ከእንጨት የተሠራ የመጫዎቻ 20 ጉድጓዶችን /ጠጠር ማስቀመጫዎችን /የያዘ ሲሆን በግራና በቀኝ ጫፎች የጠጠሮች ማጠራቀሚያ ጉድጓዶች ያለው ነው፡፤ በመዝናናት ህብረተሰቡ ጊዜውን የሚያሳልፍበት ገበጣ ነው፡፡</p>
+<p>ከረንቦ፡- በጭፈራና በዘፈን ህብረተሠቡ ራሱን እያዝናና የሚደሰትበት የሙዚቃ መጣሪያ ዱቤ ነው ዱቤው ከእንጨት ተሠርቶ በቆዳ የተለበጠ ነው፡፡</p>
+<p>6.ከድንጋይ የተሠሩ እቃዎች</p>
+<p>ሀ ኤሄይያ /ወፍጮ /፤- እናቱ ወፍጮ ተወቅሮ ተፍጣፋ ስስ ድንጋይ እንዲሆን ተደርጎ የተሠራ መጁላ ድቡል ቡል ጣፍጣፋ ያልሆነ ነው፡፤</p>
+<p>መኩታ/ሞጎሩ/ ሙቀጫ ፡- ,ዋናው ከታች ያለው እናቱ የእንጨት ሆኖ ዘነዘናው ድብልቡል ረዘም ተደርጎ የተሠራ</p>
+</section>
+<section id="am-sec-5" class="book-section amharic-book-section">
+<h1>ክፍል -አራት</h1>
+<h2>ተረትና  ምሳሌያዊ አነጋገሮች</h2>
+<h2>አፋረኛ 	አማረኛ ትርጉም</h2>
+<p>Misili misila ceelam meqeeh, baxi abba ceelam meqe. - ተረት፤ ተረት መምሰል አለበት፤ ልጅ አባት መምሰል አለበት</p>
+<p>Abit abit boolok koo qidaah, marin kas ayrol koo caba. -ሙገሳ ገደል ያስገበሃል፤ የሰው ምክር ሜዳ ላይ ያስቀራሃል</p>
+<p>Barat caben baaxo kee, qunxih aben xalay meqe’kkel koo cabta. በሌሊት የጀመሩት ጉዞና በልጅነት የወለዱት ልጆች ለጥሩ ግዜ ያደርሱሃል</p>
+<p>Qaxah gacak gacaanaah, kasah aysuk yayseeni. ቆንጅና እየቀነሱ፤ በአሰተሳሰብ እየበሰሉ ይሄዳሉ</p>
+<p>Bisol taniimih gaba ruubeenik, gurummal tanim caritta. ማዶ ያለውን እቃበላሎህ ብሌህ እጅህን ሲዘራጋ በጉያህ ያው ይዳፋል፡፡</p>
+<p>Inti mali wee inti geem yakkaleh bililisa. አይኒ ሲዉሩ ያጣውን አይን ያገኘ ይመስል አይኑን ያንቀሳቅሳል</p>
+<p>Qari amo yaaqure’kkal yab mayaaqura. ቤት ጭንቅላት ይዳብቃል እንጅ ወሬ አይደብቅም</p>
+<p>Cuggayti managray nagarsiisah. ጎረ ቤት አይወርሲም ያስወሪሳል</p>
+<p>Isi buxal can care num, marin buxal lee cara. እራሱ ቤት ወተት የደፋ፣ በሰው ቤት ውሃ ይዳፋል</p>
+<p>Kok kalam mali ceerih koh maceeraay, qasa gulub mali koh maaxiggila.</p>
+<p>Kol heenik koo ceele waytam matan . አንተን ካስመሰሉህ የመይመስልህ ነገር የለም</p>
+<p>Garqi af niqniih, burus xabcini. የሌባ አፍ ትኩስ ነው ፤መቀመጨህ ቀዝቀዛ ነው</p>
+<p>Yallih gintili gexo qax meqeeh, yab xaqam meqe</p>
+<p>Xale wee num xalay xaqamu mayaaxigaay, adangallita robti xaqamu mataaxiga. ያልወለደ የልጅ ጣእሚና አያውቅም፣ አደንጋሊታ ዛፍ የዝናብ ታእሚና አታውቅም</p>
+<p>Baaxo’gimi baaxot yaaqiteeh, baaxo abaara. አገሩን የማያውቅ ሰው መሬት እየረገጠ መሬትን ይረግማል</p>
+<p>Abba cabem baysa baxa kee, abba cabe weem yaddare baxa. ከአባት የወረሰውን ሀብት የሚያጠፋ ልጅና ከአባት የልወረሰውን ሀብት የሚያካብት ልጅ አለ</p>
+<p>Atu adunya akah massossa baxi, akeera koh massoysa. የዚች አለም ኑሮ ያመቻቸህለት ልጅ የሰማይ ቤትህን ያመቻችለሃል</p>
+<p>Atu taaxigem kollih yaaxige num dabaanak koo raaqi maha. አንተ የሚታውቆውን ነገር የሚያውቅ ሰው እንጄራ አያስበስልህም</p>
+<p>Ulla raba cubak sugaanaah, ullatina raba cubak masugan. ምጥ የያዛት ሴት ሞት ሊጠረጠር ይችላል የአዋላጅ ሴት ሞት ግን አይጠረጠሪም</p>
+<p>Kaxxa num daffeynal yablem, qunxa num soolol mayabla. ትልቅ ሰው ተቃምጦ ያየው ትንሽ ልጅ በቁሙ አያይም</p>
+<p>Abba baxi biyaakah gexa baaxo, baxi abbab biyaakah magexa. አባት ለልጅ ህመም የሚጔዘው ርቀት ልጅ ለአባቱ አይጔዝም</p>
+<p>Duqurul luk aben yab, qiddel aben daaco. ጅል ጋር ያደረጉት ንግግር በአሻዋ ላይ እነደ ሸናህ ሽንት ነው</p>
+<p>Dubban bagu lee macultaay, duqur bagu yab macula.</p>
+<p>Keekeh argaade kee, burah addih qeebi, num mayaffara. የኬኬ ጨዋታና የቤት ውስጥ ጠብ ለማንም አይከብድም</p>
+<p>Bagi lakmisek deerih xiinan, amob berra qarumut yaxxawwen. ሆድ ከታተሙ በጀርባ ይታኛሉ፤ ራስ ከታተሙ ራስን በሻሽ ይታሰራሉ</p>
+<p>Uma ullatinak makkita baytaah, abee’gimak fileyni baya. ከመጥፎ አዋላጅ የማዋላጃ ማሳሪያ ይበላሻል፤ካለማወቅ ማበጠሪያ ይበላሻል</p>
+<p>Sagak kalla le gabu le num gaca.</p>
+<p>Yaabah yab waanaah, awqah lafa waana.</p>
+<p>Yab gita leeh, qari afa le. ንግግር መንገድ አለው ፤ ቤት ማውጫ አለው</p>
+<p>Yaabak allaaliiy, yaabak axxaari. ንግግርን ወይ መቻል ነው፤ ወይ መራቅ ነው</p>
+<p>Yab mamakanaay, makkiita mayanxuqana. ቃል አይካዲም፤ ማዋለጃ ቢላዋ አይዋጥም</p>
+<p>Yab ceela mara leeh, yaabah lafta mari yan. መናገር የሚጠበቀው ሰው እያለ፤ ለመናገር የሚቾኩሉ ሰዎች አሉ</p>
+<p>Yab numma’kkal magexaay, numma kak maxeqaana. ንግግር ከለ እውነት አይሆንም፤ እውነትን ግን አይወዱትም</p>
+<p>Arkat ina yalla daremtaah, moxoxxib maro dareema.</p>
+<p>Aabukeh umo’mmay baxi koh yaabukeeh, radeh umo’mmay rob koh rada. መውለድን የሚያስረግም ልጅ ይወለዳል፤ ዝናብ መምጣትን የሚያስጠላ ዝናብም ይዘንባል</p>
+<p>Mayakkalana’mmay, mallaasay marrar yakkem xayih. አይመስለቸውም እንጅ ጠንከራ ደካማ የሚሆንበትን ግዜ ቅርብ ነው</p>
+<p>Gaalak gexe cintam naharsi alaay, yaagureenim gamaddi ala. አልሄድ ያለው የፊተኛው ግመል ሆኖ እያለ የሚመታው ግን የኋለኛውን ግመል ነው</p>
+<p>Kum edde raaqisan yalli yan.</p>
+<p>Cuggaanek cal kot tabaah, bisi moynobuk kot taba. ከጎረ ቤት አመል ይወረሳል፤ከ</p>
+<p>Able kal mayaaxigaanaay, atce kal mayanxuqaana. ሳያዩት አያውቁም፤ ሳያኚኩ አይዉጡም</p>
+<p>Gaddali agritam mayakkalaanaay, maxala qakkottam mayakkalaana. ሀብታም ሰው የሚለፋ አይመስላቸውም፤ መሃን የሚካሳ አይመስላቸውም</p>
+<p>Xiiba caxak orbe koo makaltaay, buxa kok masarrowta.</p>
+<p>Isi laa teffere takra, marin laa matafqa. የራሷን ከብቶች ያለጠገበች ማጥለቂያ የሰው ከብት ውሃ አታጣጠም</p>
+<p>Erbat isit tan booha matablaay mara tan booha qedebta. መርፌ የራሷ ሽንቁር ሳታይም በሰው ላይ ያለውን ቀዳዳ ትሳፋሌች</p>
+<p>Sinkiliiliqis isi gubal tanim ayrol cabtaah, marin gubal tanin iraawissa.</p>
+<p>Yalli baahem kee, danan darit namma gabah kafan. ከአላህ በኩል የመጣና የአሕያ ጭነት በሁለት እጅ አጥብቆው ይይዙታል 49-Koo’gimi koh aba caddi maliiy, kuti lafah aba caddi mali. አተን የማያውቅህ ሰው ለአንተ የሚሰጠው ክብር የለውም፤ውሻ ለአጥንት የሚሰጠው ክብር የለውም</p>
+<p>Uma num kee kuta isi buxal haw kot itta. መጥፎ ሰውና ውሻ በቤታቸው ላይ ይጮሁብሃል</p>
+<p>Macri dab gaba yangem meqeeh, inki alah baxi barud lem meqe. ጦር ሲጨብጡት እጁን ሟምላት አለበት፤ የአንድ ግመል ልጅ ኮርማ ሊኖረው ይገባል</p>
+<p>Alak teyna baxi iba sissikiih, baarrak teyna baxi yab sissiki. አንደንድ ግመል የልጇን እግር ታፋጥናለች፤አንደንድ ሴቶች የልጇን ንግግር ታፋጥናለች</p>
+<p>Qunxa num kaqtek xaak amo koraah, yaabek yaabak amo kora. ህፃን ልጅ ከዘለለ ከድንጋይ በላይ ይዘላል፤ከተናገረም ከንግግር ይዘላል</p>
+<p>Migaq guran magaq waay lakal leeh, yoo abula yaaqura lakal le. ስም ፊላጋ ስም ማጥፋት ያስከቲላል፤ እዩይ እዩይ ደግሞ ደብቁኝ፤ደብቁኝ ማለት ያስከትላል</p>
+<p>Waay, wayto lakal le. ፊላጋ ማጣትን ያስከቲላል</p>
+<p>Num migaq waamak, maagaqa waam tayse. ስሚህ ከሚጠፋ ተሳዉቴህ ማቀበርያ ቢታጣ ይሻላል</p>
+<p>Yalli ruubeemik barasaay macinaanaay, baxi baceemik biiluuy macinaana. አለህ ከላከው በሽታን ይቃባለሉ፤ ልጅ ካማጠው ግድያን ይቀበላሉ</p>
+<p>Fayya ittakke guma garrissaah, numuk naba num cami garrissa. ከፊታ ቦታ ቅርፊት ይፋልጋል፤ከሰው ረዘመ ሰው ለሀሜት ይጋለጣል</p>
+<p>Meqen xic bagu maduucaay, fugutto baxa mataynaba. ጥሩ ሙገሳ ሆድ አያጠረም፤ ልጅን መሳም ልጅ አያሰድግም</p>
+<p>Waytem wab koo haytaah, tinqibem baaxo koo waksissa. የጣሀው ነገር መሬት ያዙረሃል፤ያነደደህ ነገር ደግሞ አነጎንበሰህ እንድታይ ያደርገሃል</p>
+<p>Waytan li gexxa’kkal, waytam mali magexxa. ወደ አቤቴታ ቅሬታ ያላት ትሄዳሌች እንጅ ቅሬታ የሌላት አትሄድም</p>
+<p>Qaku luk cinen caakale, gabul lon saaku mageyan. ቀጭን ሆኖ እያለ እምቢ ያሉት ፊሩምባ ሲዎፈረሩ አያገኙትም</p>
+<p>Numma diraabak lafuh umah. እውነት ከውሸት በሀይለ ቃል ትበልጣለች</p>
+<p>Suge numuk xaagu abiiy, fayya le’kkel sooli. በአካባቢ የነበረው ሰው መጠየቅ አለበለዚያ ከፍታ ቦታ ላይ ማውጣት</p>
+<p>Sarra temeetek, sarrak bixiqqi maca koo hayte. ከኋላ መጤህ ከኋላ ብቅ ምን አደረገህ</p>
+<p>Afah yok gaca itta’mmay, afal wayya koo hee lon. ከ</p>
+<p>Gexa kok maxca’mmay, gexa itta koora kol heyyo. ሂድ አልልህም እንድትሄድ አደርገሃለሁኝ</p>
+<p>Gasob boolak ali koo raaraah, atu cabte’kkek mari koo raara. ከአጥር ችግር አውሬ ያገኛሃል፤በፈጠርከው ሰህትት ደግሞ ጠላት ያገኛሃል</p>
+<p>Rakub isih tece gaba kok yakme. ግመል ለራስህ በሰጠሀው እጅ ይበላሃል</p>
+<p>Uma num kok yakkeeh, koh mayaabba. መጥፎ ሰው ከአንተ ይማራል፤ቦሃላ አይቻልህም</p>
+<p>Uxih taniimit mayasissikan, yallak koo geytam macinan.</p>
+<p>Koh xale wee dagar koh madudduba. ያልወለደ ጨቀኝ ነው</p>
+<p>Yaabal yab geyaanaah, iful baaxo geyan. በሀሳብ ሀሳብ ይገኛል፣ በብርሃን መሬት ያገኝሉ</p>
+<p>Rubsuusuh daaba korana’kkal, farriimih daaba makoran.</p>
+<p>Nabsi rabek, nabsi fayri maraqta.</p>
+<p>Ala tuble alaa kee, able wayte ala, inki gila mabta.</p>
+<p>Gaali kak gilte tabeynah magaca.</p>
+<p>Agar agar numma baysaah, numma dirab bayissa.</p>
+<p>Mare inak xayiih, ulqi salcek xayi.</p>
+<p>Cane qammi baxi koh gahsaah, cami naggali koh gacsa..</p>
+<p>Axim kartiqqiyaah, ramad hirgimmiya.</p>
+<p>Abu kee amri koo mahawenta.</p>
+<p>Abu umo mareedaay, ina umo mayamqa.</p>
+<p>Cabu waa daban, cabe waa migaq kot caba.</p>
+<p>Caggob bagu kee girib bagu, karraccatta’kke macabta. 86-Maabboonuk cankarek, maballoonul rada.</p>
+<p>Gile tirgiqe’kke urtaah, arraba tigiqe’kke m’urta.</p>
+<p>Gali le ali, saaqatah haada.</p>
+<p>Sissikaane faxaanamah, namma iba inki waqdi mayakkuqan.</p>
+<p>Caacay robti merraytuuy, misili yabti merraytu.</p>
+<p>Feera baaxoh ascossaay, misili yabti ascossa.</p>
+<p>Abaluk ruubeenim, able kalah gunnusan.</p>
+<p>Amo abaluk raatah magacan, gita abaluk boolot maradan.</p>
+<p>Akkalah baxa kol haan, amqah daaba kol Koran.</p>
+<p>Akke wayni mayakkaay, danan laa makora.</p>
+<p>Abte gaba baytaamah, gaba abtem mabayta.</p>
+<p>Akat eleelem yaarreeh, gaba teleelem tace.</p>
+<p>Abbak raqtem baxi nagraah, caxak raddem kimbiro onkossa.</p>
+<p>Laa kee labha ayballaayat le.</p>
+<p>Yaaben yab kee qalaama caddit koo wagitta.</p>
+<p>Yab able waytam biyaakaay, tubleh cabtam biyaaka.</p>
+<p>Gaali dabqak amo korseniih,wadar buxah beyan qibina maballiyo.</p>
+<p>Misili yabti foocat yamaateeh, qaanale robti foocat tamaate.</p>
+<p>Yab yabti bagut koo qidaah, faras buttab bagut koo qidda.</p>
+<p>Caxa carartek, caxag gubi cararah.</p>
+<p>Yaabal yab haanaah, dalet caxa haana.</p>
+<p>K’aafih innah koh m’iyyaanaay, k’untih innah koh mayablaana.</p>
+<p>Atu cerrittek ku qangara cerrittah.</p>
+<p>Yab bagu culsaanaah, yaabat bagu maculan.</p>
+<p>Baarrag gacta baarra soolak koo cabtaah, caxag gacta caxa ayrol koo cabta.</p>
+<p>Yab kee nagra qaduk koh abaanam meqe.</p>
+<p>Yalli edde yani itte gobla-goblaali.</p>
+<p>Yalla kee yallih adam awka inki gabu kok magacta.</p>
+<p>Rabi rabbik koo mayaakumaay, gile siibok koo mataakuma.</p>
+<p>Gira tubleeh, girah taduurem buuti.</p>
+<p>Say num isim leh ikkal akah leh gide mayaarigan.</p>
+<p>Faxeenim waanam saami umaane hinnaay, faxen num waanam saami umaane. 118-Kallaci kallaci maxeqaay, kallaci daro ceyyag gad mali.</p>
+<p>119-Gabak irob bagul caben ayrol rade waa baxa kee, gabak addab bagul caben ayrok ore waa baxa. 120-Yaaxigi baxah kinissi haanaah, toogimi baxah bagul hayya haana.</p>
+<p>121-Seeka kee xayyite laah, yalli abam mawaa. 122-Kicnoonumuk raaqiiy, kacanuk raaqi.</p>
+<p>Kataysa kataysam migaaqah mafaxaay, mareyta baadon kalluwuh mafaxa.</p>
+<p>Yi kataysaw ittek dagraanam meqeeh, yi mareytay ittek fugutaanam meqe.</p>
+<p>Uma baarra kee barka bagu kok carrissa.</p>
+<p>Atu adooniyah xin waytaah, akeera koh xin wayta.</p>
+<p>Ku mala bagut sugtaah, yallih mala dagak tamaate.</p>
+<p>Iftih ifti radaah, qanaytul kaxxa ali rada.</p>
+<p>kud kuddi qilsa le midir abitak sugeeh, qawiiti sissikaane le tirfi yoh yemeete.</p>
+<p>Allal hida meqeeh, garil goori meqe.</p>
+<p>Baarra mawaanaay, baalla waana.</p>
+<p>Baxah aysina abba maballiyooy, dananah deesan garbo maballiyo.</p>
+<p>Migaq maaluh xeqam maliiy, masi duuluh xeqem mali.</p>
+<p>Data gaala waalta caxa taniih, buxa liyol aylahita qibnayti yani.</p>
+<p>Darri ceelak koo takme abeysa kee, ku num ceelak koo qida num koo aylahissah.</p>
+<p>Maali y’abbak yoh raaqe ittam meqeeh,yab hebeli yoh yaaxige ittam meqe.</p>
+<p>Yab koo yaxeeh, lee koo beytah.</p>
+<p>Lubak naharak ku ala yakmeeh, ku alah bagul koo yakme.</p>
+<p>Dir innek nee yakmem faxa alaay, tibbinek ni lah yakmem faxa ala.</p>
+<p>Koo weenik ,k’abbah caneh koo qidaana.</p>
+<p>Kabri K’aamo mayamaata, atu kabri amoh tamaate.</p>
+<p>Baxa weenik bàxa baxa fuktaanaah, can weenik lee yaaquben.</p>
+<p>Num dubuk ani iyyam isi fayla celtaah, labha yol luk tani iyyam labha fayla celta.</p>
+<p>Bagut qilmi kak dago num kee, qadammo addat kak dago girib, kakacac xiini koo ahayta.</p>
+<p>Anennol luk rabi yaniih, adrennol luk baaca tani.</p>
+<p>Akeera yalla aaxaguk gexxam meqeeh, mandar maalu luk gexxam meqe.</p>
+<p>Atu qunxa caxxat toogore num, kaxxa caxxat koo yaagure.</p>
+<p>Data afat afti abacic xin waanam kee, atu faxxa num koo faxe waam umaanek tanih an.</p>
+<p>Ummat ittem sifa leeh, argaceyni cado summi le.</p>
+<p>Atu faxxaamah koo kee ku mareytah buxa inki Kabul mataarra.</p>
+<p>Akeera faxak magexaanaay, fanak mayaduuran.</p>
+<p>Umaane aytih obbal catak yen marih xaylo, abalih cate wayta wakti yemeete.</p>
+<p>Ummat ummat itteemit orobtaah, ali garboh orba. 154-Faxaanam baxaay, faxe waanam kol bahtam baxa.</p>
+<p>Baxi baaxok ukseh yan burta inat caba.</p>
+<p>Yabti agra, caxxi agrak koo laftah.</p>
+<p>Kutaay yakkalem leey, wayxexxaay yasmitem le.</p>
+<p>Inti tuble num mawaagissaay, elle tuble’kke waagissa.</p>
+<p>Bissa digirih lem, hantuutal raba takke.</p>
+<p>Yabti adda ardat matabaana, daqar adda ardat taban.</p>
+<p>Koo able kal umaane kol mahaanaay, xiine kal masoonitan.</p>
+<p>Yan qaxi maaciselek gira yol m’ursin itte.</p>
+<p>wadar isik naba qale tewqek, daqa’mmay dalka dahta.</p>
+<p>Balli buxa waktek buxa baysaah, qale waktek qale baysa.</p>
+<p>Inti kaxxa qari wagittaah, barkat qunxa qarit raaqa.</p>
+<p>Qalli loqo yaggiriqqeeh, rob bar rada.</p>
+<p>Tasuule baarra kee mukur iyya caxxa koo aylahissah.</p>
+<p>Duqur yaabek yaabah kol missoowaah, rabek kabri kol missowsa.</p>
+<p>Urru kee agabu tuble caxxak meesitta’kkal, able wayte yallak mameesitta.</p>
+<p>Idalti awwal abne kee buurar raaqe.</p>
+<p>Kaxxa num atu tinkisek migaaqaay, koo yinkisek migaaqa.</p>
+<p>Ama caakale tukkuqek qabalat koo bayseleeh, cabtek migaq kok aalle le.</p>
+<p>Iyyeenim yangaddeenim meesitan waqdi, yeceenim yangaddeenim baacak meesitan aqdi.</p>
+<p>Dubuk tan ikkel yaameenim qeebik caynag gidiiy, sinam garil yameenim sinam nee attag gidi.</p>
+<p>Baarra koh yaceenih ikkak koh maquukan.</p>
+<p>Yaabeenim yab matakkaay, edde cabeenim yab takke. 177-Yalla’gimi yalla kok yaakumeh.</p>
+<p>178-Gaala luk duude ween qibnaytiino kee birta luk duude ween koosa, bisol mataysa. 179-Sinaamak fayxi missowta’kkal, bagi qarum mamissoowa.</p>
+<p>Ceelo madqak qunxah.</p>
+<p>Makkotuuy maacisaanah, xaganahaay kuulaanah.</p>
+<p>Cunxo islaaminnak koo tayyaaqeeh, kallaci tu mali koo aba.</p>
+<p>Baaca kee gaddaliinok tii ti yanxuqe.</p>
+<p>Siraf kee mirkablo baxi daban maqambalta.</p>
+<p>Aayat gaba koh cassaah, mirkablo buxaak koo beyta.</p>
+<p>Arde kal meeleelaanaay, able kal mayabbixan.</p>
+<p>Cayye kal madigraanaay, digre kal mayaddigillan.</p>
+<p>Rabe lubaakih baxa takkeemik, yan wakrih baxa takkem meqe.</p>
+<p>Labha lawsaanah , gaala debraanah.</p>
+<p>Duqur yuble boohak maraaqa.</p>
+<p>Abte xiiba akeera koo kassissa.</p>
+<p>Migaq ceelol meqeeh, magaq maqaanel meqe.</p>
+<p>Kaqleenik amok kaqlaanaah, wagreenik baguuk yamqeeni. 194-Seehadayti cadoyta matankammaay, qangara tankamme.</p>
+<p>Qeebik mabayaanaay, raaqak bayan.</p>
+<p>Yab catan foxo le kalah, catan geera mali.</p>
+<p>Garsi maa abbah baxaay, qeero caba.</p>
+<p>San yootokeenik inti ximomta.</p>
+<p>Inki num baaxo maxiinisa kal, baaxo xiine kalam duudah.</p>
+<p>Marug qaran yablem yasguuden carra. 201-Kaaqayti mangoomuh koora masela.</p>
+<p>Ku num k’aabbiiy, karma k’aabbi.</p>
+<p>Mariiy qaada leeh, aliiy ibbix le.</p>
+<p>Qeero aquba iyya numuk yaaqube numuh tayse.</p>
+<p>Xuune baytu waytek galwa bahta .</p>
+<p>Meqem maxco temberek yaameenih.</p>
+<p>ክፍል-አምስት</p>
+<p>‹‹ፊኢማ›› የአፋር ማህበራዊ ቡድን</p>
+<p>የሰው ልጅ መኖር ከጀመረበት ጊዜ አንስቶ ደስታና ችግርን አብሮ በመካፈል ተረዳድቶና ተደጋግፎ ኖሯል፡፤ ይህ አብሮ የመኖር ባህሪው የሠው ልጅ በተናጠል ሊወጣው ማይችለውን ተፈጥሮአዊ ማህበራዊና ኢኮኖሚያዊ ህይወቱ ዋስትና እንዲያገኝ ስላስቻለው ማንኛውም ህብረተሰብ በቁጥር ይብዛም ይነስም በጋራ ሲሆር ይስተዋላል፡፡</p>
+<p>አሁን ባለንበት ቴክኖሎጂ ዘመን የመረዳደቱን መንፈስ አብሮ በመኖርና በቅርበት የሚወሰን ሣይሆን አንዱ አገር ከሌላው አገር እንዲሁም አንዱ አህጉር ከሌላኛው ጋር ጊዜና ቦታ ሣይወስናቸው አንድ ላይ ለመኖር ችለዋል፡፤ የመረዳዳት መንፈስን ከአገር ደረጃ በጣም ብቅ ብለን ስንመለከት ማንም ቢሆን ከጎረቤቱ ከቤተሰቡ ወይም ከአንዱ ማህበረሰብ ክፍል ጋር የግድ መቆራኘቱ አይቀሬ ነው፡፤</p>
+<p>ወደ ሃገራችን ሁኔታ ስንመለስ አንድ አይነት ባህልና ሃይማኖት ፆታ፣ አንድ አካባቢ መኖርና በአንድ አይነት የስራ መስክ ላይ መስማራትን መሰረት አድርጎ የተለያዩ የህብረተሰብ ክፍሎች ተቀራርበው በመረዳደትና በመደጋፍ ይኖራል፡፡ እድር ፣ማህበር፣ጽዋ፣ ወዘተ የተለያየ ስያሜ በመስጠት</p>
+<p>ይቀራረባሉ፡፤ አገራችን ኢትዮጲያ የተለያዩ ብሄር ብሄረሰቦችና ህዝቦች የሚኖሩባት በመሆኗ አንድ ብሄረሰቦቿ ብዛት ባህልና ወጋቸውም የተለያየ ስለሆነ የመረዳዳትና አብሮ የመኖር ስርአታቸውም እንዲሁም የተለያየ ሆኖ እናገኘዋለን፡፡</p>
+<p>የክልሉ ማህበረሰብ በተለይ የገጠሩ ህዝብ በእለት ተእለት ኑሮው የሚገጥሙትን ማህበራዊና ኢኮኖሚያዊ ችግሮች ለማቃለል የሚጠቀምባቸው ባህላዊ አሰራሮች ያሉት ሲሆን በደስታም ሆነ በሀዘን ፣በእርሻም ሆነ በቤት ስራ፣ በአንድ ሰው ጉልበት ሊሰራ የማይቻለውን ወይም አንድ ሠው ብቻውን ቢስራው ሊደርሰበት የሚችለውን ጉዳትና ኪሣራ በመቀነስ የጋራ ችግሮችን የሚፈታባቸውና የሚተጋገዝባቸው በውልና በአዋጅ ያልተቋቋሙ ባህላዊ ማህራዊ ህብረቶች በብዛት እንደነበሩባቸውና ዛሬም እንደሚጠቀሙባቸው ይታወቃል፡፡</p>
+<p>ውላዊ ያልሆኑ ያላንዳች ሠነድና አዋጅ የሚደረገው ባህላዊ የመረዳደትና የመተባበር መልኮች መቼ፣ እንዴት እንደተጀመሩ ለማወቅ ጥረት ተደርጎ ትክክለኛ መልስ ለማግነት ባይቻልም እስካሁን በተገኘው መረጃ ከጥንት አባቶች ሲወርድ ሲዋረድ መጥቶ ዛሬ ለዚህ ትውልድ መድረሱን ከብሄረሰቡ አባላት ለመረዳት ተችሏል፡፡</p>
+<p>የአፋር ብሄረሰብ የራሱ የሆነ ባህላዊና ታካዊ ስርአት ባለቤት ሲሆን ይህ የማንነቱ መግለጫ የሆነው ባህል አሁንም እንደተጠበቀ ይገኛል፡፡ የብሄረሰብን ባህል ሙሉውን ለመግለጽ በቀላሉ የሚዘለቅ ባለመሆኑ ከመነሻችን የጠቃቀስነውን የመረዳደትና አብሮ የመኖር ባህል በአፋር ብሄረሰብ ምን መልክ እንዳለው ተይቀን ያገኘነውን እናቀርባለን፡፤</p>
+<p>አቶ ሙሳ መሀመድ ይባላሉ በአፋር ክልል ባህል ቱሪዝምና ማስታወቂያ ቢሮ የባህል መምሪያ ሃላፊ ናቸው፡፡ የአፋርን ባህል ጠንቅቀው የሚያውቁና በተለያዩ አካባቢዎች በተለያዩ የስራ መስኮች ሲሰሩ የቆዩ የሞያ ባለቤት ናቸው፡፡ የአፋርን ብሄረሰብ የእደር ስርአት የሚገልጽልን እሣቸው ናቸው፡፡</p>
+<p>በአፋር ብሄረሰብ ባህላዊ የቡድን አደረጃጀት</p>
+<p>‹‹ ፊኢማ›› ይባላል፡፡ ፈይህም የብርቱ ወንዶች ስብሰባ የቡድን ስም ሲሆን የፊኢማ አባላት ሠላምና</p>
+<p>ፀጥታን የማስከበር ፣ፍርድን ማስፈፀም ፣ የታመመን የመርዳት፣እንግዳን የማስተናገድ በሰርግና በመሰል በአላት ስራ የማገዝ፣ በቀብር ወቅት መቃብሩን የማዘጋጀትና ስርአቱን ማስፈፀም ወዘተ ተግባራትን ያከናውናል፡፡ በእያንዳንዱ ጎሳበብርታታቸውና ንቃታቸው የተመረጡ ወንድ ወጣቶችና ጎማልሶች ተውጣጥተው ‹‹ፊኢማ›› ይመሰርታል፡፡</p>
+<p>‹‹ ፊኢማ›› በመባል የሚታወቀው የአፋር ብሄረሰብ ማህበራዊ የቡድን አደረጃጀት በአንድ ሠው አቅም የማይወጡትን ስራዎች ተጋግዞ ለማቃለል ብሄረሰቡ አባላት የሚጠቁሙበት</p>
+<p>ባህላዊ ቡድን ነው፡፤ ለስራ ተሣታዎችም ከስራ ባኋላ ባንድ ላይ መብላትና መጠጣጥም ያለ ነው፡፡</p>
+<p>ከብሄረሰቡ ባህላዊ ማህራት መረዳዳት በችግር ጊዜ የሚፈለገውን በማዋጣት የተለያዩ ችግሮችን ለማቃለል በገንዘብ ፣በጎልበትና በምክር ድጋፎች ማድረግን ያጠቃልላል፡፤ ለመጥቀስ ያህልም ከብሄረሰቡ እጅግ ድሃ ወይም አቅም ዳካማ የሆነውን መልሶ ለማቋቋም በገንዘብና በአይነት ደጎማ ማድረግን፣ በሃዘን ወይም በቀብር ጊዜ ሃዘንተኛውን ማጽናናት፣ሃዘንተኞችን ማስተናገድና ማገልገልን ሁሉ ይጨምራል፡፡ በሰርግ ወቅትም ቢሆን ለጋብቻ የሚዘጋጀው ሰው በገንዘብ በኩል ለሚደርስበት ችግር በማዋጣት ለመፍታት የሚያገለግል አሰራር ነው፡፡</p>
+<p>ከባድ ጉዳትና እስክ ሕይዎት መጥፋት የሚያደርጉት ግቦች በጋራ የመፍታት ፊኢማ ከቀላል እስከ በአገር ላይ ጥቃት ሲዘረዘር ለመከላከል ቅስቀሳ የማድረግ ሃላፊነትም አለበት፡፡</p>
+<p>እንዲሁም የብሄረሰቡ አባላት የሆኑ ሴቶች ያለባቸውን የቤት ውስጥ እቃና የገንዘብ ችግር ለማቃለል አባላቱ ገንዘብ በማዋጣት በየተራ እንደ ችግራቸው ቅድሚያ እየተሰጣጡ ሁሉንም በየተራ የሚደርሣቸው የፋይናንስ የመረዳደረት ዘዴ ነው፡፤</p>
+<p>የብሄረሰቡን አባላት በግል ለመስራት ያልቻሉትን ማንኛውም ከባድ ወይም ብዛት ላለው ስራ በዘመቻ መልክ በመስማራ የሚከናወን ባህላዊ የህብረት ስራ ነው፡፡</p>
+<p>‹‹ ፊኢማ›› የእድር መንፈስ ቢኖረውም የአፋር ብሄረሰብ የመረዳደት ባህል ከሌሎች ብሄረሰቦች ለየት ይላል፡፡ የራሱ ባህልና ወግ አለው ፡፤ በአፋር ብሄረሰብ ውስጥ ፊኢማ ሲባል ወንድና ሴት አይቀላቀልም ወንዶች የራሣቸው ፊኢማ ሲኖራቸው ሴቶችም እንዲሁ የራሳቸው ፊኢማ አላቸውው፡ እስከ</p>
+<p>ዛሬ ድረስ የአፋር ብሄረሰብን ባህል እድሜ የሰጠው ከጥንት አያትና ቅድመ አያቶች ጀምሮ እየተወራረሰ የመጣው የፊኢማ ባህል እንደሆነ አቶ ሙሣ ይገልፃል፡፡</p>
+<p>‹‹ ፊኢማ›› አጠቃላይ ጽንስ ሃሣቡ በመረዳደት ላይ በመመርኮዝ በሞት፣ በሰርግና በአባላት ላይ ችግሮች ሲከሰቱ የሚከናወን ነው፡፤ በጽሁፍ የአፈረ ደንብና ስርአት ባይኖርም ከጥንት ጀምሮ በቃል ሲወርድ ሲዋረድ የመጣ ደንብ ለመሆኑ አቶ ሙሣ ይናገራሉ፡፡ ፊኢማ በአባላቱ እውቅና የተሠጠው አለቃ/ሰብሣቢ ይኖዋል፡፡ በስብሰቢው አማካይነት ህግና ደንብ ያልተከተለ አባል ይቀጣል፡፡ ስለዚህ አባላት ለደንቡ ተገዥ በመሆን አለባቸው፡፡</p>
+<p>በአፋር ብሄረሰብ ብዛት ያላቸው ፊእማዎች አሉ፡፡ ማንኛውም የብሄረሰብ አባል በመረተው ፊኢማ የመግባት መብት አለው፡፤ ሆኖም ግን ከነበረበት ፊእማ ወጥቶ ወደ ሌላ ፊእማ ለመግባት ከመጀመሪያው ፊእማ ለምን እንደወጣ በቂ ምክንያት ካለቀረበ ሌለኛው ፊኢማ በአባልነት አይቀበለውም ፡፤ ቀደም ሲል እንደተገለፀው ፊእማዎች የወንድና የሴት ከመሆናቸው ሌላ አንዱን ፊእማ ከሌላው የሚለየው ባህሪ የለም ሴቶች የራሳቸው ደንብ አላቸው ወንዶቹም እንዲሁም፡፡</p>
+<p>የሴቶች ፊእማ ላይ በማተኮር ለሰርግና ለለቅሶ ጊዜ ምን መልክ እንዳለው አቶ ሙሣን ጠይቀናቸው ነበው፡፡ ሰው በሞሞትበት ጊዜ ‹፣ፊኢማው›› ይጠራል፡፡ በዚህም ጊዜ የተለየ አለባበስ ባህል አለ ወደ ለቅሶ የሚመጡ ሴቶች ሁሉ በፀጉራቸው ላይ ሻሽ ያስራሉ ባዶ እጃቸውን አይመጡም ፡፤ ይህም የሚደረገው ሀዘንተኛውም ሆነ ዘመዶቹ ምንም አይነት ወጭ እንዳያወጡና ፊእማው ከጎናቸው መሆኑን ለማሣወቅ ነው፡</p>
+<p>ሠርግንም በተመለከተ በፊእማዎች በኩል ጥሪ ይደረጋል በሰርግ ጊዜ ብቻ የሚዘፈን ባህላዊ ጨዋታ ይጫወታሉ፡፤ በጭፈራውም ወቅት ፊእማው</p>
+<p>ቀድሞ ባይቸወት ሌላ ሠው መጫወት አይችልም፡፤ ቀድሞ የሚጫወት ሌላ ካለ ይቀጣል፡፡ ጨፍረው ከዘመድ አዝማድ ‹‹ፊኢማ›. ከፍተኛ ክብር ስላለው በድግሱ ወቅት ከአባላት የሚዘጋጅላቸው ምግብ የተለየ ነው፡፡ የሚሆነው፡፤</p>
+<p>የሴቶች ፊእማ ባህልንም ከማስጠበቁ አኳያ ከፍተኛ ድርሻ ስላለው ማንኛውም የአፋር ብሄረሰብ እናት ይቀርበኛል የስማማኛል ከምትለው ፊእማ መግባት የግድ ነው ፡፡ የፊኢማ ስርአቱ ከመረዳደትና ከመደጋገፍ ባሻገር የብሄረሰቡን ባህልና ወግ የሚጠብቅ በመሆኑ ከሌሎች ባህላዊ ማህበራት የተለየ ያደርገዋል ፡፡ ፊእማ አንድ ብሄረሰብ አፋርን ብቻ የሚወክል ሲሆን ችግርንም ሆነ ደስታን የብሄረሰቡ አባላት ብቻ ተረዳድተውና ተደጋግፈው የሚወጡበት ነው፡፡ ስለዚህ በአጠቃላይ ከፊእማ ደንብ ውስ የአለባበስ ስርአቱ፣ አመጋገቡ ሰርግና ሀዘኑ እንዲሁም ማህበራዊ ተራክቦው በአባላቶቹ ዘንድ አፋርን የመምሰል ግዴታ አለበት፡፤</p>
+<p>በአጠቃላይ ፊእማ የአፋር ብሄረሰብን ያስተሣሠረና የማንነቱ መግለጫ ስለመሆኑ አብዛኛው የብሄረሰቡ አባላት አፀንኦት ሰጥተው ነው፡፡ የሚናገሩት</p>
+<p>፡፡ ታዲያ ይህ አኩሪ የሆነው ባህላቸው አሁንም ቢሆን በቃል ቅብብሎሽ የሚወርድ ነው፡፡ ባህሉንና ስርአቱን ጠንቅቀው የሚውቁ በእድሜ የገፋ ሰዎች ባለፋ ቁር ለተተኪው ትውልድ ይህ ባህል ሣይጓደል እንዴት ነው የሚተላለፍው የሚለው ጥያቄ መነሣቱ አይቀርም፡፡ ስለዚህ በቃል ያለ ይረሣል በጽሁፍ የሰፈረ ይወረሣል፡፡ ነውና የሚመለከታቸው አካላት ቢያስቡበት እንላለን፡፡</p>
+<p>ዳጉ /የመረጃ ልውውጥ ዘዴ</p>
+<p>ዳጉ በአፋር ብሄረሰብ ውስጥ ህብረተሰቡ መረጃ ለመለዋመጥ የሚጠቀምበት ዘዴ ነው፣ መረጃ ልውውጡ ከአንዱ ሰው ወደ አንዱ ሰው በቃል የሚተላለፍ ነው፡፡ ከአንድ ሰው/ሁለት ወይም በላይ /በሚገናኙበት ወቅት ስላምታ ከተለዋወጡ በኋላ የመረጃ ልውውጥ ያደርጋል፡፡ አንደኛው ወገን በመንገድ ላይ በቤት ውስጥ ወጪ ወዘተ የተመለከተውንና የሰማውን በሙሉ ይናገራል፡፡ አንድ ሣያሰቀር ውሸት /ሀሰት/ ሣይጨምር ያወራል ሌላው ቀርቶ አሁን አሁን በቴሌቪዥንና በሬድዮ የሠማውንና ያየውን ለአላየው ለልሰማው ሰው ያወራል፡፤</p>
+<p>በመንገድ ላይ የተገናኙ አጭር መረጃ ለመለዋወጥ ከሆነ ከሰላምታ በኋላ ቆመው ይቸወታሉ፣ረዥም መረጃ ከሆነ ቂጢጥ ብለው /አረፈ ብለው/ ይጨወታሉ፡፤ ከቤት ውስጥ ከሆነ ከሰላምታ በኋላ ይጨወታሉሉ፤ ምግብ ይቀረባል ፣ከምግብ በኋላ በመቀጠል የዳጉ ልውውጥ ያካሂዳሉ በዚህ የዳጉ ልውውጥ ሀሰት የሚቸምር ሰው የለም ምክንቱም አንደኛው ወገን ተሳስቶ ቢናገር ማህበራዊ ክብሩን ያጣል ሲናገረም ይታወቅበታል፡፡ በተለይ በዳጉ ባህላዊ የመረጃ ልውውጥ ዘዴ ውሸት መናገር አጅጉን በጣም የተከለከለ በመሆኑና የሌሎች ሰወችንም ስም ሊያጎድፍና ጉዳት ሊያስክትል በመቻሉ ነው፡፡</p>
+<p>የመረጃ ልውውጡ በአንድ ወገን ብቻ ሣይሆን በሁለተኛውም ወገን ነውው፡ በዳጉ ስነ-ስርአት መሰረት አንዱ ወገን ተናግሮ ሳይጨርስ አቋርጦ መናገር የተከለከለ ነው፡፡ የዳ ስ-ሰርአት መረጃዎችን ማቀበለና መስማት ላይ የተመሠረተ ጥሬ መረጃ ነው፡፤</p>
+<p>በዳጉ ስነ-ሰርአት አንዱ ግለሰብ ከየት ተነስቶ የት አንደሚደርስ ለምን እንደሚንቀሳቀስ ይገልፃል፡፡ ህበረተሠቡ ከግጦሽ መሬት ውሃና ዝናብ ጋር የተያየዘ ኑሮ ስለሚኖር ተንቀሳቃሽ ነው በሚንቀሳቀስ በት ወቅት ትቶት ስለመጣው አካባቢ በጎዞው ወቅት ያጋጠሙትን ደስትና ችግሮች የሰማውንና ያየውን ስለሚሄድበት አድራሻ ሁኔታ ይገልፃል፡፡</p>
+<p>ስለ አካባቢው ያለው እወቀት እነስትኛ ከሆነ ከሌላው ወገን መረጃ ማግኘት ይችላል፡፡ መረጃው በቤት ውስጥ ስለሚገኝ እንስሳትም ሆነ ወደ ወጪ ስለተሠማሩ የቤት እንስሳት ሁኔታ ሊሆን ይችላል፡፤ ስለቤተሰብ ጤንነት ፣ስለ ክልሉ ደህንነት ፆጥታ ፣ጦርነት፣ግጭት፣ቸለመስማማት ስለ ግለሰቦች ሁኔታም ሊሆን ይችላል ይሁነ እንጂ ሚስጥርን አይጨምርም በጥቅሉ አጠቃላይ ህይወት ሉትን ሁኔታዎች ያለምንም ፍርሀት ይለዋወጣሉ ፣ የሚንቀሳቀሱ ስለሆነ ያለምንም ጥራጣሬና ፍርሀት እውነቱን ይገልፃሉ፡፡</p>
+<p>ከመንግስት ማስሚዲያ የሚሰራጩ ማናቸውም መረጃዎች በህዝቡ በግለሰብም ደራጃ በዳጉ ከአንዱ ወደ አንዱ ወገን ከፍጥነት የሠራጫል፡፡ ዳጉ ከህይወታቸው ጋር በጣም የተያያዘ በመሆኑ ከአንዱ ቦታ ወደ ሌላው እውነተኛ መልእክት ይተላለፋል ፣በፍጥነት ይሠራጫል፡፡</p>
+<p>ስለዚህ ዳጉፖለቲካ ፣ኢኮኖሚያዊና ማህበራዊ ግንኙነቶችን ለማተናከር ህብረተሠቡ የሚጠቀምባቸው የመረጃ ልውውጥ ዘዴ ነው፡፡ የሚከሰቱ ማንኛቸውንም ፖለቲካዊ፣ ኢኮኖሚያዊና ማህበራዊ ችግሮች በዳጉ ይተላለፋሉ የተሰፋፋ በሽታዎች ፣ግጭት፣ዝረፈያና ስርቆት አለመስማማት የልማትና የሰላም ጉዳዮች ፣ከመንግስት ከአጎራባች ክልሎች ጋር ያሉ ግንኙነቶች ሌላው ቢቀር በግለሰብ ደረጃ ያሉ ችግሮች ወዘተ በዳጉ ሰርአት የመረጃ ልውውጥ ይደርግበታል፡፡</p>
+<p>ስለዚህ ዳጉ መረጃ ልውውጥ ዘዴ ብቻ ሣይሆን የብሄረሰቡ ስላም መረጋገት ልማት ማስከበሪያም ዋነኛ መሳሪያ ነው፡፡ በቅጥሉ ህዝቡ ግነኙነት የመረጃ ማዕከል ነው ማለት ይቻላል፡፡</p>
+<p>ክፍል ስድስት</p>
+<p>የአፋር ብሔረሰብ ምግብ አዘገጃጀት /አሠራር/</p>
+<p>የአፋር ብሔረሰብ በስፋት የተሠማራው ከዶሮ እርባታ በስተቀር የቤ ƒ እንስሳትን በማርባት ነው፡፡ አጠቃላይ ህይወቱ የተመሠረተው የቀንድ ከብቶች ፣ፍየል፣በግ፣ግመል T`uƒ ላይ ነው፡፡ የቤት እንስሳ„ቸው ¾ ምግብ፣ ¾ ገንዘብ ፣¾ ማህበራዊ ዋስትናእና ¾ ማህበራዊ ማዕ[ግ /ደረጃ/ ÁÑ“ê÷†ªM::</p>
+<p>በገጠር የሚኖረው አርብቶ አደር ከጠቅላላው ህዝብ 86.4% ሲሆን 13.6% በከተማ የሚኖር ነው ፣ቢሆንም በከተማ የሚኖሩት ከገጠሩ ህይወት ጋር ብዙም የተላቀቁ አይደሉም፣ ክልሉ አመቱን ሙሉ የዝናብ እጥረት ስለአለበት በእርሻ ላይ የተሰማሩት ›`w„ ›Å` ቁጥር እጅግ በጣም ውሰን “†ው በመሆኑም ህዝቡ ምግቡን የሚያዘጋጀው ከሚያረባቸው ¾ ቤት እንስሳት አስተዋፅኦ ከሚገኘው ወተትና ስጋ ነው አሁን አሁን መስኖ በመጠቀም የእህል WwKA‹” እጅግ በጣም አነስተኛ uJ’ Å[Í እ Á መረቱ ÃÑ—KÁÑKÓK²? ¾T&gt;qÃ“ ¾TÃuLg ’¨ÚS[¨&lt; ÁK¨&lt;” `Øuƒ SÖØ KTÉ[Ó“ uØ\ G&lt;’@ SwLƒ ”Ç=‰M ’¨&lt;::</p>
+<p>ጥብሱ እንዲበርድ ይደረጋል ተምር ፍሬውን አውጥቶ በመለየት መጨመርና መደባለቅ መለወስ ነው፡፡ ይህ ምግብ የሚዘጋጀው ለእመጫት ለአራሶች/ ለሙሽሮችና ለህመምተኞች ለእንግዶች በቅቤና በማር መመገብም ይቻላል፡፡ ፡፤</p>
+<p>2.5 ግንፍልታ ፡- እንስሳው ይታረዳል ፣ስጋው ይዘጋጃል ፤ይቀቀላል ፣ ጨው ጨምሮ ማብሰል ፤ይህ የሚሆነው ብዙ እንግዶች ሲጋበዙ ድንገት እንግዶች ሲመጡ የሚዘጋጀው ምግብ ነው፤፤</p>
+<p>3   ከወተት የሚሠሩ ምግቦች</p>
+<p>3.1 የላም ወተት ሲረጋ ይናጣል፣ ቅቤው ይወጣል /ሙቱክ/ይባላል፣ ቅቤው ተለይቶ ሲወጣ ቀሪውን አሬራ /ኢታ/ ይሉታል ከአ_ራው ላይ ወፈር ወፈር ያለውን ቅቤ መሣይ ተለይቶ ይወጣል፣ ውሃው ፈሳሹ ብቻ ይቀራል፣ ይህን ሌሞ ብለው ይጠሩታል ፣ጠሎ ከላይ የሚነሣው ደግሞ R ቦ ይባላል ለምግብነት ያገለግላል፡፡ R ቦ ቅቤ ተጨምሮበት እንደ ርጎ ይጠቀሙበታል ፡፡R ቦ ለፈታህና ለሙፌም መመገቢያ ይጠቀሙበታል፡፡ ለሁሉም ምግቦች ንፍሮን ጨምሮ ይጠቀሙበታል፡፡</p>
+<p>3.2 G ራህ ሃን /Caxacana/ ፡- ለእንግዳ ፣ ባል ከሩቅ ቦታ ሄዶ ሲመለስ ፣ ለቤተሠብም ጭምር የሚዘጋጅ ምግብ ነው፡፡ትኩስ ወተት ይታለብና በሌላ እቃ ላይ ይገለበጣል፣ ይረጋል ፣ የተለያዩ ቅመሞች በእጅ ተፈጭተው ይጨመሩበታል፣ እንግዳው እስከ ሚመጣ ድረስ ተዘጋጅቶ ለተወሰነ</p>
+<p>ቀናት /10 ቀናት ያህል /ይቆያል ፣እንግዳው ሲመጣ የላም ወተት ታልቦ /ትኩስ ወተት / ከረጋው እርጎ ጋር ተደባልቆ /ተጨምሮበት/ ሙፌ /ዳቦ</p>
+<p>/ተሠጥቶት ይበላል እያማገም ሆነ እያጠቀሰ መመገብ ይችላል፡፡ ወፍራም ሰለሆነ እየተማሠለ ይ Ö ጣል</p>
+<p>3.3 ሙራ /Murra/</p>
+<p>የታጠነ ካኡንታ /Kaqunta /የወተት ማለቢያ እቃ /ላይ ወተት ማለብና ወዲያው ትኩሱ ወተት ላይ ማርና ቅቤ መጨመር አለበለዚያም ደግሞ ማሩና ቅቤው ላይ ወተት ማለብ፣ ይህን አዳባልቆ አዋህዶ ለወለዶች አራስ ሴት ይሠጣታል፡፡ በዚህ አይነት መንገድ አርባ ቀን ድረስ ወላዷ ትጠጣለች</p>
+<p>፡፡ ለታመመ ሰው በተለይ በማር ይሠጣል፡፡</p>
+<p>3.4    ጋሊ ሃን /የግመል ወተት /</p>
+<p>የግመል ወተት እርጎ አይሆንም ፣ ተንጦም ቅቤ አ Ã ሠራለትም ሳይረጋ የሚጠጣ ወተት ነው የግመል ወተት ተጠጥቶ ውሃ አይጠጣም    ሌሎች ምግቦች አይበሉም ፣ ሌላ ነገር ምንም አይቀመስም' ወሃ ጥምን ይቆርጣል፡፡ የምግብ ፍላጎት ይጨምራል ፡፡</p>
+<p>3.5    ሪጊዳ /Riggidda/ ፡- የረጋ ላም ወተት /አዲስ የረጋ / ምንም ሳይጨመርበት ይጠጣል በዳቦም መብላት ይቻላል፡፡ ተወዳጁ ምግባችንን አዘጋጅተው ይመገቡ ይ p መሱልን</p>
+<p>ከአፋር ባህላዊ ምግቦች መ ካከል በጥቂቱ</p>
+<p>ክፍል -ሰባት</p>
+<p>በክልሉ የሚገኑ ታሪካዊ ቦታዎች</p>
+<p>የአፋር ህዝብ በራሱ ሱልጣኖችና ባላባቶች አማካኝነት ራሱን በራሱ ሲያስተዳድር የነበረ ህዝብ እንደመሆኑ መጠን በክልሉ ብዙ ታሪካዊ ቅርሶች ይገኛሉ፡፡ ከነዚህም መካከል፡-</p>
+<p>1. አዳሌ -ጉብ    ቤተ -መ ንግስት</p>
+<p>ይህ ቤተ-መ ንግስት የሱልጣ ን መ ሀመ ድ ሀንፋሬ(ኢላልታ ) ቤተ-መ ንግሰት ነው ፡፡ ሱልጣን መ ሀመ ድ ሀንፋሬ ከ 1860-1900 ዓ.ም ድረስ መ ላው የአፋር ግዛት ሲገዛ የነበረ ሱልጣ ን ናቸው ፡፡</p>
+<p>አዳሌ-ጉብ ቤተ-መ ንግስት</p>
+<p>2.  ገርጎሪ ቤተ -መንግስት</p>
+<p>ይህ ቤተ -መንግስት የሱልጣን ያዮ ሲሆን ሱልጣኑ ከ 1916-1927 ኣ.ም ድረስ የነበረ ለማንም ያልተንበረካኬ ታወቂ የአውሳ ገዠ ነበሩ፡፡</p>
+<p>ጋርጎሬ ቤተ -መንግስት</p>
+<p>3.  ገሲሰን ቤተ -መንግስት</p>
+<p>ይህ ቤተ -መንግስት በ 1916 ዓ.ም ልጅ እያሱ በስደት ወደ አፋር ሲመጣ በወቅቱ የአውሳ ገዝ በነበረው በሱልጣን ያዮ አማካኝነት ለልጅ እያሱ መኖሪያ ተብሎ የተሰራ ሲሆን ቦሃላ የሱልጣን ያዮ ወራሽና ልጅ የነበረው ሱልጣን መሀመድ ያዮ መቀመጨነት አገልግሉዋል፡፡</p>
+<p>ገሲሰን ቤተ-መንግስት</p>
+<p>ክፍል-አምስት</p>
+<p>የአፋር ብሄረሰብ ባህላዊ ጋብቻ</p>
+<p>የአፋር ህዝብ እነደሌላው የኢትዮጵያ ብሄር ብሄረሠቦችና ህዝብ የሚለይበት የራሱ የሆነ ማህበራዊ ኢኮኖሚያዊ ታሪካዊ አስተዳደራዊ ስነ-ምግበራዊ ሃይማኖታዊና ስነ ልቦናዊ ሁኔታዎችን ወይም ቋንቋ ስነ-ቃሎች ቤት አሠራር አመጋገብ ልብስና አለባበስ አጋጌጥ ከወሊድ ከሠርግና ከሞት ጋር የተያያዙ ሥርዓቶች መተጋገዝ መተሣሠብ ባህላዊ አስተዳደር ወ.ዘ.ተ ያለው ህዝብ ነው፡፡</p>
+<p>በመሆኑም በዚህ ጽሁፍ ለመግለጽ የተፈለገው ሁሉንም የአፋር ህዝብ የማንነቱ መግለጫ የሆኑትን ባህላዊ እሴቶችን ሣይሆን ከእሴቶቹ መካከል አንዱ የሆነውን የአፋር የጋብቻ ስነ-ሥርዓትን የሚፈፀመው በብሄረሠቡ ውስጥ ከሚገኙት ጎሣዎች ለጎሣዎች ሲሆን ከአጎራባች ብሄረሠቦችና አገሮች ጋርም በጋብቻ መተሣሠር ይኖራል፡፡</p>
+<p>በአፋር ሁለት ዓይነት የጋብቻ ስነ-ሰርአቶች አሉ እነርሱም ፡- 1 ኛ/ አብሱማ</p>
+<p>2 ኛ/ ፋይሊ በመባል ይታወቃሉ፡፡</p>
+<p>1 ኛ/ የአብሱማ ጋብቻ፤- ስነ ሰርአት ወንድ ልጅ ከአክስት ልጅ/ የአባቱን እህት ልጅ/ ጋር በጋብቻ የሚተሣሠርበት ስርዓት ሲሆን ሴቷ ደግሞ የእናቷን ወንድም ልጅ የምታገባበት ሆኖ ምናልበትም ከወንድምየው ወንድ ልጅ ከእህትየዋ ልጅ ባይገኝ ከእህትየዋ ሴት ልጅ ብትገኝ ከወንድምየዋ ወንድ ልጅ ቢገኝ ወይም ሌላ አጋጠሚ ቢኖር ከዚህ ከዝምድና ተዋርድ የሚቀርበው ወይም የምትቀርበው የሚጋቡበት የጋብቻ ስርዓት ነው፡፡</p>
+<p>የአብሱማ ጋብቻ አንድ አፋር ከሌላ ጎሣ የምትመደብ የአባቱን እህት ልጅ የሚገባበት ስርዓት በመሆኑ ጎሣዎችን እርስ በርስ በማስተሣሠር አንድነትን ለመመስረት የሚደረግ ጋብቻ ነው፡፡ የአጎትና የአክስት ልጅ /cross-cousins / የሚጋቡበት የጋብቻ ስርዓት ነውው፤</p>
+<p>ይህም በመሆኑ ማን ከማን ጋር መጋብት እንዳለበት በግልፅ የተረጋገጠ ስለሆነ ማንን አገባለሁ የሚለው ጥያቄ አሣሣቢ ጉዳይ አይደለም</p>
+<p>አብሡማ ስያሜው ያገኘው ከዛምድና ሀረግ መጠሪያ ሲሆን ይህ ማለት ከሌላ ጎሣ የምትገኝ የአጎት ልጅ ለወንድምየው /የወደፊት ለሚሆነው</p>
+<p>/አብሱማ ነች ስያሜው የአጎት ልጅ እንደ ማለት ይሆናል፡፡</p>
+<p>ልጂቱን የሚያገባው አቡ በመባል ይታወቃል፡፤ ትርጉሙም አጎት እንደ ማለት ነው፡፡</p>
+<p>የአብሱማ የጋብቻ ስነ-ሰርዓት የመብትን የግዴታ ሁኔታዎች</p>
+<p>ስነ-ስርዓት እናት ሃላፊነት ወስዶ የማሣጨት የመዳር መብት ያላት በመሆኑ ለወንድሟ ልጅ ያለመስጠት መብት አላት ይህ ሁኔታ ከተከሠተም የዝምድና ጋብቻው በመጣሠ ምክንያት ለወንድ ቤተሰብ የሞራል ካሣ የመክፈል ግዴታ ይኖራል ጋብቻው የፈረሠው በወንድ ቤተሰብ ከሆነ የመካሳ ግዴታ የለበትም ነገር ግን የዝምድናው ሁኔታ የቀዘቀዘ እንዲሆን ያደርገዋል፡፡ በዚህ ምክንያት ጋብቻው እምብዛም ሲጣስ አይታይም ፡፡</p>
+<p>አብሡማው ለማግባት የወሰን ሠው ምናልባት ልጅቷ ተፈጥሮአዊ ሆነ በሠው ሠራሽ ምክንያቶች አካልዋ ጉዳት ቢኖርባት ጤንነትዋ የተሟላ ሆኖ ባይገኝ /ድሃ ብትሆን የእድሜ ያነሰች የበለጠች /የገፋች/ብትሆን ይህን ምክንያት ተደርጎ ጋብቻውን ማፍረስ አይቻልም ሴቷም ለወንዱ ተመሣሣይ አይነት ግዴታ አለባት ፡</p>
+<p>ስለዚህ ለአብሱማ ጋብቻ ሴቷ ወደ ፊት ትዳር አጣሎህ የሚል ስጋት አይኖራትም ፡፡ ምናልበት የወንድየው ቤተሠቦች በሌላ የተለየ ምክንያት ለጋብቻው ዝግጁ ካልሆኑ ሴቷ ከአብሡማ ወጪ ሌላ ወንድ ማግባት ትችላለች ፡፡</p>
+<p>አንዲት ሴት በአፋር ማህበረሠብ እድሜዋ በጋብቻ ደርሳለች የሚባለው በፀጉር አሠራርዋ የመሀል አናት ላይ ፀጉር እንዳይኖራት ይደረጋል፡፡</p>
+<p>ይህ የፀጉር አሠራርም በኮዚት ይባላል፡፡ ይህም ልጅቷ ለጋብቻ ወድረስዋን ያመላክታል፡፡ በዚህ ወቅት በአባቷ ወንድም በአጎትዋ በኩል መልዕክት የላካል፡፡ የአባት ወንድም የሌላ ከሆነ ልጁ አባቱን በመተካት መልዕክቱን እንዲያስተላልፍና ጉዳዩ እንዲጨርስ ይደርጋል፡፡ ጉዳዩ የወንዱ ቤተሠብ ከተቀበለው ለሠርጉ ዝግጂ ከሆነ የሠርጉ ሥነ-ሰርአት የሚፈጸምበት ቀንና ወር በቤተሠቡ ተወስኖ በመልዕክት ለሴቷ ቤተሠቦች ይነገራሉ፡፡ ይሁን እንጂ የአብሱማ ጋብቻ ለመፈፀም በቤት ውስጥ ያሉት ሴት ልጆች ብዙ ከሆኑ ለአቅመ አዳም ብደረሱት የበኩር ልጅ ካልተጨች ተከታዮቹ ልጆች ለእጩነት አይሠጡም፡፤</p>
+<p>2.ፋይዲ፤- ሁለተኛው የጋብቻ አይነት ነው፡፡ ይህ ዓይነቱ የአፋር የጋብቻ ሁኔታ ከማንኛውም ጎሣ ወይንም ብሄረሠብ ከዝምድና ውጪ በፍላጎት ላይ የተመሠረት የጋብቻ ዓይነት ነው፡፡ የማጨቱ ተግባራት የሚከናወነው በወንዱ ቤተሠቦች ነው፡፡ ምርጫው ከተጠናቀቀ በኋላ ወደ አጎትዋ ይላካል አጎት የወንድ ቤተሠብ ጥያቄ ተቀብሎ ለቤተሠበቿ በማሣወቅ ፍቃደኝነት በማረጋገጥ ብቻው ይከናወናል፡፤</p>
+<p>ከላይ የተጠቀሱት የጋብቻ ዓይነቶች ለመጀመሪያ ጊዜ ትዳራቸውን ለሚመሠርቱ ተጋቢዎች የሚደረግ የጋብቻ ዓይነት ነው ነገር ግን አንዲት ሴት የመጀመሪያ ትዳርዋን አፍርሣ በሁለተኛ ጊዜ ከሌላ ሠው ጋር የሞት መሠርተው ትዳር ሀቤንቶ በመባል ይታወቃል ባልዋ የሞተባት ሴት የምትፈጽመው ጋብቻ ድግሞ ጉበና በማባል ይታወቃል፡፡</p>
+<p>በአፋር ብሄረሠብ የጋብቻ ሥነ-ሠርአት የጥሎሽ ሂደት</p>
+<p>የአብሱማ ጋብቻ ስርዓት ለመፈፀም የአንድ ወር ጊዜ ቀጠሮ ይያዛል ፡፡ የሴትዋ ቤት የሠርግ ወጪ የሚሸፈነው በሙሽራው ነው፡፡ በሴትዋ ቤት ከወንድያው ቤት በበለጠ ሞቅ ደመቅ ያለ ድግስ ይከናወናል፡፡ የአካባቢው ህብረተሠብና የሴትዋ ጓድኞች /የፊኢማ አባላት/ የተለያዩ ስጦታዎች ያቀርባሉ፡፡</p>
+<p>ወንዱ ሙሽራ ጥሎሽን ጨምሮ ለሴቷ የሚሠጠው ከህፃንነቱ ጀምሮ በአባቱ ስጦታነት የተሠጠውን ንብረት በማራባት ነው፡፡ የወንዱ ጓደኞች</p>
+<p>/የፊኢማው አባላት/ የተቻላቸውን ያህል ለድግሱ የሚሆን ፍየሎች ለድግሱ ያበረክታሉ፡፡</p>
+<p>የአብሱማ ጋብቻ ሠርግ ስነ-ሰርአት</p>
+<p>ለአብሱማ ጋብቻ ስነ-ሰርአት ለመፈፀም የአንድ ወር ቀነ ቀጠሮ ይያዛል የሴቷ ቤት ሠርግ ወጪ የሚሽፈነው በሙሽራው ነው ዋናው ሞቅ ደመቅ ያለው ድግስ የሚካሄደው የሚፈፀመው በሴቷ ቤት ነው፡፡ የአካባቢው ህብረተሰቡና የእርሷ ጓደኞች የተለያዩ ስጦታዎች ያቀርባሉ ወንዱ ሙሽራ ጥሎሽን ጨምሮ ለሴቷ የሚሰጠው ከህፃናቱ ጀምሮ በአባቱ ስጦታ የተሰጠውን ንብረት በማራባት ነው፡፡ ከሰርጉ ቀን አንድ ሳምንት በፊት አንስቶ በልጅቷ ቤት ጭፈራና ዘፈን ይጀመራል፡፤ ሚዚዎቹም ሙሽሪትን በዘፈን ሲያሞግሱ ሲያወድስ ያድራሉ፡፡ የዘፈን ሙገሳና ውደሳ በማግስቱም /በሠርጉ እለት/ከጠዋት ጀምሮ ይቀጥላል፡፡</p>
+<p>የሠርጉ እለት የእህል መፍጫ ቀን ነው፡፡ ለሰርጉ የሚቀርበው የመስተንግዶ ድግስ የሚዘጋጀው በእለቱ ነው፡፡ ወንዶች ከብት አርደው በማዘጋጀት ሴቶች ድስት ጥደው በማብሰልና ዳቦ በመጋገር ይውላሉ፡፡ ከጠዋት ጀምሮ እስከ ሌሊት ሲፈጭ የታደረው ዱቄት እየተቦካ ገአንቦ ይጋገራል፡፡ ሙፌ</p>
+<p>/ገአንቦ /የአፋር ባህላዊ ምግብ ነው፡፡ የዝግጅቱ ሁኔታ እንደ ወንዱ ሙሽራ አቅም ይወሰናል፡፡ ግመል ወይም ሌሎች አነስተኛ ከብቶች ሊታረዱ ይችላሉ፡፡ ከገአንቦ /ሙፌ ዳቦ/ በተጨማሪው ወተት፣ ቅቤ ፣ማር ያዘጋጃሉ፡፡ የአካባቢው ህብረተሰብ ተዳሚዎች የሚሰጡት ስጦታ ገንዘብ ሳይሆን ቤት ያፈራውን ገአንቦ፣ወተት፣ቅቤ፣ስኳርና ቡና ይዘው ወደ ድግስ ቤት ይሄዳሉ፡፡ ከሌለም ባዶ እጅ መሄድ ይቻላል፡፡</p>
+<p>የአንዱ አካባቢ ከሌላው የሠርግ ስነ-ስርአት በመጠኑም ቢሆን ሊለያይ ይችላል፣ በስሜናዊ የአፋር ቦታዎች ብቸኛው የሠርግ ምግብ የሰንዴ ገንፎ ነው፡፡ በዞን አንድ አፋምቦና ዱብቲ አካባቢ የገጠር ቦታዎች ከማለዳው ጀምሮ የተዘጋጀው ዳቦ.ስጋ ወጥና ሩዝ በማዕድ በምሳ ሰአት ይቀርባል፡፤</p>
+<p>ለግብዣ ወደ ሠርጉ የሚመጡ ተዳሚዎች የሙሽራው ጓደኞች ጭምር የመረጃ ልውውጥ/ዳጉ/ ያደርጋሉ የመረጃ ልውውጥ አንድ ሰው በመንገድ ሲሄድ /ሲመጣ/ ያለውን የሰማውን እርሱም የተናገረውን ለሌላው አዲስ ለተገናኘው ሰው መልዕክት ማስተላለፍ ነው፡፡ ይህ የመረጃ ልውውጥ /ዳጉ/ የአፋሮች ልዩ መታወቂያ ነው፡፡ መረጃ አስተላልፈው ሳይቀንስ ሳይጨምር ያለውን እውነት ያስተላልፋል ሌላው ቢቀር በአጭር ጊዜ ከቤት ወጥቶ ቢመለስ ከቤት ላልወጣው መልዕክት ያስተላልፋል፡፤</p>
+<p>በዳጉ ስርአት ማንኛውም አፋር ከሌላ አፋር ሰው ጋር መንገድ ላይ ቢገናኝ ሰላምታ ከተለዋወጡ በኋላ የመረጃ ልውውጥ ያደርጋል፡፤ በእድሜ ታላቅ የሆነው መንገድ ላይ የተመለከተውንና ከሠዎች የሰማውን በሙሉ በዝርዝር ይናገራል፡፡ ተናግሮ ሲጨርስ በተራው የሌላኛውን መረጃ ለመስማት እየደጋገመ ነገያ ይላል ተረኛውም ተቀብሎ ነገያ እያለ ከደጋገመ በኋላ የድርሻውን መረጃ ያቀብላል፣ በዚሁ መሰረት ወደ ሠርጉ ቦታ ሲደርስ በባህሉ መሰረት የመረጃ ልውውጥ ያደርጋል፡፡</p>
+<p>ከምሳ በኋላ የሙሽራው የቅርብ ቤተ-ዘመዶች ለብቻ ይሰባሰባሉ የሚሰባሰቡትም ምክንያት ለሙሽሪት ያዘጋጁትን ልዩ ልዩ ስጦታ ይሁን እንጂ ገንዘብም ይሰጣል፡፡ ሴት በግ ይሰጣል ይህም ኤረር ወይም አባ ሰሮ በመባል ይታወቃል፡፡ ብዙውን ጊዜ ለሙሽሪት የሚበረከተው ሰዋኒሊ 6 ክንድ ሽረጥ ሙሳን/ጥቁር ሻስ/ ጫማ ናቸው፡፡ ስጦታውን የመስጠቱን ስርአት በሙሽሪት እናት ይጀመራል፣ እናት ለሙሽሪት ካዘጋጀችላት ስጦታዎች መካከል</p>
+<p>ከፊሉን ለታዳሚው እይታ ግልፅ በሆነ ቦታ ያስቀምጣሉ፡፡ ሙሽሪትም ፊት እንደይታይ እንደተሸፈነች ወንድሟ ተሸክሞ ወደ ታዳሚው ያመጣታል፡፤ ስጦታው እየወጣ በአይነት ይደረደራል፣ በዚህ አይነት በእናቷ የተጀመረው ስጦታ የማበርከት ስርአት በአክስቶቿ ፣በአጎቶቿና በሌሎች ቤተ-ዘመዶች አማካኝነት በየተራ ይከናወናል፡፡</p>
+<p>የሙሽራው ሚዜዎች አጃቢዎች ሙሽራውን ከቤቱ ወደ ሙሽራው ቤት ለማምጣት ጭፈራውን እሚያደምቁበት ጊዜ ከሰአት በኋላ ነውው፤ አጃቢዎቹ ወደ ሙሽራው ስፍራ ቀረብ ካሉ ቦታ ብዙም ሳይጠጉ በመሰብሰብ ወደ ላይ እየዘለሉ አሩስ የተባለው ዘፈን በመዝፈን ይጨፍራሉ፡፡ ዘፈን ሲዘፍኑ አቀንቃኝ /መሪው/ግጥሙን እዚያው በዚያው በፍጥነት እየፈጠረ ይገጥማል፡፡ ያየውን የሚሰማውን እያወራረደ ይዘፍናል በአፋር የሚዘወተሩ የዘፈንና የዳንኪራ አይነቶች በርካታ ናቸው፡፤ የእግርና የትካሻ ፈጣን እንቅስቃሴ የሚታይበት ላሌ፣ የባላል፡፡ ሽማግሌዎች ሳይዞሩ የሚያዘወትሩት ሌላ ሁለት ተፎከካሪዎች ዙሪያውን ከበው እየዘለሉ ፈጣን የእግር ምትን ለዘብ ካለ የትካሻ እንቅስቃሴ ጋር የሚጨፈርበት ስልት ነው፡፡</p>
+<p>ኬኬ ሚባለው ደግሞ የወጣት ሴቶች ጭፈራ ነው፡፡ ሁለት ሁለት እየሆኑ በየተራ የጨፍራል፣ ኬኬ ወደ ላይ እየዘለሉ እግሮቻቸውን እስከ መቀመጫቸው በአንዴ ማጠፍን የሚጠይቅ ጭፈራ ነው፡፡ ጭፈራው የሴቶች ቢሆንም ማስጨፈሪያው ዘፈን በወንዶች የሚታጀብበት ጊዜም አለ</p>
+<p>፣ወንዶችና ሴቶች መስመር ሰርተው ፊት ለፊት እየተያዩ /አንጻር ለአንፃር ሆነው/ የሚያዜሙት የምሽት ጨዎታ ሰዶአ ይባላል፡፡ ሰዶ ምሽት ጨዎታ እንደመሆኑ ከአካላዊ እንቅስቃሴ ይልቅ ለዜማው ቅላፄና ለግጥሙ ይዘት ትኩረት ይሠጣል፡፤</p>
+<p>የወንዶች ጀግና ማወደስ ጭፈራ ደግሞ ሌላ ነው፡፡ ወንዶች ስለ ጀብዲና ታላቅነታቸው ራሳቸውን የሚያወድሱበት ጭፈራውን በሁለት ዙር ክብ በመስራት ይጫወቱታል፣ በውጪው በዳር/በኩል የሚገኙት ክብ ያሉት ህብረ ዝማሬውን ሲመሩ በውስጠኛው ክብ የሚገኙት ደግሞ ማራኪ የሆነ የእግር አነሳስና አጣጣል ስልት ያሳዩበታል፡፡ በሠርግ ጊዜ ከሳምንቱ መጀመሪያ አንስቶ እስከ ሠርጉ ፍፃሜ ድረስ እንደ ሁኔታው የሚጫወቷቸው የጭፈራ አይነቶች ሌሎችንም ያካትታል፡፡</p>
+<p>በሠርጉ እለት ከቀኑ ዘጠኝ ሰአት አካባቢ ጀምሮ ከሙሽራውቤት ብዙም ሳይራቅ ተሰብስበው የሚጨፍሩት የሙሽራው ሚዜዎችና አጃቢዎች ሙሽራውን ለማጀብ ተስማሚ የሆነውን ጭፈራ እየጨፈሩ ወደ ሙሽራው ቤት ያመራሉ፡፡ ሙሽራው ቤት ሲደርሱ የጋብቻ ስነ-ስርአት አስፈፃሚ የሆኑት የሃይማኖት አባት/መሪ/ቃዲ ቤቱ ደጃፍ ላይ በሚዘጋጀው ስፍራ የሙሽራ ልብሱን ያለብሱታል በዚህ የሰርግ እለት አዲስ ወይም አሮጌ በሚል ካልታየ በትሰቀር ከወትሮው በተለየ የሚጠቀስ አለባበስ እምብዛም የተለመደ አይደለም ፣ሴቶቹም ወንዶችም ከባህላቸው ጋር የተያየዘውን አለባበስ ይለብሳል፡፤ ብዙውን ጊዜ አዲስ ወደ ነጭ ሰምንዳ ያዘነበለ ሽረጥ ወይም ነጭ መስነፍ ሽርጥ እና ነጭ ነጠላ/ራራይቱ/ከተካሻው ላይ ያደርጋል ፀጉሩን አበጥሮ ትንሽ ጉራዴ/ጊሌ/ጠመንጃ ይታጠቃል፡፤ ዱላ/ተላተይቱ ይዞ ግራና ቀኝ በሚዜዎችና ጓደኞች ታጅቦ ወደ ሴት ቤት ይሄዳል፡፡</p>
+<p>ልብሱን ለባብሶ እንደጨረሰ ወደ ሙሽራዋ ቤት ጉዞ ከመጀመሩ በፊት የሃይማኖት መሪው የእንኳን ደስ ያለህ ምርቃት ካደረሱ በኋላ ስጦታ የማበርከት ስ-ስርአት ይከናወናል፡፤ የገንዘቡ ስጦታ ከሙሽራው ቀኝ ትካሻ ላይ ሲነሰነስ ቀኝ ትካሻህ ይበርታ እየተባለ ይመቃል ፣በመጀመሪያ ስጦታ የሚሰጡት ወንዶች ሲሆኑ የእርሱ ስጦታ በዱአ/ፀለት/ እንደጠናቀቀ ቤተ-ዘመዶች ፣ጓደኞችና የቅርብ ወዳጆች የሆኑት ሴቶች ስጦታ ይከተላል፡፤ ከዚህ የሚቀጥለው የችፈራና የዘፈን ቸዋታ ረዘም ያለውን ጊዜ የሚወስድ ስነ-ስርአት የሆናል፡፤</p>
+<p>አመሻሽ ላይ በአቅራቢያ ከሚገኝ ሜዳ/ገለጣ ስፍራ/ከአካባቢው የተሰበሰቡ ወጣቶች ከባህላዊ ጨዋታዎች ዋነኛ የሆነውን የኮኦሶ ጨዋታ በሁለት ተቃራኒ ቡድኖች መካከል ይካሄዳል፡፤ ከፍየል ቆዳ የተሰራውን ኳስ በመዳፋቸው በመያዝ የተቃራኒ ቡድኑን አባላት አምልጦ መሬት ላይ በማንጠር የሚፎካከሩበት ጉልበትንና ትንፋሽን በእጅጉ የሚፈታን /የሚፈታተን/ የጨዋታ አይነት ነው፡፡</p>
+<p>የኮኦሶ ብርቱ ፋክክር እንደተጠናቀቀ ሙሽራው በአጃቢዎቹና ሚዜዎቹ ታጅቦ ወደ ሙሽራዊ ቤት ይሄዳል፡፡ እቤቱ ሲቀርብ ሆነ የተባለውን የባህል ጨዋታ እየጨፈሩ ቤት ይደርሳሉ ከደጃፍ ሲደርሱ መብሉድ ነቢዩ መሀመድ /ሱ.አ.ወ/ እወደሱ የጨፍራሉ፡፡ በዚህን ወቅት ጠመንጃ የያዙ ወደ ላይ እየጠኮሱ ወደ ቤቱ ይቀርባሉ እቤቱ ይገባል፡፡ ሙሽራው አልጋ ላይ ይቀመጣል ፣ቀጣዩ ስነ-ሰርአት ኒካ ወይም ሰሚኒ ቃል-ኪዳን ማሰር ይሆናል፡፡ ከሙሽራው ጋር ወደ ሴቷ ቤት የመጡት የሃይማኖት አባት ስነ-ሰርአት ይፈፀማሉ፡፡ የኒካው ስርአት ሲጀመር የሙሽሪት አጎት ሙሽሪት ወደ ምትገኘበት በመግባት ፈቃደኝነቷን ጠይቆ ይመለሳል፡፤ ጋብቻ አስፈፃሚው /የሃይማኖት መሪው /የአጎቷን መልስ ከሰሙ በኋላ ፈቃደኝነት መሆኗን ለተሰበሰው ታዳሚ በይፋ ያሳውቃሉ፡፡ ጠመንጃ ቀጥሎ ወደ ሰማይ ይተኮሳል፣ ኒካ እንደተፈፀመ የተሸፋፈነው የሙሽሪት ፊት ይገለጥና መልካም መአዛና ሽታ</p>
+<p>ባለው ጢስ ትታጠናለች ከጥቂት ሠአታት በኋላ ከዋናው ቤት ተሸክመው ወደ ጫጉላው ቤት ይወስዷታል፡፡ እዚያም ከሙሽራው ጎን ትቀመጣለች ሙሽራውና ሙሽሪት ከዚያ ስአት ጀምሮ አርሷ ቤተሰቦች አቅራቢያ ከተዘጋጀላቸው የቸጉላ ቤት ለሰባት ቀናት ያህል ይቆያሉ፡፤ ከሰባተኛው ቀን በኋላ ሙሽራው ሙሽሪትን ትቶ/ብቻዋን/ብቻውን ወደ እርሱ ቤት ቤተሰቦች ቤት ይሄዳል፡፡</p>
+<p>በሚቀጥሉት ሰባት ቀናት ውስጥ የሴትነት የባለትዳርነት ምልክት ከሆኑት የፀጉር ስራዎች መካከል ውስ አንድን የፀጉር አሰራር በመ ም ረጥ ተስራለች፡፡</p>
+<p>እንዲሁ ም ጥሩ ሽታ እንዲኖራት አነስተኛ ጠባብ ጉድጓድ በመቆፈር ተሸፋፍና ጢ ስ ትሞቃለች ፣በአጠ ቃላይ በነዚህ ቀናት ከልጀገረድነት ወደ ወ/ሮ የምትሽጋገርበት ጊዜ ነው የራ ሷ ፀጉር ሰሬት ሙ ለው ን ክቡን ይደፍናል፡፡</p>
+<p>ሴቷ ጢ ስ ስትሞቅ መ ጀመ ሪያ ገለዋን ፀጉሯን ትታጠ ባለች የበግ ፣የፍየል  ወይም ላም ቅቤ የተገነው ን ትቀባለች ዳይታ /ሞ ራ/አድሬ</p>
+<p>፣ ኡዱ ፣የአደስ ቁኒ፣አክባኒ/አብሽ/ቦቦኦ ተፈጭ ቶ ትቀባለች ፣ከእንጨ ት አይነት አዳይቱ፣ኪላይቱ ፣መ ደሬ፣በሬ ሂኔታ ፣ኩስራና ቦቦኦ ወዘተ በተስራው ትንሽ ጉድ ጓድ ያአዱ ቦዶ ው ስጥ በእሳት ተያይዞ የሚ ወጣ ው ጢ ስ ላይ ሰው ነቷ ተሸፋፍኖ ጢ ሱ እንዳይወጣ በደንብ ተደርጎ ተቀምጦ ትሞ ቃለች፣ ይህንም ያአዱ ብ ለው ይጠ ሩታል፡፡</p>
+<p>በሚ ቀጥሉት ቀናት ከአንድ ወር ያህል ሙ ሽራው ወደ ቤተሰቦቹ ቀን ቀን እየሄደ ማ ታ ማ ታ ወደ ሴቷ ይመ ለሳል፡፤ በመ ቀጠል ለአንድ ወር ያህል ከሴቷ ቤት መ ዋል ይጀምራል፡፡ በሦስተኛው ወር ላይ እናቷ ቤተሰቦች ጋር ቤት ይሰራላቸዋል፡፡ በአንድነት መኖር ይጀም ራሉ፡፤ ቤቱ ሲሰራ ለስራው የሚ ያገለግሉ ኦንጋ ሴናንቱ/ዲቦራ/አሎ ይታ/የባህል አልጋ ባል ይዞ ይመ ጣል፣ቀሪው የቤት መ ስሪያ በእርሷ ቤተሰቦች ይሆናል፡፡</p>
+<p>እናቷ የኑሮ ሁኔታን ታስተም ራለች ለእርሷም ሆ ነ ለባሏ የሚ ሰሩ ስራዎችንና አስፈላጊ ነገሮችን እየተማ ረች ከእናቷ ጋር አንድ አመ ት ትቆያለች በዚህ አንድ አመ ት ጊዜ ው ስጥ ምግብ  ዝግጅት በአንድነት ከእናቷ ጋር ነው ፡፡</p>
+<p>ከዚያ በኋላ ባል ልው ሰድ ካለ ወደ ሚ ፈልግበት ቦታ መ ሄድ ይችላሉ፡፤ ባል እናት ከሌለው የሴ ቲቷ ልጅ እናት አክስቱ/ብቸኛ መሆኑን በማ ወቅ የወንድሟ ልጅ በኑሮው እንዳይጎዳ ከሰርግ እለት በኋላ ወደ ባል ቤት እንድትሄድ ልትፈቅድ ተችላለች ፡፡</p>
+<p>ወደ ባል ቤተሰብ መ ንደር ሲጓዙ መ ንገድ የም ትመ ራው የልጅቱ እናት ቅርብ ዘመ ድ የሆነች ባልቴት ነች በዚህ ወቅት ወደ ባሏ ቤተሰብ ስትሄድ ቤተሰቧ ስጦ ታ ያበረክቱለታል፡፤ ስጦታው ን አፋይቶ ይሉ ታል፡፤ ይህም ስጦታ ባለቸው አቅም መ ጠ ን ፍየሎ ች በጎች ላሞ ች ከቻሉ ግመ ሎ ች ናቸው ፡፤ ይህም በወንድ ቤተሰብ ፊት የኔ ነው ብ ላ /ንብረቱ/ምትለው እንዲሆ ን ነው ፡፤ ከወንዱ ቤተሰብ ወይም ከባሏ ጋር አለመ ስማ ማ ት ቢፈጠ ር ለራሷ ም ትወስደው ነው ፡፤</p>
+<p>ጓደኞቿ ከቤተሰቦቹ ቤት ሲደርስ ቤቷን ይሰሩላታል፡፤ ለማገዶና ለመ ብራት የሚ ው ል እንጨ ት ሰብረው ያመጡ ላታል፡፤ ቤት ው ስጥ የሚ ያስፈልጉ ዝግጅቶችን ያዘጋጃሉ፣ በመ ቀጠል ጓደኞቹ ወደ ቤተሰቦቻቸው ይመ ለሳሉ፡፡</p>
+</section>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>ስለ አፋር ባህል ድህረ-ገፅ</h5>
+                    <p style="color: #f0f4f8;">በአፍሪካ ቀንድ ውስጥ የሚገኙትን የአፋር ሕዝቦች የበለጸገ የባህል ቅርስ ለመጠበቅ፣ ለመመዝገብ እና ለማጋራት ቁርጠኛ።</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>ልዩ ልዩ ሊንኮች</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">ወደ መነሻ ገጽ</a></li>
+                        <li><a href="culture.html">ባህል</a></li>
+                        <li><a href="customs.html">ባህላዊ ህግ</a></li>
+                        <li><a href="/am/gallery.html">ፎቶ ጋላሪ</a></li>
+                    </ul>
+                </div>
+               
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>ይፃፉልን</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> ሰመራ አፋር ኢትዮጲያ</li>
+                        <li><i class="fas fa-envelope me-2"></i>info.afarculture@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p style="color: #c2b280;">©2024 የአፋር ባህል | መብቱ በህግ የተጠበቀ ነው።</p>
+                <p style="font-size: 0.9rem; color: #c2b280;">የበለፀጉ የአፋርን ባህልና ቅርስን ለማስተዋወቅ፣ ለመጠበቅና ለቀጣይ ትውልድ  ለማስተላለፍ የተነደፈ ድህርገፅ ነው።</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/main.js"></script>
+    
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+    </script>
+    <script src="../assets/js/afar-book.js"></script>
+</body>
+</html>

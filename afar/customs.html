@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qafarre - Qafarak Qaada-Madqa  | Abuk Raqti Qadli</title>
+    <meta name="description" content="Learn about Mada'a, the traditional customary law system of the Afar people governing conflict resolution, marriage, inheritance, and social order">
+    <link rel="icon" href="../assets/images/favicon.png" type="image/x-icon">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    
+     <style>
+        :root {
+            --primary-blue: #1a3a5c;
+            --secondary-blue: #2c5f7c;
+            --accent-gold: #ffd700;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f9fa;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            padding: 15px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand img { height: 50px; }
+        
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover { color: var(--accent-gold) !important; }
+        
+        .language-selector {
+            display: flex;
+            gap: 10px;
+            margin-left: 20px;
+        }
+        
+        .lang-btn {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .lang-btn:hover, .lang-btn.active {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+        
+        .page-header {
+            background: linear-gradient(rgba(26,58,92,0.85), rgba(44,95,124,0.9)), url('https://images.unsplash.com/photo-1589391886645-d65141b1e862?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .customs-section {
+            padding: 60px 0;
+        }
+        
+        .law-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            height: 100%;
+            border-left: 4px solid var(--accent-gold);
+            margin-bottom: 30px;
+        }
+        
+        .law-card h3 {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .law-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .principle-box {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .principle-box i {
+            font-size: 40px;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+        
+        .principle-box h4 {
+            margin-bottom: 10px;
+        }
+        
+        /* Mada'a Cards with Tables */
+        .madaa-card {
+            background: white;
+            border-radius: 15px;
+            padding: 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            height: 100%;
+            transition: all 0.3s ease;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .madaa-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(26, 58, 92, 0.15);
+        }
+        
+        .madaa-card.highlight {
+            border: 2px solid var(--accent-gold);
+        }
+        
+        .madaa-header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 20px 20px 15px;
+            text-align: center;
+        }
+        
+        .madaa-header h4 {
+            margin: 0 0 5px;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: white;
+        }
+        
+        .madaa-subtitle {
+            margin: 0;
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+        
+        .madaa-table {
+            padding: 15px;
+            flex-grow: 1;
+        }
+        
+        .madaa-table table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+        
+        .madaa-table th {
+            background: var(--primary-blue);
+            color: white;
+            padding: 10px 8px;
+            font-weight: 600;
+            text-align: left;
+            font-size: 0.85rem;
+        }
+        
+        .madaa-table td {
+            padding: 8px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .madaa-table tr:last-child td {
+            border-bottom: none;
+        }
+        
+        .madaa-table tr:hover td {
+            background-color: rgba(26, 58, 92, 0.03);
+        }
+        
+        .madaa-table td:first-child {
+            font-weight: 500;
+            color: #333;
+        }
+        
+        .madaa-table td:last-child {
+            font-weight: 600;
+            color: var(--primary-blue);
+            text-align: right;
+        }
+        
+        .btn-madaa {
+            background: transparent;
+            color: var(--primary-blue);
+            border: none;
+            border-top: 1px solid #eee;
+            padding: 15px 20px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            text-align: center;
+            margin-top: auto;
+        }
+        
+        .btn-madaa:hover {
+            background: var(--primary-blue);
+            color: white;
+        }
+        
+        /* Modal Overlay */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 9999;
+            overflow-y: auto;
+            padding: 20px;
+            backdrop-filter: blur(8px);
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .madaa-modal-container, .general-modal-container {
+            background: white;
+            border-radius: 20px;
+            max-width: 800px;
+            width: 90%;
+            max-height: 85vh;
+            margin: 40px auto;
+            position: relative;
+            animation: slideUp 0.4s ease;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            z-index: 10;
+            backdrop-filter: blur(5px);
+        }
+        
+        .modal-close:hover {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+            transform: rotate(90deg);
+        }
+        
+        .madaa-modal-header, .general-modal-header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 35px 30px 25px;
+            text-align: center;
+        }
+        
+        .madaa-modal-icon, .general-modal-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            border: 3px solid var(--accent-gold);
+        }
+        
+        .madaa-modal-icon i, .general-modal-icon i {
+            font-size: 32px;
+            color: var(--accent-gold);
+        }
+        
+        .madaa-modal-header h2, .general-modal-header h2 {
+            margin: 0 0 8px;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: white;
+        }
+        
+        .madaa-modal-header p, .general-modal-header p {
+            margin: 0;
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+        
+        .madaa-modal-body, .general-modal-body {
+            padding: 30px;
+            overflow-y: auto;
+        }
+        
+        .madaa-table-container {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            margin-bottom: 20px;
+        }
+        
+        .madaa-table-container table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0;
+        }
+        
+        .madaa-table-container thead {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+        }
+        
+        .madaa-table-container th {
+            padding: 15px !important;
+            font-weight: 600;
+            font-size: 1rem;
+            text-align: left;
+            border: none !important;
+        }
+        
+        .madaa-table-container td {
+            padding: 12px 15px !important;
+            vertical-align: middle;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .madaa-table-container tbody tr:hover {
+            background-color: rgba(26, 58, 92, 0.03);
+        }
+        
+        .madaa-table-container tbody tr:nth-child(even) {
+            background-color: #fafbfc;
+        }
+        
+        .madaa-table-container td:first-child {
+            font-weight: 500;
+            color: #333;
+        }
+        
+        .madaa-table-container td:nth-child(2) {
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+        
+        .madaa-table-container td:nth-child(3) {
+            color: #666;
+        }
+        
+        .madaa-modal-note, .modal-note {
+            text-align: center;
+            color: #888;
+            font-size: 0.85rem;
+            margin: 0;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+        
+        /* Overview Sections for General Modal */
+        .overview-section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .overview-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .overview-section h3 {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .overview-section h4 {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin: 15px 0 5px;
+            font-size: 1.1rem;
+        }
+        
+        .overview-section p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .overview-section ul, .overview-section ol {
+            color: #666;
+            line-height: 1.8;
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .overview-section li {
+            margin-bottom: 8px;
+        }
+        
+        .version-item {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            border-left: 4px solid var(--accent-gold);
+        }
+        
+        .version-item h4 {
+            margin-top: 0;
+        }
+        
+        .footer {
+            background: #0f2640;
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer h5 { color: var(--accent-gold); margin-bottom: 20px; }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li { margin-bottom: 10px; }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover { color: var(--accent-gold); }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: #aaa;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-blue);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 99;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        @media (max-width: 768px) {
+            .page-header h1 { font-size: 2.5rem; }
+            .madaa-modal-container, .general-modal-container { margin: 20px auto; }
+            .madaa-modal-header, .general-modal-header { padding: 25px 20px 20px; }
+            .madaa-modal-header h2, .general-modal-header h2 { font-size: 1.5rem; }
+            .madaa-modal-body, .general-modal-body { padding: 20px; }
+            .madaa-table-container th, .madaa-table-container td { padding: 10px !important; font-size: 0.85rem; }
+            .madaa-table table { font-size: 0.85rem; }
+            .madaa-table th, .madaa-table td { padding: 8px 5px; }
+        }
+       
+    </style>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="canonical" href="https://YOUR-DOMAIN.com/afar/customs.html">
+    <meta property="og:title" content="Qafarre - Qafarak Qaada-Madqa  | Abuk Raqti Qadli">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://YOUR-DOMAIN.com/assets/images/culture/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 50'%3E%3Crect width='150' height='50' rx='5' fill='%23ffd700'/%3E%3Ctext x='75' y='30' font-family='Arial' font-size='14' fill='%231a3a5c' text-anchor='middle' font-weight='bold'%3EAfar Culture%3C/text%3E%3C/svg%3E" alt="Afar Culture" loading="lazy" decoding="async">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Ugtuma</a></li>
+                    <li class="nav-item"><a class="nav-link" href="culture.html">Qaada-Gadda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="customs.html">Qafarre-Madqa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Tasaawir</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Net Ongoorowa</a></li>
+                </ul>
+                <div class="language-selector">
+                    <a href="../afar/customs.html" class="lang-btn">Afar</a>
+                    <a href="../am/customs.html" class="lang-btn">አማርኛ</a>
+                    <a href="../en/index.html" class="lang-btn active">English</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+    <div class="container">
+        <h1 data-aos="fade-up">Qafarre - Qaada-Madqa</h1>
+        <p data-aos="fade-up" data-aos-delay="100" style="
+            text-align: justify;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            color: white;
+            font-size: 1.1rem;
+            line-height: 1.9;
+            word-break: break-word;">
+            <p class="hero-sub hero-animate delay-1" style="font-size: medium;">
+            Qafar ummatta abuuy akaakayyuh edde xiinak <br> temeteeh uxih edde xintah tan 
+            Qafarre Madqa</p>
+
+        </p>
+    </div>
+</section>
+
+    <!-- Introduction -->
+    <section class="customs-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <img src="../assets/images/culture/mablo.png" alt="Elders Council" style="width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" loading="lazy" decoding="async">
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h2 style="color: var(--primary-blue); font-weight: 700; margin-bottom: 20px;"><span style="font-family: 'Times New Roman', serif; font-family: 'Times New Roman', serif;">Qafarre Macaay?</span></h2>
+                    <p style="color: #666; line-height: 1.8; margin-bottom: 20px;"><span style="color: #A813B7;">Qafarre</span><span style="font-family: 'Times New Roman', serif; font-size: 18px;"> deqsittam Qafar ummatta abuuy akaakayyuh qunxxah kaxxam edde xiinissaah, umaane edde kalaltaah, toomem edde taymaaqeh tan abuk raqti <span style="font-weight: bold;">'Ganuunuy'</span> mango daboonah ankuttube kal makaabon aliilih luk sugte.</span></p>
+                    <p style="color: #666; line-height: 1.8; margin-bottom: 20px;"><span style="font-family: 'Times New Roman', serif; font-size: 18px;">Awayih uddur tunkuttubem dubuh hinnay Qasriinot culusak Galli Marok UNSCO (Yuniskoh) mamaxxaga kah geytannah tu taaxago kee doolat xagorti elle taamitak geytimta caddo gufteh geytimta.</span>
+                    <span style="font-family: 'Times New Roman', serif; font-size: 18px;">Ta madqay amolladih Qafarrel tamixxigeeh, addal kaaduk darifaak dariifal dagoo baxsa luk 5 takkek addafakoot ta Weebsayitil geetton. Ta Madqay nek dumi mari ankuttube kal horak horal tabk nee gufteh tani, nanu kaadu asaaku edde tan caddok muxxi kusaaqittey, qasriino kee teknoolojit antifiquk dadlisnaah, baye kallam faxximtam kassisna.</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Principles -->
+    <section class="customs-section" style="background: #f0f4f8;">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: var(--primary-blue); font-weight: 700;" data-aos="fade-up">Qafarrek rakiibô radmooma </h2>
+            <br>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="principle-box">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Wagari (Mablo)</h4>
+                        <p><span style="color: #c2b280; font-family: 'Times New Roman', serif;">Wagari/Mablok aharsi hadaf uneyna digalaanamak muxxi namma marih fanat salaam kee bica hadlaanama</span></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="principle-box">
+                        <i class="fas fa-coins"></i>
+                        <h4>Maruuso /Mamqa</h4>
+                        <p><span style="font-family: 'Times New Roman', serif; color: #c2b280;">Arrabak xabba haanam 5 feerak sehdaytul bahen baatil timixxige digaala le.
+                            </span></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="principle-box">
+                        <i class="fas fa-users"></i>
+                        <h4>Digaala Takkuqem Kedo</h4>
+                        <p><span style="font-family: 'Times New Roman', serif; color: #c2b280;">Qafarrel, faxe baatil kee hoxak digaala (qaaqa) elle raddam dubuh hoxe num hinnay kah yaabuke kedo.</span></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="principle-box">
+                        <i class="fas fa-gavel"></i>
+                        <h4>Idoolâ Doori</h4>
+                        <p><span style="font-family: 'Times New Roman', serif; color: #c2b280;">Qafarrel faxe malkitik margaqa beytam <span style="font-weight: bold;"> Makaabonul</span> tamixxige idoolay ayyunti addal kaxxa massakaxxa le.
+                     </span></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="principle-box">
+                        <i class="fas fa-balance-scale"></i>
+                        <h4>Cokmi Gexsit</h4>
+                        <p><span style="font-family: 'Times New Roman', serif; color: #c2b280;">Cokmi elle yakkem duma macak maca iyyenih sugeniih, axcuk madqa akkuk temeete margaqooqi.! </span></p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="principle-box">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Qadli kee Damiir</h4>
+                        <p><span style="font-family: 'Times New Roman', serif; color: #c2b280;">Qaffarel Mablo kaxxaam qadlil takke. Umam baahe mara kee elle baahen mara yalla kasak cakkit yaaban.
+                  </span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+           <!-- Afar Mada'a (Qafarre) - 5 Versions with Tables -->
+<section class="customs-section" style="background: #f0f4f8;">
+    <div class="container">
+        <h2 class="text-center mb-4" style="color: var(--primary-blue); font-weight: 700;" data-aos="fade-up">Qafarre – Qafarak Abuk-Raqti (Madqa)</h2>
+        <p class="text-center mb-5" data-aos="fade-up" style="color: #666; max-width: 800px; margin-left: auto; margin-right: auto;">
+        Qafar Madqooqi sittat 5 takke. Takkay ikkah baxsi keenik kaxxaam dagooh, 
+        axcih digaala edde meklan saqih qaynat kee mangak biso baxsa mali. Kulli dariifal mangih lon saqa, axcih<span style="color: #367588; text-align: left; font-size: 14px; text-align: center; font-weight: bold; font-family: 'Times New Roman',"> Gaala, Laa kee  Wadar</span> kinnuk ahaak gubal elle tablen innal tan.</span>
+        </p>
+        </p>
+        <div class="row">
+
+
+            <!-- Version 1 - Burqili Madqa -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="madaa-card">
+                        <div class="madaa-header">
+                            <h4>Burqili Madqa</h4>
+                            <p class="madaa-subtitle">Burqili Madqal arrabaak xabba haanam sehdayti rooci fan mekla edde takkem qasa wadara</p>
+                        </div>
+                        <div class="madaa-table">
+                           <table>
+                            <tr><th>Qellata /baatili </th><th>Mekla/Digaala</th></tr>
+                            <tr><td>Sahdayti Rooci (Diyata)</td><td>3000 baklo</td></tr>
+                            <tr><td>Xagara (xicka)</td><td>750 baklo </td></tr>
+                            <tr><td>Namma inti (kattek)</td><td>750 baklo</td></tr>
+                            <tr><td>Namma gaba (Kattek)</td><td>750 baklo</td></tr>
+                        </table>
+                        </div>
+                        <button class="btn-madaa" onclick="openMadaaTableModal(1)">
+                            <i class="fas fa-table me-2"></i>Inkih Tan Madqah Akkel Xukkut
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Version 2 - Afkiqek Maqad -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="madaa-card">
+                        <div class="madaa-header">
+                            <h4>Afkiqek-Maqadih Madqa</h4>
+                            <p class="madaa-subtitle">Afkiqek-Maqadih Madqak Meklaali</p>
+                        </div>
+                        <div class="madaa-table">
+                            <table>
+                            <tr><th>Qellata /baatili </th><th>Mekla/Digaala</th></tr>
+                            <tr><td>Sahdayti Rooci (Diyata)</td><td>3000 baklo</td></tr>
+                            <tr><td>Xagara (xicka)</td><td>750 baklo </td></tr>
+                            <tr><td>Namma inti (kattek)</td><td>750 baklo</td></tr>
+                            <tr><td>Namma gaba (Kattek)</td><td>750 baklo</td></tr>
+                        </table>
+                        </div>
+                        <button class="btn-madaa" onclick="openMadaaTableModal(2)">
+                            <i class="fas fa-table me-2"></i>Inkih Tan Madqah Akkel Xukkut
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Version 3 - Buxxuto Madqa -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="madaa-card">
+                        <div class="madaa-header">
+                            <h4>Buxxuto-Baxih Madqa</h4>
+                            <p class="madaa-subtitle">Madqak Qillatitte kee Digaala/Mekla ahak gubal geetton</p>
+                        </div>
+                        <div class="madaa-table">
+                            <table>
+                            <tr><th>Qellata /baatili </th><th>Buxxuto-Baxih Madqak Meklaali/Digaala</th></tr>
+                            <tr><td>Sahdayti Rooci (Diyata)</td><td>3000 baklo</td></tr>
+                            <tr><td>Xagara (xicka)</td><td>750 baklo </td></tr>
+                            <tr><td>Namma inti (kattek)</td><td>750 baklo</td></tr>
+                            <tr><td>Namma gaba (Kattek)</td><td>750 baklo</td></tr>
+                        </table>
+                        </div>
+                        <button class="btn-madaa" onclick="openMadaaTableModal(3)">
+                            <i class="fas fa-table me-2"></i>Inkih Tan Madqah Akkel Xukkut
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Version 4 - Debnek Weeqiima -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="madaa-card">
+                        <div class="madaa-header">
+                            <h4>Debnek-Weeqiimih Madqa</h4>
+                            <p class="madaa-subtitle">Debnek-Weeqiimih Madqak Qillatitte kee Digaala/Mekla ahak gubal geetton</p>
+                        </div>
+                        <div class="madaa-table">
+                            <table>
+                            <tr><th>Qellata /baatili</th><th>Mekla/Digaala</th></tr>
+                            <tr><td>Sahdayti Rooci (Diyata)</td><td>3000 baklo</td></tr>
+                            <tr><td>Xagara (xicka)</td><td>750 baklo </td></tr>
+                            <tr><td>Namma inti (kattek)</td><td>750 baklo</td></tr>
+                            <tr><td>Namma gaba (Kattek)</td><td>750 baklo</td></tr>
+                        </table>
+                        </div>
+                        <button class="btn-madaa" onclick="openMadaaTableModal(4)">
+                            <i class="fas fa-table me-2"></i>Inkih Tan Madqah Akkel Xukkut
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Version 5 - Badoyta Madqa -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="madaa-card">
+                        <div class="madaa-header">
+                            <h4>Badoyta-Meelah Madqa</h4>
+                            <p class="madaa-subtitle">Badoyta-Meelah Madqak Qillatitte kee Digaala/Mekla ahak gubal geetton</p>
+                        </div>
+                        <div class="madaa-table">
+                            <table>
+                            <tr><th>Qellata /baatili </th><th>Mekla/Digaala</th></tr>
+                            <tr><td>Sahdayti Rooci (Diyata)</td><td>3000 baklo</td></tr>
+                            <tr><td>Xagara (xicka)</td><td>750 baklo </td></tr>
+                            <tr><td>Namma inti (kattek)</td><td>750 baklo</td></tr>
+                            <tr><td>Namma gaba (Kattek)</td><td>750 baklo</td></tr>
+                        </table>
+                        </div>
+                        <button class="btn-madaa" onclick="openMadaaTableModal(5)">
+                            <i class="fas fa-table me-2"></i>Inkih Tan Madqah Akkel Xukkut
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Version 6 - General Afarre Mada'a Overview -->
+                <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="madaa-card highlight">
+                        <div class="madaa-header">
+                            <h4>Amolladih 5 Madqah Addafakoot</h4>
+                        </div>
+                        <div class="madaa-table">
+                            <p> <span style=" font-family: 'Times New Roman', Times, serif;">Ta madqooqi gabat leh yan marak, kutbeh gaaboysaanam faxximte.
+                                Too gaaboysoy namma gurral tekke, meqe malcina liggida beyte
+                                Tohum sanat 2000-2006  fan kinni. Woo gaabooyso,  elle  
+                                    tekke namma gurrah tu gacte tet tekkek, madqooqi 
+                                    elle taamitta rasitté fan gexak gaaboysimtem kee, tet 
+                                    abnisak suge , marak tut tu, Samara magaalâ fan 
+                                    baahak , esserik - gacsal gaabowtem tekke.</span></p>
+                        </div>
+                        <button class="btn-madaa" onclick="openGeneralMadaaModal()">
+                            <i class="fas fa-book-open me-2"></i>Addafakoot
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+        
+        </div>
+    </section>
+
+    <!-- Areas of Application 
+    <section class="customs-section" style="background: #f0f4f8;">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: var(--primary-blue); font-weight: 700;" data-aos="fade-up">Areas Governed by Mada'a</h2>
+            <div class="row">
+                
+                
+                <div class="col-md-6 mb-4" data-aos="fade-up">
+                    <div class="law-card">
+                        <h3><i class="fas fa-hand-fist me-2" style="color: var(--accent-gold);"></i> Assault & Injury</h3>
+                        <p>Specific compensation amounts are prescribed for different types of injuries, from minor wounds to permanent disability or disfigurement.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="law-card">
+                        <h3><i class="fas fa-pastafarianism me-2" style="color: var(--accent-gold);"></i> Property & Livestock</h3>
+                        <p>Rules cover theft, damage to property, grazing rights, water access, and the use of communal resources like pastureland and wells.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4" data-aos="fade-up">
+                    <div class="law-card">
+                        <h3><i class="fas fa-venus-mars me-2" style="color: var(--accent-gold);"></i> Sexual Offenses</h3>
+                        <p>Mada'a addresses issues of adultery, rape, and other sexual misconduct, with compensation and social sanctions as primary responses.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="law-card">
+                        <h3><i class="fas fa-dove me-2" style="color: var(--accent-gold);"></i> Peace Treaties</h3>
+                        <p>Formal procedures exist for negotiating and concluding peace agreements between clans, including ritual elements that make the agreement binding.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>-->
+
+    <!-- The Council of Elders 
+    <section class="customs-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2 mb-4" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1576485375217-d6a95e34d043?ixlib=rb-4.0.3&auto=format&fit=crop&w=1072&q=80" alt="Elders Council" style="width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.15);" loading="lazy" decoding="async">
+                </div>
+                <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+                    <h2 style="color: var(--primary-blue); font-weight: 700; margin-bottom: 20px;">The Council of Elders (Mada'a Abba)</h2>
+                    <p style="color: #666; line-height: 1.8; margin-bottom: 20px;">The Mada'a Abba (literally "fathers of the law") are the custodians and interpreters of customary law. These are men who have earned respect through their wisdom, knowledge, and impartiality.</p>
+                    <p style="color: #666; line-height: 1.8; margin-bottom: 20px;">When a dispute arises, parties select elders to hear their case. The elders listen to testimony, consult precedents, and deliberate before issuing a binding decision. Their authority derives from community consensus rather than coercive power.</p>
+                    <p style="color: #666; line-height: 1.8;">The council's primary goal is to restore harmony. Even when compensation is ordered, it is accompanied by rituals of reconciliation that formally end the dispute and restore normal relations between the parties.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>About Afar Culture</h5>
+                    <p style="color: #c2b280; font-size: 12px;"> Qafar ummattak Qaada-gaddih daaran dacrisaanamaay,sanaditteh haak tabasaanam nek hadafa.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Ugtuma</a></li>
+                        <li><a href="culture.html">Qaada-Gadda</a></li>
+                        <li><a href="customs.html">Qafarre-Madqa</a></li>
+                        <li><a href="/afar/gallery.html">Tasaawir</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>Resources</h5>
+                    <ul class="footer-links">
+                        <li><a href="gallery.html">Tasaawir</a></li>
+                        <li><a href="#">Xaagu</a></li>
+                        <li><a href="#">Kutbeeba</a></li>
+                        <li><a href="#">Kusaqitte</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> Samara Qafar Rakaakay</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@afarculture.org</li>
+                        <li><i class="fas fa-phone me-2"></i> +251 000 000000</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Qafar Qaada | Afar Culture. Ikoytiini-Gar Dacayrit Le</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- ============================================== -->
+    <!-- MODAL 1: Mada'a Table Modal (for 5 versions)    -->
+    <!-- ============================================== -->
+    <div class="modal-overlay" id="madaaTableModal" onclick="closeMadaaTableModal()">
+        <div class="madaa-modal-container" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeMadaaTableModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="madaa-modal-header" id="madaaModalHeader">
+                <div class="madaa-modal-icon">
+                    <i class="fas fa-scroll"></i>
+                </div>
+                <h2 id="madaaModalTitle">Burqili Madqa</h2>
+                <p id="madaaModalSubtitle">Camel-Based Compensation • Traditional Afar Customary Law</p>
+            </div>
+            
+            <div class="madaa-modal-body">
+                <p id="madaaModalDescription" style="color: #666; margin-bottom: 20px; font-style: italic; text-align: center;">
+                    Burqili Madqal arrabak tewqemik xabba haanam, biyakaay, Garqiinok rooci/Diyata (Biilu) fan takke digaala qasa wadarah meklan.
+                </p>
+                
+                <div id="madaaTableContainer" class="madaa-table-container">
+                    <!-- Table will be dynamically inserted here -->
+                </div>
+                
+                <p class="madaa-modal-note">
+                    <i class="fas fa-info-circle me-1"></i>
+                    <span id="madaaModalNote">Note: These are traditional values. Actual compensation may vary by region and specific circumstances.</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================== -->
+    <!-- MODAL 2: General Afarre Mada'a Overview Modal   -->
+    <!-- ============================================== -->
+    <div class="modal-overlay" id="generalMadaaModal" onclick="closeGeneralMadaaModal()">
+        <div class="general-modal-container" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeGeneralMadaaModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="general-modal-header">
+                <div class="general-modal-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <h2>Qafar Madqooqiy (5)</h2>
+                <p><span style="color: #f2f3f4;">Akkel Hayneh Nan MadqooqiK Baxxaqsa kee Elle kobxisen inni edde anuk addafak</span> </p>
+            </div>
+            <div class="general-modal-body">
+                
+                <!-- Culmeena - Introduction -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-globe-africa me-2"></i>Culmeena</h3>
+                    <p>Qafar ummattaa kee tet ardi, Farangi ku-amol-ayyok wadirillah, sidiica baaxol kurrumteh raqte. Tohim:-</p>
+                   <Span style="font-family: Georgia, 'Times New Roman', Times, serif;">    <ul>
+                     <li>1. Itoobboya</li>
+                        <li>2. Eretriya</li>
+                        <li>3. Jabuuti</li>
+                    </ul>
+                    <p>Eretriyaa kee Jabuuti namma Farangi (Tilyaan kee faransaawi) baxsitte baaxo kinni waqdi, Itoobboyah tu gactek, Qafar kee Qafar baaxo affara xiinissoh rakaakat kuram kurteh, baxambaxsitteh ten wohim:-</p>
+                    <ul>
+                        <li>1. Harara</li>
+                        <li>2. Shawa</li>
+                        <li>3. Wollo</li>
+                        <li>4. Tigraaya</li> </Span> 
+                    </ul>
+                    <p>Tohim irô gaboobi teetit abte baxambaxsa kinni waqdi, Qafar isaddal, isik isih sissin koona saltanat kee mango kedoodâ xaltak ballisih xiinissoosa kurruumak sugtem (Tribal Confederations) giddi sinni numma.</p>
+                    <p>Itoobboyal affara xiinissoh raakaakayat baxambaxsah sugte Qafar, inki xiinissoh raakaakayay teetil muggaqsime geyyiiy, isi muddaqiyanno konnaba elle daabisseek lakal, Eretriya edde anak koona raakaakayat baxambaxxsah ten loqo, mariiy rikel luk suge madqooqi, sittâ fan gacissi heenih, Qafar madqa akak axcuk affeysaanam faxxinte.</p>
+                </div>
+                
+                <!-- Koona Madqa - The Five Versions -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-scroll me-2"></i>Ta Koona Madqa Elle muden Baaxo </h3>
+                    <div class="version-item">
+                        <h4>1. Burqili Madqa</h4>
+                        <p><strong>Qaynata:</strong> Qiddik madqah alayto</p>
+                        <p><strong>Elle muden araca:</strong> Dammohoyta, Seekay, Daahim meelaay, Hadar mo</p>
+                        <p><strong>Mudde gaba:</strong> A madaqa koobaahissem Burqli</p>
+                        <p><strong>Rasitte kee baaxo:</strong> Eretriya, Itoobboya k kilbatti rasu kee 4hayto rasu</p>
+                    </div>
+                    
+                    <div class="version-item">
+                        <h4>2. Buxxuto Baxih Madqa</h4>
+                        <p><strong>Qaynata:</strong> Mogorr os kee daabuk fanah raqta baaxok rakub caxa xiqista aracal muden</p>
+                        <p><strong>Elle muden araca:</strong> Qarabtaay, qasa bakariiy, nassar kee qaginni</p>
+                        <p><strong>Mudde gaba:</strong> A madaqa koobaahissem Buxxutô Baxa Casana</p>
+                        <p><strong>Rasitte kee baaxo:</strong> Eretriya, Itoobboya k Awsi Rasuuy, Gabbi Rasuuy, Fanti Rasu kee Carri Rasu</p>
+                    </div>
+                    
+                    <div class="version-item">
+                        <h4>3. Afkigek Maqaadih Madqa</h4>
+                        <p><strong>Qaynata:</strong> Aysaqii tak walaqs andiqsi ta araca</p>
+                        <p><strong>Elle muden araca:</strong> Afkigek Maqaadaay, kee Aydaacissooy Qarkaytoh xiinak sugte</p>
+                        <p><strong>Rasitte kee baaxo:</strong> Awsi Rasuuy, Gabbi Rasuuy, Fanti Rasu kee Carri Rasu</p>
+                    </div>
+                    
+                    <div class="version-item">
+                        <h4>4. Bodoytâ Meelah Madqa</h4>
+                        <p><strong>Qaynata:</strong> Qaddaq aarak tewqo xiqsita araca</p>
+                        <p><strong>Elle muden araca:</strong> Qali Dawwaani Macammada</p>
+                        <p><strong>Rasitte kee baaxo:</strong> Carri Rasu</p>
+                    </div>
+                    
+                    <div class="version-item">
+                        <h4>5. Debnek-Weeqiimih Madqa</h4>
+                        <p><strong>Qaynata:</strong> Weeqiimi daqaar ak qadaylu xiqsita araca</p>
+                        <p><strong>Elle muden araca:</strong> Qali Qablis kee Qali Qarqi Macammada</p>
+                        <p><strong>Rasitte kee baaxo:</strong> Jabuuti kee Itoobboyak Gabbi Rasu</p>
+                    </div>
+                </div>
+                
+                <!-- Gaaboyso (Unification) -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-handshake me-2"></i>Gaaboyso (Sanat 2000-2006)</h3>
+                    <p>Ta madqooqi gabat leh yan marak, kutbeh gaaboysaanam faxximte. Too gaaboysoy namma gurral tekke, meqe malcina liggida beyte. Tohum sanat 2000-2006 fan kinni.</p>
+                    <p>Woo gaabooyso, elle tekke namma gurrah tu gacte tet tekkek, madqooqi elle taamitta rasitte fan gexak gaaboysimtem kee, tet abnisak suge marak tut tu, Samara magaalâ fan baahak, esserik-gacsal gaabowtem tekke.</p>
+                </div>
+                
+                <!-- Qafar Madqooqih Kinmaane kee Weeloola -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-star me-2"></i>Qafar Madqooqih Kinmaane kee Weeloola</h3>
+                    <ol>
+                        <li><strong>Naharsi weelo:</strong> Qafar madqooqi elle tamiixige, baatileyna, abbixekal, axeekal, digaaltu duddaamih duddo.</li>
+                        <li><strong>Nammayheele weelo:</strong> Uson elle yamixxigeeni abitto (commission) gorcii kee garci baxisak digaaltaama.</li>
+                        <li><strong>Sidocheele weelo:</strong> Qafar madqooqi elle tamiixige, galelway (umaane abaluk cate wayti) digaaltaama.</li>
+                        <li><strong>Fereeyheele weelo:</strong> Tet elle yaaxigeeni yekke baatilih, abte gaba dibuk hinnay, inkih tan kedo essertimtaamih tiya.</li>
+                        <li><strong>Konooyheele weelo:</strong> Uson elle yamixxigeeni, mabloh daffeyte caxá, urruu kee agabu akke waytek numuk gabah assagolli waaso aalle waytaama aymisen ken tekkek faxeemî may.</li>
+                        <li><strong>Leceeyheele weelo:</strong> Qafar madqooqi elle tamixxige, meklah madqan saqa, ufuylii kee ufuy malih nammâ kel baxissaamih tiya. Ufuymali lakqoh korâ kal, ufuyli lakqoh ma kora.</li>
+                        <li><strong>Malcinheele weelo:</strong> Qafar madqooqi elle tamixxige abtol asewaaway akke raariyya digaaltaama.</li>
+                    </ol>
+                </div>
+                
+                <!-- Qafar Madqak Mablö Qexsaya -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-gavel me-2"></i>Qafar Madqak Mablö Qexsaya</h3>
+                    <ol>
+                        <li><strong>Fiiruk:</strong> Waytó xayyowta</li>
+                        <li><strong>Nammeyhaak:</strong> Wayto bahtem loyna faxe waa num tekkek caxah muggaaqisan. Awka tekkek loyna bahit kaak iyyan.</li>
+                        <li><strong>Sidoc haak:</strong> Xayyowte waytoh caxá muggaqsimta</li>
+                        <li><strong>Ferey haak:</strong> Woo caxah ayroo kee arac muggaqsima</li>
+                        <li><strong>Konyhaak:</strong> Maró daffeıta waqdi, leek qayso, waytó le numuk/marak xayıoysâ yan</li>
+                        <li><strong>Leceyhaak:</strong> Yab haysite num kee edde numuk inkih mabbaxeyna baaha iyyan.</li>
+                        <li><strong>Malcin haak:</strong> Caxal, yab fiiruk waytó le exxah yaceen.</li>
+                        <li><strong>Bacarhaak:</strong> Af haysitaah, af kalsitah axcuk, yab tu kak waan exxah yaceen.</li>
+                        <li><strong>Saqal haak:</strong> Qagu namma exxah inkih yaceen.</li>
+                        <li><strong>Taban haak:</strong> Iyyeenim tah kinnii? Axcuk rade yab gabbaaqan.</li>
+                        <li><strong>Taban kee enekhaak:</strong> Rade yab agaaradak makeelisan.</li>
+                        <li><strong>Taban kee nammay haak:</strong> Yab wadu faxak raaqe inna? Ken afal yenbexe? Iyyan.</li>
+                        <li><strong>Taban kee sidoc haak:</strong> Yab giddih raaqek, sumaq marih yab yaabben.</li>
+                        <li><strong>Taban kee ferey haak:</strong> Sumaq waytimek xiiba absiisaanah.</li>
+                        <li><strong>Taban kee konoy haak:</strong> Yab haysite num waddiime kaa tekkek margaqa tantacowowe.</li>
+                        <li><strong>Taban kee lecey haak:</strong> Yabti margaqa, hayste num kee edde haysiten numul inkih gacsan.</li>
+                        <li><strong>Taban kee malcin haak:</strong> Edde cayye wayte exxa yoo-maxiqinna xayyoysan.</li>
+                        <li><strong>Taban kee bacar haak:</strong> Edde cabeenim faatacisan.</li>
+                    </ol>
+                </div>
+                
+                <!-- Digaalá -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-balance-scale me-2"></i>Digaalá</h3>
+                    <p>Ahak naharal mango waqdi; galab kak xagne koona madqay, Qafar ummatta akah xinta; digaalah tascasseeh, madqá elle lem canee kee meklá.</p>
+                    <p><strong>Ceellallo:</strong> Num toobokoyta isik qidde kedok num qidek, toh cané deqsitta.</p>
+                    <p>Qafár madqooqil, num qideenik biilu yakke. Biili, niqnal elle canel anfiddigek, xabbacowoheh meklal anfidigge yakke.</p>
+                    <p>Meklá, Qafar madqooqil, sahdayti, sahdaytul baaheemih namma migaq le. Rooci meklá diyat deqsittaah, xagar meklá xikcá deqsitta.</p>
+                </div>
+                
+                <!-- Bilu -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-coins me-2"></i>Bilu</h3>
+                    <p>Qafar num Qafar numih gabat rabe kaa tekkek, num qidde kedo MEGLÖ may abta áwya le.</p>
+                    <p>Megló addah kak orobte kedo, num kak rabe kedó fan gexak, meglo ken cultem kee, woo buxá nerraay nefdiga axcuk temeetem, ken yaysixxigen.</p>
+                </div>
+                
+                <!-- Madqooqî Xaaqu -->
+                <div class="overview-section">
+                    <h3><i class="fas fa-users me-2"></i>Madqooqî Xaagu Kak Aben Kaslê</h3>
+                    
+                    <h4>1. Burqili Madqah</h4>
+                    <ul><li>Gifta Yaasiin Macammad Acaw</li><li>Qiise Qabdulkaadir Cammadu</li><li>Qali Acaw Qali</li></ul>
+                    
+                    <h4>2. Buxxutö Baxih Madqah</h4>
+                    <ul><li>Gifta Canfaxe Qasawkaytu</li><li>Macammad Qabdu</li><li>Qali Yuusuf Acaw</li></ul>
+                    
+                    <h4>3. Afkigek/Magaadih Madqah</h4>
+                    <ul><li>Gifta Aboobakar Walle</li><li>Qumar Caté</li><li>Cabiib Farag</li></ul>
+                    
+                    <h4>4. Bodaytâ Meelah Madqah</h4>
+                    <ul><li>Gifta Malo Seeko</li><li>Sulte Celem M/d Boddayya</li><li>Haj Qumar Macammad Boddayya</li></ul>
+                    
+                    <h4>5. Debnek/Weeqimih Madqa</h4>
+                    <ul><li>Gifta Qumar Buxah abba (Q.A.Rak Gabbi Rasu)</li><li>Desta Sheceem (Q.A.Rak Gabbi Rasu)</li><li>Qasnum Walle (Q.A.Rak Gabbi Rasu)</li><li>Gifta Qali Acmad Meeko (Jabuutih Ummuunok-Tagorri)</li></ul>
+                </div>
+                
+                <p class="modal-note">
+                    <i class="fas fa-info-circle me-1"></i>
+                    Source: General Afarre-Mada'a Documentation • Qaada kee Turiizim Biiro & Qadli Biiro
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/main.js"></script>
+    
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+        
+        // ==============================================
+// MADA'A DATA FOR 5 VERSIONS (NO NOTES COLUMN)
+// ==============================================
+const madaaFullData = {
+    
+    1: {
+        title: 'Burqili Madqak meklaali',
+        subtitle: 'Burqili Madqal Madqal Qellatitte Digaala (Mekla) ahak gubal geetton.',
+        description: 'Burqili Madqal arrabaak xabba haanam sehdayti rooci fan mekla edde takkem qasa wadara!',
+        note: 'Kassis: Ta madqa mangih Qasa wadaral madqaan way, sittingeyil lakqol akkiiy gersi saqal akki takkeh!',
+        table: [
+            ['Sahdayti-Rooci - Lab num', '3000 baklo'],
+            ['Sahdaytu-Rooci - Say num', '1,500 baklo'],
+            ['Sahdaytu-Rooci - Sooniba', '3,750 baklo'],
+            ['Namma inti', '750 baklo'],
+            ['Nammi iba', '750 baklo'],
+            ['Namma gaba', '750 baklo'],
+            ['Namma Ayti', '750 baklo'],
+            ['Muxii kee Labna', '750 baklo'],
+            ['Arraba', '750 baklo'],
+            ['Sana Katek', '300 baklo'],
+            ['Dagâ sokto', '250 baklo'],
+            ['Gubi sokto', '300 baklo'],
+            ['Kamuusu', '300 baklo'],
+            ['Feeraari - Gili', '500 baklo'],
+            ['Feeraari - geeri', '200 baklo'],
+            ['Moddiin', '120 baklo'],
+            ['Gubi Moddin', '180 baklo'],
+            ['Tassuuli maqanxá', '60 baklo'],
+            ['Caarí maaqiyo', '50 baklo'],
+            ['Qaxa', '40 baklo'],
+            ['Masangalê lafá', '30 baklo'],
+            ['Xukcunto', '140 baklo'],
+            ['Dadaba', '120 baklo'],
+            ['Angu - saynum', '500 baklo'],
+            ['Angu - labnum', '300 baklo'],
+            ['Qanxix (caxxa)', '30 baklo'],
+            ['Qanxix (Gilé)', '40 baklo'],
+            ['Dayli sabbatah fakeenik', '50 baklo'],
+            ['Lafâ baxá akak tewqek', '60 baklo'],
+            ['Koomam', '10 baklo'],
+            ['Xagorti kalti (saynumuk)', '20 baklo'],
+            ['Filla (gilet xaggiimek)', '40 baklo'],
+            ['Sarba (xaggimtek)', '40 baklo'],
+            ['Deega (xaggimtek)', '50 baklo'],
+            ['Caray (xaggimek)', '40 baklo'],
+            ['Iba/gaba', '1,000 baklo'],
+            ['Maacisso', '120 baklo'],
+            ['Maacissot boyli orbek', '1,200 baklo'],
+            ['Silac maleh', '-'],
+            ['Qasgaba', '-'],
+            ['Foocat', '60 baklo'],
+            ['Kaatum teellek', '70 baklo'],
+            ['Kummuqussa', '-'],
+            ['Uma arac', '10 baklo'],
+            ['Sahlin arac', '5 baklo'],
+            ['Giqi (Testa)', '10 baklo'],
+            ['Ibi atka', '-'],
+            ['Kabellak gasiyyo', '10 baklo'],
+            ['Iló', '10 baklo'],
+            ['Tika', '8 baklo'],
+            ['Baarô buureyta', '10 baklo'],
+            ['Daggeyta', '6 baklo'],
+            ['Gilé (siibó)', '15 baklo'],
+            ['Seefi (siibó)', '20 baklo'],
+            ['Macaxu (gasiyyo)', '30 baklo'],
+            ['Halangi', '15 baklo'],
+            ['Akata', '5 baklo'],
+            ['Girâ tiqó kee ascossa', '500 baklo'],
+            ['Soola num tekkek', '10 baklo'],
+            ['Daffeya', '15 baklo'],
+            ['Qaxah yan num tekkek', '20 baklo'],
+            ['Saynum tekkek', '30 baklo'],
+            ['Aroowu - qable waytek', '6 baklo'],
+            ['Aroowu - Qabaltek', '10 baklo'],
+            ['Lifqi - Qabaltek', '5 baklo'],
+            ['Lifqi - Qable waytek', '1 baklo'],
+            ['Qawulu', '40 baklo'],
+            ['Leê kumma', '120 baklo'],
+            ['Gennaaqoytá caylisaanam', '40 baklo'],
+            ['Gennaaqoytat le fayxiik yangooroweenim', '6 baklo'],
+            ['Gennaaqoytak fidô fayxih, gabah yabbixeenim', '10 baklo'],
+            ['Gennaaqoytá fidô fayxih yaabisaanam', '10 baklo'],
+            ['Gennaaqoytal fidô fayxih qari culaanam', '10 baklo'],
+            ['Dudde Baxuwwa Caylisaanam - bikir', '75 baklo'],
+            ['Dudde Baxuwwa Caylisaanam - edde teedeqek', '75 baklo'],
+            ['Gufe wayte awká', '250 baklo'],
+            ['Lab num awká', '750 baklo'],
+            ['Alá garqimtek', '97 baklo'],
+            ['Sagá garqimtek', '33 baklo'],
+            ['Idá garqimtek', '3 baklo'],
+            ['Reytá garqimtek', '3 baklo'],
+            ['Mangassi garqimek', '43 baklo'],
+            ['Farasa garqimek', '33 baklo'],
+            ['Okló garqimtek', '130 baklo'],
+            ['Bakli garqimtek', '130 baklo'],
+            ['Dorrahi', '1 baklo'],
+            ['Kayyu', '100 baklo'],
+            ['Rakuubu', '170 baklo'],
+            ['Kayyu (valuable)', '180 baklo'],
+            ['Caras Sagá', '100 baklo'],
+            ['Farasa (alt)', '180 baklo'],
+            ['Bakli (alt)', '180 baklo'],
+            ['Danana', '50 baklo'],
+            ['Deberi qisi aaxaguk abeenik', '10 baklo'],
+            ['Ereri', '10 baklo'],
+            ['Qayni', '10 baklo'],
+            ['Bedu - giral', '40 baklo'],
+            ['Bedu - gilel', '30 baklo'],
+            ['Xigló', '1 baklo'],
+            ['Daru', '10 baklo'],
+            ['Guyaaca/naasu', '10 baklo'],
+            ['Agra', '10 baklo'],
+            ['Kirá', '11 baklo'],
+            ['Sará, fiddima', '4 baklo'],
+            ['Siyaakata', '4 baklo'],
+            ['Lakqó', '4 baklo'],
+            ['Silaaca', '4 baklo'],
+            ['Maaqo', '4 baklo'],
+            ['Silac kaafir innal katek', '120 baklo'],
+            ['Kusrá (minor)', '40 baklo'],
+            ['Tamirto', '40 baklo'],
+            ['Garraytó', '40 baklo'],
+            ['Iraawô Caxá', '30 baklo'],
+            ['Dabqi', '120 baklo'],
+            ['Caxxa', '1 baklo'],
+            ['Intimali markassa', '10 baklo'],
+            ['Iba-mali mandaada', '10 baklo'],
+            ['Afleyta gilal', '10 baklo'],
+            ['Afleyta cagay', '20 baklo'],
+            ['Kabella', '10 baklo'],
+            ['Dora', '10 baklo'],
+            ['Targá', '30 baklo'],
+            ['Uguçu', '10 baklo'],
+            ['Malabxaa', '10 baklo'],
+            ['Dessó', '10 baklo'],
+            ['Xaafu', '10 baklo'],
+            ['Galel wayti (cate wayti)', '10 baklo'],
+            ['Qunxa biyak tekkek', '30 baklo'],
+            ['Fanaafanah tanim tekkek', '100 baklo'],
+            ['Giffitam tekkek', '100 baklo'],
+            ['Rooci edde yewqek', '10 baklo'],
+            ['Mirá', '10 baklo'],
+            ['Hawi', '10 baklo'],
+            ['Itta-ceele way', '10 baklo'],
+            ['Aysacowwa', '270 baklo'],
+            ['Rooci edde yewqek (alt)', '270 baklo'],
+            ['Rado edde tekkek', '250 baklo']
+        ]
+    },
+    2: {
+        title: 'Afkiqek-Maqadih Madqa',
+        subtitle: 'Afkiqek-Maqadih Madqal Qellatitte Digaala (Mekla) ahak gubal geetton.',
+        description: 'Afkiqek-Maqadih Madqal arrabaak xabba haanam sehdayti rooci fan mekla edde takkem Gaala!',
+        note: 'Kassis: Ta madqa mangih Qasa wadaral madqaan way, sittingeyil lakqol akkiiy gersi saqal akki takkeh',
+        table: [
+            ['Sahdaytu Rooci - Lab num', '100 ala'],
+            ['Sahdaytu Rooci - Say num', '50 ala'],
+            ['Namma inti', '50 laa'],
+            ['Nammi iba', '50 laa'],
+            ['Namma gaba', '50 laa'],
+            ['Nammaytik maabba (ragidik)', '50 laa'],
+            ['Muxii kee baxxe', '50 laa'],
+            ['Arraba ragidik kattek', '50 laa'],
+            ['Sana (cadoytal katek)', '12 laa'],
+            ['Dagâ sokto inkih kattek', '13 laa'],
+            ['Gubi sokto inkih kattek', '13 laa'],
+            ['Kamuusu', '12 laa'],
+            ['Feeraari - Gili', '12 laa'],
+            ['Feeraari - geeri feeraari', '10 laa'],
+            ['Moddiini - Dagâ tasuuli', '2 laa'],
+            ['Gubi', '-'],
+            ['Tassuuli maqanxá', '-'],
+            ['Caarí maaqiyo', '1 saga'],
+            ['Qaxa', '2 laa'],
+            ['Masangalê lafá', '2 laa'],
+            ['Xukcunto', '1 saga'],
+            ['Dadaba', '1 saga'],
+            ['Angu - saynum', '50 laa'],
+            ['Angu - labnum', '50 laa'],
+            ['Qanxix (caxxa)', '1 saga'],
+            ['Qanxix (Gilé)', '3 laa'],
+            ['Dayli sabbatah fakeenik', '6 laa'],
+            ['Lafâ baxá akak tewqek', '1 saga'],
+            ['Koomam', '1 saga + 6 wadara'],
+            ['Xagorti kalti (saynum)', '1 saga'],
+            ['Filla', '2 saga'],
+            ['Sarba', '2 saga'],
+            ['Deega', '1 saga'],
+            ['Caray', '1 saga'],
+            ['Iba/gaba', '1 saga'],
+            ['Maacisso', '12 soyta/laak'],
+            ['Maacissot boyli orbek', '24 soyta/laak'],
+            ['Silac maleh', '1 saga'],
+            ['Qasgaba', '1 saga'],
+            ['Foocat', '2 laa'],
+            ['Kaatum teellek', '6 wadara'],
+            ['Kummuuqussa', '6 wadara'],
+            ['Uma arac', '-'],
+            ['Sahlin arac', '1 saga'],
+            ['Giqi (Testa)', '1 saga'],
+            ['Ibi atka', '1 saga'],
+            ['Kabellak gasiyyo', '1 saga'],
+            ['Iló/lusa', '12 laa'],
+            ['Baarô buureyta', '1 saga'],
+            ['Daggeyta', '1 saga'],
+            ['Gilé (siibó)', '1 saga'],
+            ['Seefi (siibó)', '1 saga'],
+            ['Macaxu (gasiyyo)', '1 saga'],
+            ['Halangi', '1 saga'],
+            ['Akata', '-'],
+            ['Girâ tiqó kee ascossa', '12 laa'],
+            ['Quxuusu/Quntuuro', '12 laa'],
+            ['Soola num tekkek', '4 laa'],
+            ['Daffeya', '4 laa'],
+            ['Qaxah yan num tekkek', '12 laa'],
+            ['Saynum tekkek', '4 laa'],
+            ['Aroowu - Baxsimtek', '1 saga'],
+            ['Aroowu - baxsim e waytek', '1 saga'],
+            ['Lifqi', '1 reyta'],
+            ['Lifqi - Qabaltek', '2 reyta'],
+            ['Lifqi - Qable waytek', '1 reyta'],
+            ['Qawulu', '1 saga'],
+            ['Leê kumma', '12 laa'],
+            ['Gennaaqoytá caylisaanam', '14 laa + 40 reyta'],
+            ['Dudde Baxuwwa Caylisaanam', '12 laa'],
+            ['Gufe wayte awká', '12 laa'],
+            ['Lab num awká', '12 laa'],
+            ['Alá garqimtek', '14 laa'],
+            ['Sagá garqimtek', '3 laa'],
+            ['Idá garqimtek', '4 wadara'],
+            ['Reytá garqimtek', '4 wadara'],
+            ['Mangassi garqimek', '4 laa'],
+            ['Farasa garqimek', '-'],
+            ['Okló garqimtek', '1 saga'],
+            ['Bakli garqimtek', '-'],
+            ['Caras saga garqimtek', '4 laa'],
+            ['Kayyu garqimtek', '14 laa'],
+            ['Rakuubu', '14 laa'],
+            ['Kayyu', '14 laa'],
+            ['Caras Sagá', '4 laa'],
+            ['Farasa', '-'],
+            ['Bakli', '-'],
+            ['Danana', '1 saga'],
+            ['Deberi', '-'],
+            ['Ereri', '4 laa'],
+            ['Qayni', '1 saga'],
+            ['Bedu - gira/gilel', '1 saga'],
+            ['Xigló', '-'],
+            ['Guyaaca/naasu', '1 saga'],
+            ['Kirá', '-'],
+            ['Faxe bahiimat num qidek', '4 laa'],
+            ['Sará', '1 saga - 2 laa'],
+            ['Siyaakata', '4 laa'],
+            ['Lakqó', '2 laa'],
+            ['Silaaca', '12 laa'],
+            ['Maaqo', 'Beenim kee miqo'],
+            ['Silac kaafir innal katek', '12 laa'],
+            ['Kusrá', '-'],
+            ['Tamirto', '12 laa'],
+            ['Garrytó', '-'],
+            ['Iraawô Caxá', '1 saga'],
+            ['Dabqi', '24 laa'],
+            ['Caxxa', '1 saga'],
+            ['Intimali markassa', '12 laa'],
+            ['Iba-mali mandaada', '1 saga'],
+            ['Afleyta gilal', '1 saga'],
+            ['Kabellak gasiyyo (alt)', '1 saga'],
+            ['Dora', '-'],
+            ['Targá', '-'],
+            ['Ugucu', '1 saga'],
+            ['Malabxaa', '1 saga'],
+            ['Dessó', '1 saga'],
+            ['Faage arke kalaanam', '-'],
+            ['Xaafu', '-'],
+            ['Galel wayti', '1 saga'],
+            ['Qunxa biyak tekkek', '2 laa'],
+            ['Fanaafanah tanim tekkek', '1 saga'],
+            ['Giffitam tekkek', '-'],
+            ['Rooci edde yewqek', '-'],
+            ['Mirá', '1 saga'],
+            ['Hawi', '1 saga'],
+            ['Itta-ceele way (elder)', '1 saga'],
+            ['Itta-ceele way (peer)', '1 saga'],
+            ['Aysacowwa', '12 laa'],
+            ['Rooci edde yewqek (alt)', '12 laa'],
+            ['Rado edde tekkek', '12 laa'],
+            ['Nabam dagom tekkek', '12 laa']
+        ]
+    },
+    3: {
+        title: 'Buxxuto-Baxih Madqa',
+        subtitle: 'Buxxuto-Baxih Madqal Qellatitte Digaala (Mekla) ahak gubal geetton.',
+        description: 'Buxxuto-Baxih Madqal arrabaak xabba haanam sehdayti rooci fan mekla edde takkem gersi madqooqik baxsa lennal!',
+        note: 'Kassis: Ta madqa mangih Qasa wadaral madqaan way, sittingeyil lakqol akkiiy gersi saqal akki takkeh!',
+        table: [
+            ['Sahdaytu Rooci - Lab num (loowo)', '100 ala'],
+            ['Sahdaytu Rooci - Lab (geeri)', '50 ala'],
+            ['Sahdaytu Rooci - Lab (macubaani)', '25 ala'],
+            ['Sahdaytu Rooci - Say num (loowo)', '50 ala'],
+            ['Sahdaytu Rooci - Say (geeri)', '15 ala'],
+            ['Sahdaytu Rooci - Say (macubaani)', '12½ ala'],
+            ['Sahdaytu Rooci - Sooniba (loowo)', '125 ala'],
+            ['Sahdaytu Rooci - Sooniba (geeri)', '57½ ala'],
+            ['Sahdaytu Rooci - Sooniba (macubaani)', '31½ ala'],
+            ['Namma inti', '50 gaala'],
+            ['Nammi iba', '22 ala'],
+            ['Namma gaba', '16 ala'],
+            ['Nammaytik maabba', '-'],
+            ['Muxii kee baxxe', '50 ala + 120 wadara'],
+            ['Arraba ragidik kattek', '50 gaala + 120 wadara'],
+            ['Arraba ragidik (partial)', '500 wadara'],
+            ['Sana (cadoytal katek)', '500 wadar + 5 maruuso'],
+            ['Dagâ sokto (complete)', '500 wadara'],
+            ['Dagâ sokto (partial)', '250 wadara'],
+            ['Gubi sokto (complete)', '250 wadara'],
+            ['Gubi sokto (partial)', '125 wadara'],
+            ['Kamuusu', '12 laa'],
+            ['Feeraari - Gili', '7 laa'],
+            ['Feeraari - qunxa feera', '4 laa'],
+            ['Feeraari - geeri feeraari', '3 laa'],
+            ['Moddiini - Dagâ tasuuli', '1 ala'],
+            ['Gubi', '1 ala'],
+            ['Tassuuli maqanxá', '1 ala'],
+            ['Caarí maaqiyo', '1 ala'],
+            ['Qaxa', '1 ala kee saga'],
+            ['Migdi Masangalê lafá', '7 laa'],
+            ['Guri masaganle lafa', '5 laa'],
+            ['Xukcunto', '-'],
+            ['Dadaba', '3 laa'],
+            ['Angu - saynum', '12 soyta kee 120 wadara'],
+            ['Angu - labnum (right)', '5 guddali (gaalak)'],
+            ['Angu - labnum (left)', '5 guddali (gaalak)'],
+            ['Angu - advanced', '12 guddali (gaalak)'],
+            ['Qanxix (caxxa) - deep', '33 wadara'],
+            ['Qanxix (caxxa) - face', '33 wadara'],
+            ['Qanxix (caxxa) - other', '13 wadara'],
+            ['Qanxix (Gilé)', '3 laa'],
+            ['Dayli sabbatah fakeenik', '1 saga kee masgaada maruwu'],
+            ['Lafâ baxá akak tewqek', '4 laa'],
+            ['Koomam - with agreement', '15 wadara'],
+            ['Koomam - without agreement', '7½ wadara'],
+            ['Xagorti kalti (minor)', '3 laa'],
+            ['Xagorti kalti (major)', '12 laa'],
+            ['Filla (minor)', '8 ala'],
+            ['Filla (major)', '12 ala'],
+            ['Sarba (front)', '7 laa'],
+            ['Sarba (back)', '5 laa'],
+            ['Deega', '7 gaala'],
+            ['Caray', '3 laa'],
+            ['Iba/gaba', '3 laa'],
+            ['Maacisso', '12 soyta/laak'],
+            ['Maacissot boyli orbek', '24 soyta/laak'],
+            ['Silac maleh', '-'],
+            ['Qasgaba', '1 laa'],
+            ['Foocat', '2 laa'],
+            ['Kaatum teellek', '3 laa'],
+            ['Kummuqussa', '3 laa'],
+            ['Uma arac', '6 laa'],
+            ['Sahlin arac', '3 laa'],
+            ['Giqi (Testa)', '3 laa'],
+            ['Kabellak gasiyyo (minor)', '1 saga'],
+            ['Kabellak gasiyyo (major)', '1 saga'],
+            ['Iló/lusa (no harm)', '1 saga + xalootu'],
+            ['Iló/lusa (harm)', '4 laa + xalootu'],
+            ['Iló/lusa (severe)', '6 laa + xalootu'],
+            ['Halangi (elder)', '12 laa'],
+            ['Halangi (family)', '12 laa'],
+            ['Girâ tiqó kee ascossa (intentional)', '12 laa'],
+            ['Girâ tiqó kee ascossa (unintentional)', '6 laa'],
+            ['Quxuusu (men\'s items)', '1 saga + xalootu'],
+            ['Quxuusu (not agreed)', '4 laa'],
+            ['Quxuusu (agreed)', '8 laa'],
+            ['Quxuusu (caught)', '6 laa'],
+            ['Quxuusu (elderly, agreed)', '10 laa'],
+            ['Quxuusu (elderly, caught)', '10 laa'],
+            ['Gennaaqoytá caylisaanam', '4 soyta'],
+            ['Rado edde tekkek', '-']
+        ]
+    },
+    4: {
+        title: 'Debnek Weeqiimih Madqa',
+        subtitle: 'Debnek Weeqiimih Madqal Qellatitte Digaala (Mekla) ahak gubal geetton.',
+        description: 'Debnek Weeqiimih Madqal arrabaak xabba haanam sehdayti rooci fan mekla edde takkem Mangih Laa kinnuk amolladih addafaknu gubal wagita!',
+        note: 'Kassis: Ta madqa mangih Qasa wadaral madqaan way, sittingeyil lakqol akkiiy gersi saqal akki takkem bictah!',
+        table: [
+            ['Rooi melka - Gile haname', '101 saga + 12 saga'],
+            ['Rooi melka - Macaru numute', '1 saga + 1 saga'],
+            ['Rooi melka - Without witness', '101 saga rooci + 12 saga'],
+            ['Rooi melka - Person seeking help', '101 saga + 12 saga + mago'],
+            ['Rooi melka - Accidental during prayer', '12 saga'],
+            ['Rooi melka - During fire dispute', '12 saga'],
+            ['Rooi melka - After fire resolved', '2 saga'],
+            ['Rooi melka - Lab num', '101 saga'],
+            ['Rooi melka - Say num', '150 saga'],
+            ['Xagar mekla - 1 mogoyi', '33 saga'],
+            ['Xagar mekla - 1 ibak mitto', '33 saga'],
+            ['Xagar mekla - 1 carrayi', '55 saga'],
+            ['Xagar mekla - 1 reqaarel', '55 saga'],
+            ['Xagar mekla - Multiple injuries', '55 saga + alaa + bakile'],
+            ['Xagar mekla - 2 gaba kattek', '50 saga'],
+            ['Xagar mekla - 2 ibi katek', '50 saga'],
+            ['Xagar mekla - 2 inti kattek', '50 saga'],
+            ['Xagar mekla - Wound scar', '2 saga'],
+            ['Xagar mekla - Mudum', '12 saga'],
+            ['Xagar mekla - Macsa', '55 saga'],
+            ['Xagar mekla - Breach of trust', '14 saga'],
+            ['Xagar mekla - Minor dispute', '2 saga'],
+            ['Xagar mekla - Aysacowwa', 'biilu le'],
+            ['Dalwa - Adultery with relative', '6 saga'],
+            ['Ginaqo - Returned', '5 saga'],
+            ['Ginaqo - Left', '16 saga'],
+            ['Caylisenta', '12 saga'],
+            ['Aysinu', '6 saga'],
+            ['1 ala theft', '12 saga + 12 wadare'],
+            ['1 saga theft', '24 wadare'],
+            ['1 reyita theft', '6 reyta'],
+            ['Qeela (water dispute)', '12 saga'],
+            ['Saara (grazing)', '1 saga'],
+            ['Afliita (boundary)', '2 saga'],
+            ['Bandug (firearm threat)', '12 saga'],
+            ['Gile (dagger threat)', '12 saga'],
+            ['Xaafu (gossip)', '3 laa'],
+            ['Baruwa cayilisenik', '12 saga'],
+            ['Booka lee maqayi', '2 saga'],
+            ['Booka lee cayilisanaam', '12 saga'],
+            ['Maqaktina baayisee marrii', '55 saga'],
+            ['Kafirrina macsa abeenik', '55 saga'],
+            ['Hawi - between friends', '55 saga'],
+            ['Hawi - minor', '2 saga']
+        ]
+    },
+    5: {
+        title: 'Badoyta-Meelah Madqa',
+        subtitle: 'Badoyta-Meelah Madqal Qellatitte Digaala (Mekla) ahak gubal geetton.',
+        description: 'Badoyta-Meelah Madqal arrabaak xabba haanam sehdayti rooci fan mekla edde takkem!',
+        note: 'Kassis: Ta madqa mangih Qasa wadaral madqaan way, sittingeyil lakqol akkiiy gersi saqal akki takkeh!',
+        table: [
+            ['Sahdaytu Rooci - Lab num', '92 laa'],
+            ['Sahdaytu Rooci - Say num', '49 laa'],
+            ['Sahdaytu Rooci - Qunxa num', '93 laa'],
+            ['Sahdaytu Rooci - Sooniba', '75 laa'],
+            ['Inki inti', '37 laa + 2 wadara'],
+            ['Namma inti', '62 laa + 2 wadara'],
+            ['Ibi gilet yiggiriqqek', '37 laa + 2 wadara'],
+            ['Iba gulubul kaleenik', '37 laa + 2 wadara'],
+            ['Gaba mogoyul kaleenik', '38 laa + 2 maruwu'],
+            ['Gaba cusulul kattek', '37 laa + 2 maruwu'],
+            ['Gaba sunkul kattek', '38 laa'],
+            ['Migdi gaba kattek', '38 laa + fuuto maruwu'],
+            ['Lakbal kattek', '37 laa + 2 maruwu'],
+            ['Inki ayti', '15 laa'],
+            ['Nammayti', '16 laa'],
+            ['Muxii kee buxxe', '49 laa + 2 wadara'],
+            ['Arraba ragidik kattek', '39 laa + 2 wadara'],
+            ['Sana - case by case', 'Mekla akak Caxxi'],
+            ['Dagâ sokto inkih kattek', '38 laa + 2 maruwu'],
+            ['Gubi sokto inkih kattek', '38 laa + 2 maruwu'],
+            ['Feeraari - Gili', '27 laa + 2 wadara'],
+            ['Feeraari - qunxa', '22 laa + 2 wadara'],
+            ['Feeraari - gaalak xeerak', '26 laa + 2 wadara'],
+            ['Feeraari - sumaq', '27 laa + 2 wadara'],
+            ['Feeraari - qunxa maqanxa', '25 laa + 2 wadara'],
+            ['Moddiini - 2 tasuuli', '16 laa + 1 marwu'],
+            ['Moddiini - 1 tasuuli', '16 laa'],
+            ['Gubi', '38 laa + 2 maruwu'],
+            ['Tassuuli maqanxá', '16 laa'],
+            ['Caarí maaqiyo', '-'],
+            ['Inki kaxxa Qaxiita', '17 laa'],
+            ['5 kaxxa qaxi', '19 laa'],
+            ['Inki Masangalê lafá', '2 laa + 1 maruwu'],
+            ['Namma masaganle lafa', '2 laa + 1 maruwu'],
+            ['Xukcunto', '37 laa + 2 wadara'],
+            ['Dadaba', '37 laa + 2 maruwu'],
+            ['Angu - saynum (1)', '18 laa kee 2 wadara'],
+            ['Namma nagu kaleenik', '24 laa + 2 wadara'],
+            ['Qanxix (caxxa) - small', '17 laa + 2 wadara'],
+            ['Qanxix (caxxa) - large', '16 laa + 2 wadara'],
+            ['Silac maleh - fooca', '1 saga'],
+            ['Silac maleh - inti', '12 laa'],
+            ['Ferrantole gaba', '14 laa'],
+            ['Komuuqusa', '12 laa'],
+            ['Gilé (siibó)', '1 saga'],
+            ['Seefi (siibó)', '1 saga'],
+            ['Macaxu (gasiyyo)', '16 laa'],
+            ['Halangi - abba', '2 laa'],
+            ['Halangi - geeri mara', '2 laa'],
+            ['Girâ tiqó kee ascossa', '12 laa'],
+            ['Quxuusu - qunxa num', '3 laa'],
+            ['Soola num tekkek', '2 laa'],
+            ['Daffeya', '2 laa'],
+            ['Xiinit yan num tekkek', '2 laa'],
+            ['Aroowu - Qabaltek', 'Moddina raat yakkem saga take'],
+            ['Aroowu - qable waytek', 'Qeerannale le'],
+            ['Lifqi - single', '1 reyta'],
+            ['Lifqi - complete', '1 sagale'],
+            ['Lifqi - partial', 'Lifiq amol sagale'],
+            ['Lifqit Qable waytek', 'Mekla mali'],
+            ['Qawulu', '1 saga'],
+            ['Qawulu - minor', '2 laa'],
+            ['Gennaaqoytá caylisaanam', '12 laa'],
+            ['Dudde Baxuwwa Caylisaanam', '14 laa + 6 wadara'],
+            ['Gufe wayte awká', '12 laa'],
+            ['Alá garqimtek', '24 laa + seefah 12 wadara'],
+            ['Sagá garqimtek', '7 laa'],
+            ['Idá garqimtek', '7 wadara'],
+            ['Reytá - dabeeli', '7 wadara'],
+            ['Reytá - maruw', '8 wadara'],
+            ['Farasa garqimek', '12 laa'],
+            ['Okló garqimtek', '3 laa'],
+            ['Bakli garqimtek', '12 laa'],
+            ['Danana', '3 laa'],
+            ['Siyaakata', '12 laa'],
+            ['Lakqó', '12 laa + garqeenimi'],
+            ['Silac kaafir innal katek', '13 laa'],
+            ['Arqitek / cararise', '12 laa'],
+            ['Iraawo subla', '12 laa'],
+            ['Iraawo kasalto', '6 wadara'],
+            ['Darqi qarriseenik', '12 laa'],
+            ['Dabqi qarriseenik', '12 laa'],
+            ['Caxxa', 'Lem mali'],
+            ['Intimali markassa', '1 saga'],
+            ['Iba-mali mandaada', '1 saga'],
+            ['Afleyta gilal', '1 Saga'],
+            ['Afleyta cagay', '2 laa'],
+            ['Dora', '1 saga'],
+            ['Targá', '1 saga'],
+            ['Uguçu - kabella', '1 saga'],
+            ['Uguçu - saara', '1 saga'],
+            ['Uguçu - koxxa', '2 laa'],
+            ['Uguçu - girib', '1 saga'],
+            ['Xaafu', '3 wadar / 1 saga'],
+            ['Galel wayti', '1 saga'],
+            ['Hawi', '1 saga'],
+            ['Aysacowwa', '25 laa'],
+            ['Rooci edde yewqek', '1 saga'],
+            ['Rado edde tekkek', '1 saga'],
+            ['Rooci edde awqe week', '1 saga']
+        ]
+    }
+};
+
+       // Open Mada'a Table Modal
+function openMadaaTableModal(version) {
+    const data = madaaFullData[version];
+    if (!data) return;
+    
+    document.getElementById('madaaModalTitle').textContent = data.title;
+    document.getElementById('madaaModalSubtitle').textContent = data.subtitle;
+    document.getElementById('madaaModalDescription').textContent = data.description;
+    document.getElementById('madaaModalNote').textContent = data.note;
+    
+    const tableContainer = document.getElementById('madaaTableContainer');
+    tableContainer.innerHTML = `
+        <table>
+            <thead>
+                <tr>
+                    <th>Offense</th>
+                    <th>Compensation</th>
+                </tr>
+            </thead>
+            <tbody>
+                ${data.table.map(row => `
+                    <tr>
+                        <td>${row[0]}</td>
+                        <td>${row[1]}</td>
+                    </tr>
+                `).join('')}
+            </tbody>
+        </table>
+    `;
+    
+    document.getElementById('madaaTableModal').style.display = 'block';
+    document.body.style.overflow = 'hidden';
+}
+        
+        function closeMadaaTableModal() {
+            document.getElementById('madaaTableModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // General Afarre Mada'a Modal Functions
+        function openGeneralMadaaModal() {
+            document.getElementById('generalMadaaModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeGeneralMadaaModal() {
+            document.getElementById('generalMadaaModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeMadaaTableModal();
+                closeGeneralMadaaModal();
+            }
+        });
+</script>
+</body>
+</html>

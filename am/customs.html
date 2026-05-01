@@ -1,0 +1,1857 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ማድዓ - የአፋር ባህላዊ ሕግ | ባህላዊ የፍትህ ስርዓት</title>
+    <meta name="description" content="ስለ አፋር ባህላዊ ሕግ ማድዓ ይወቁ፤ ግጭቶችን መፍታትን፣ ጋብቻን፣ ውርስን እና ማህበራዊ ስርዓትን የሚቆጣጠር">
+    <link rel="icon" href="../assets/images/favicon.png" type="image/x-icon">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    
+    <style>
+        :root {
+            --primary-blue: #1a3a5c;
+            --secondary-blue: #2c5f7c;
+            --accent-gold: #ffd700;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f9fa;
+        }
+        
+        .navbar {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            padding: 15px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        
+        .navbar-brand img { height: 50px; }
+        
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover { color: var(--accent-gold) !important; }
+        
+        .language-selector {
+            display: flex;
+            gap: 10px;
+            margin-left: 20px;
+        }
+        
+        .lang-btn {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 8px 15px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+        
+        .lang-btn:hover, .lang-btn.active {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+        
+        .page-header {
+            background: linear-gradient(rgba(26,58,92,0.85), rgba(44,95,124,0.9)), url('https://images.unsplash.com/photo-1589391886645-d65141b1e862?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .customs-section {
+            padding: 60px 0;
+        }
+        
+        .principle-box {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .principle-box i {
+            font-size: 40px;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+        
+        .principle-box h4 {
+            margin-bottom: 10px;
+        }
+        
+        /* Amharic Areas Card */
+        .amharic-areas-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(26, 58, 92, 0.08);
+            margin-bottom: 20px;
+        }
+        
+        .amharic-areas-header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 35px 30px 30px;
+            text-align: center;
+        }
+        
+        .amharic-areas-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 18px;
+            border: 3px solid var(--accent-gold);
+        }
+        
+        .amharic-areas-icon i {
+            font-size: 34px;
+            color: var(--accent-gold);
+        }
+        
+        .amharic-areas-header h3 {
+            margin: 0 0 10px;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: white;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .amharic-areas-header p {
+            margin: 0;
+            opacity: 0.9;
+            font-size: 1rem;
+        }
+        
+        .amharic-areas-grid {
+            padding: 35px 30px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px 30px;
+        }
+        
+        .amharic-area-item {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+        }
+        
+        .area-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 1px solid rgba(26, 58, 92, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .amharic-area-item:hover .area-icon {
+            background: var(--primary-blue);
+            border-color: var(--primary-blue);
+        }
+        
+        .amharic-area-item:hover .area-icon i {
+            color: var(--accent-gold);
+        }
+        
+        .area-icon i {
+            font-size: 22px;
+            color: var(--primary-blue);
+            transition: all 0.3s ease;
+        }
+        
+        .area-content h4 {
+            color: var(--primary-blue);
+            font-weight: 700;
+            margin: 0 0 8px;
+            font-size: 1.15rem;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .area-content p {
+            color: #666;
+            margin: 0;
+            line-height: 1.7;
+            font-size: 0.95rem;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        /* Amharic Read More Button */
+        .amharic-read-more-wrapper {
+            text-align: center;
+            padding: 0 30px 35px;
+        }
+        
+        .amharic-read-more {
+            background: transparent;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+            padding: 14px 35px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Times New Roman', serif;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .amharic-read-more:hover {
+            background: var(--primary-blue);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(26, 58, 92, 0.2);
+        }
+        
+        /* Modal Overlay */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 9999;
+            overflow-y: auto;
+            padding: 20px;
+            backdrop-filter: blur(8px);
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .amharic-modal-container {
+            background: white;
+            border-radius: 20px;
+            max-width: 700px;
+            width: 90%;
+            max-height: 85vh;
+            margin: 40px auto;
+            position: relative;
+            animation: slideUp 0.4s ease;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            z-index: 10;
+            backdrop-filter: blur(5px);
+        }
+        
+        .modal-close:hover {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+            transform: rotate(90deg);
+        }
+        
+        .amharic-modal-header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: white;
+            padding: 25px 30px 20px;
+            text-align: center;
+        }
+        
+        .amharic-modal-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            border: 3px solid var(--accent-gold);
+        }
+        
+        .amharic-modal-icon i {
+            font-size: 28px;
+            color: var(--accent-gold);
+        }
+        
+        .amharic-modal-header h2 {
+            margin: 0 0 8px;
+            font-weight: 700;
+            font-size: 1.6rem;
+            color: white;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .amharic-modal-header p {
+            margin: 0;
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+        
+        .amharic-modal-body {
+            padding: 20px 30px 25px;
+            overflow-y: auto;
+            font-family: 'Times New Roman', serif;
+        }
+        
+        .amharic-section {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .amharic-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .amharic-section h3 {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-bottom: 12px;
+            font-size: 1.15rem;
+        }
+        
+        .amharic-section p {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+        
+        .amharic-section ul {
+            color: #555;
+            line-height: 1.7;
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+        
+        .amharic-section li {
+            margin-bottom: 5px;
+        }
+        
+        .amharic-version {
+            background: #f8f9fa;
+            padding: 12px 18px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            border-left: 4px solid var(--accent-gold);
+        }
+        
+        .amharic-version h4 {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin: 0 0 5px;
+            font-size: 1rem;
+        }
+        
+        .amharic-version p {
+            margin: 3px 0;
+            font-size: 0.9rem;
+        }
+        
+        .amharic-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .amharic-table th {
+            background: var(--primary-blue);
+            color: white;
+            padding: 10px 12px;
+            font-weight: 600;
+        }
+        
+        .amharic-table td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .table-note {
+            font-size: 0.85rem;
+            color: #888;
+            text-align: center;
+            font-style: italic;
+            margin-top: 10px;
+        }
+        
+        .footer {
+            background: #0f2640;
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer h5 { color: var(--accent-gold); margin-bottom: 20px; }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li { margin-bottom: 10px; }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover { color: var(--accent-gold); }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: #aaa;
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-blue);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 99;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        @media (max-width: 992px) {
+            .amharic-areas-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 30px 25px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .page-header h1 { font-size: 2.5rem; }
+            .amharic-modal-container { margin: 20px auto; }
+            .amharic-modal-header { padding: 20px 20px 15px; }
+            .amharic-modal-header h2 { font-size: 1.4rem; }
+            .amharic-modal-body { padding: 18px 20px; }
+            .amharic-areas-header { padding: 25px 20px 20px; }
+            .amharic-areas-header h3 { font-size: 1.5rem; }
+            .amharic-areas-grid { padding: 25px 20px; }
+            .amharic-area-item { gap: 15px; }
+            .area-icon { width: 45px; height: 45px; }
+            .area-icon i { font-size: 20px; }
+            .amharic-read-more-wrapper { padding: 0 20px 25px; }
+        }
+       
+/* ======== MADQA SECTION - MATCHES AFAR PAGE ==================== */
+.madqa-section {
+    padding: 80px 0;
+    background: transparent; /* Removed custom gradient - uses page background */
+    position: relative;
+}
+
+.madqa-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: #c2b280; /* Gold color - keep as accent */
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.section-subtitle {
+    color: #666; /* Changed from #aaa to match page */
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.title-divider {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #c2b280, transparent);
+    margin: 0 auto;
+}
+
+/* Single Intro Card - Matching Page Card Style */
+.madqa-intro-card {
+    background: #fff; /* White background like page cards */
+    border-radius: 15px;
+    border: 1px solid #e0e0e0;
+    padding: 35px;
+    max-width: 800px;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.madqa-intro-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #c2b280, #8B7355, #c2b280);
+}
+
+.madqa-intro-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    border-color: #c2b280;
+}
+
+.card-badge {
+    display: inline-block;
+    background: #f5f0e6; /* Light gold background */
+    color: #8B7355;
+    padding: 6px 15px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    border: 1px solid #e0d5c0;
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card-title i {
+    font-size: 35px;
+    color: #8B7355; /*Darker gold/brown for icon */
+}
+
+.card-title h3 {
+    font-size: 1.6rem;
+    color: #2c2c2c; /* Dark text like page */
+    margin: 0;
+}
+
+.card-content p {
+    color: #444; /* Darker text for readability */
+    line-height: 1.9;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.read-more-btn {
+    background: transparent;
+    border: 2px solid #c2b280;
+    color: #8B7355;
+    padding: 12px 30px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.read-more-btn:hover {
+    background: #c2b280;
+    color: #fff;
+    transform: translateX(5px);
+    border-color: #c2b280;
+}
+
+/* ==================== MODAL STYLES ==================== */
+.madqa-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.modal-container {
+    background: #fff; /* White background like page */
+    margin: 30px auto;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 20px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.3s ease;
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-header {
+    padding: 20px 25px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #faf8f5;
+    border-radius: 20px 20px 0 0;
+}
+
+.modal-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.modal-title i {
+    font-size: 28px;
+    color: #8B7355;
+}
+
+.modal-title h2 {
+    color: #2c2c2c;
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 35px;
+    cursor: pointer;
+    color: #999;
+    transition: 0.3s;
+    line-height: 1;
+}
+
+.modal-close:hover {
+    color: #e74c3c;
+    transform: rotate(90deg);
+}
+
+.modal-body {
+    padding: 25px;
+    overflow-y: auto;
+    flex: 1;
+    direction: ltr;
+    unicode-bidi: normal;
+    color: #333;
+    line-height: 1.8;
+    background: #fff;
+}
+
+/* Modal Content Styles */
+.madqa-full-content {
+    font-family: 'Noto Sans Ethiopic', 'Segoe UI', Tahoma, sans-serif;
+}
+
+.content-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0e6d3;
+}
+
+.content-header h3 {
+    color: #2c2c2c;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.content-header .subtitle {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.content-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.content-section h4 {
+    color: #8B7355;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    border-left: 3px solid #c2b280;
+    padding-left: 15px;
+}
+
+.content-section h5 {
+    color: #555;
+    font-size: 1.1rem;
+    margin: 20px 0 10px 0;
+}
+
+.content-section p {
+    margin-bottom: 15px;
+    text-align: left;
+    color: #444;
+}
+
+.content-section ul, .content-section ol {
+    margin: 15px 0 15px 25px;
+    padding-left: 0;
+}
+
+.content-section li {
+    margin-bottom: 8px;
+    text-align: left;
+    color: #444;
+}
+
+/* Law Grid */
+.law-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.law-item {
+    background: #faf8f5;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 3px solid #c2b280;
+}
+
+.law-item strong {
+    color: #8B7355;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.law-item p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Compensation Box */
+.compensation-box {
+    background: #faf8f5;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.comp-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.comp-row:last-child {
+    border-bottom: none;
+}
+
+.comp-row span {
+    color: #555;
+}
+
+.comp-row strong {
+    color: #8B7355;
+}
+
+/* Compensation Grid */
+.compensation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px;
+}
+
+.comp-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background: #faf8f5;
+    border-radius: 8px;
+}
+
+.comp-item span {
+    color: #555;
+}
+
+.comp-item strong {
+    color: #8B7355;
+}
+
+/* Offenses Grid */
+.offenses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.offense-item {
+    background: #faf8f5;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.offense-item strong {
+    color: #8B7355;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.offense-item p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* Sources Section */
+.sources {
+    background: #faf8f5;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.sources ul {
+    margin: 10px 0 15px 20px;
+}
+
+.sources .note {
+    font-size: 0.85rem;
+    color: #888;
+    font-style: italic;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.modal-footer {
+    padding: 15px 25px;
+    border-top: 1px solid #eee;
+    text-align: right;
+    background: #faf8f5;
+    border-radius: 0 0 20px 20px;
+}
+
+.modal-close-btn {
+    background: #c2b280;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.modal-close-btn:hover {
+    background: #8B7355;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .madqa-intro-card {
+        padding: 25px;
+    }
+    
+    .card-title h3 {
+        font-size: 1.3rem;
+    }
+    
+    .modal-container {
+        width: 95%;
+        margin: 20px auto;
+    }
+    
+    .modal-title h2 {
+        font-size: 1.1rem;
+    }
+    
+    .content-header h3 {
+        font-size: 1.4rem;
+    }
+    
+    .compensation-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .offenses-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .law-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ============================================== */
+/* REDUCE SECTION SPACING                          */
+/* ============================================== */
+.customs-section {
+    padding: 35px 0 !important;
+}
+
+.customs-section h2 {
+    margin-bottom: 25px !important;
+}
+
+.customs-section .row {
+    margin-top: 0 !important;
+}
+
+.footer {
+    padding: 40px 0 20px !important;
+}
+
+/* Extra tight for background sections */
+.customs-section[style*="background"] {
+    padding: 30px 0 !important;
+}
+
+/* Reduce principle box bottom margin */
+.principle-box {
+    margin-bottom: 20px !important;
+}
+
+/* For mobile */
+@media (max-width: 768px) {
+    .customs-section {
+        padding: 25px 0 !important;
+    }
+}
+
+/* ============================================== */
+/* MADA'A COVER CARD STYLING                       */
+/* ============================================== */
+
+.madaa-cover-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.madaa-cover-card {
+    max-width: 500px;
+    width: 100%;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(26, 58, 92, 0.15);
+    border: 2px solid var(--accent-gold);
+    transition: all 0.3s ease;
+}
+
+.madaa-cover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 60px rgba(26, 58, 92, 0.2);
+}
+
+/* Cover Header */
+.madaa-cover-header {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+    padding: 28px 25px 22px;
+    text-align: center;
+    position: relative;
+}
+
+.madaa-cover-header::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 24px;
+    background: white;
+    border-radius: 50%;
+    border: 2px solid var(--accent-gold);
+}
+
+.madaa-cover-ornament {
+    font-size: 20px;
+    color: var(--accent-gold);
+    margin-bottom: 10px;
+    letter-spacing: 6px;
+}
+
+.madaa-cover-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 4px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: 'Times New Roman', serif;
+}
+
+.madaa-cover-subtitle {
+    font-size: 0.95rem;
+    color: var(--accent-gold);
+    margin: 0;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* Cover Body */
+.madaa-cover-body {
+    padding: 28px 22px 22px;
+}
+
+/* Divider */
+.madaa-cover-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.divider-line {
+    width: 40px;
+    height: 2px;
+    background: var(--accent-gold);
+    opacity: 0.6;
+}
+
+.divider-icon {
+    width: 38px;
+    height: 38px;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-gold);
+    font-size: 16px;
+}
+
+/* Version Grid */
+.madaa-version-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.madaa-version-item {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    padding: 14px 8px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.madaa-version-item:hover {
+    background: white;
+    border-color: var(--primary-blue);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(26, 58, 92, 0.1);
+}
+
+.version-icon {
+    width: 34px;
+    height: 34px;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 8px;
+    color: var(--accent-gold);
+    font-size: 15px;
+}
+
+.version-name {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 3px;
+    line-height: 1.2;
+}
+
+.version-region {
+    font-size: 0.68rem;
+    color: #888;
+    font-style: italic;
+}
+
+/* Cover Footer */
+.madaa-cover-footer {
+    text-align: center;
+    padding-top: 14px;
+    border-top: 1px solid #eee;
+}
+
+.madaa-cover-footer p {
+    color: #888;
+    font-size: 0.75rem;
+    margin: 0;
+    font-style: italic;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .madaa-cover-card {
+        max-width: 450px;
+        margin: 0 auto 30px;
+    }
+    
+    .madaa-cover-title {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .madaa-cover-card {
+        max-width: 100%;
+    }
+    
+    .madaa-cover-header {
+        padding: 22px 18px 18px;
+    }
+    
+    .madaa-cover-title {
+        font-size: 1.6rem;
+    }
+    
+    .madaa-cover-body {
+        padding: 22px 15px 18px;
+    }
+    
+    .madaa-version-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+    
+    .madaa-version-item {
+        padding: 10px 6px;
+    }
+    
+    .version-name {
+        font-size: 0.7rem;
+    }
+}
+    </style>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="canonical" href="https://YOUR-DOMAIN.com/am/customs.html">
+    <meta property="og:title" content="ማድዓ - የአፋር ባህላዊ ሕግ | ባህላዊ የፍትህ ስርዓት">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://YOUR-DOMAIN.com/assets/images/culture/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 50'%3E%3Crect width='150' height='50' rx='5' fill='%23ffd700'/%3E%3Ctext x='75' y='30' font-family='Arial' font-size='14' fill='%231a3a5c' text-anchor='middle' font-weight='bold'%3EAfar Culture%3C/text%3E%3C/svg%3E" alt="Afar Culture" loading="lazy" decoding="async">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">መነሻ ገጽ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="culture.html">ባህላዊ ዕሴቶች</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="customs.html">ባህላዊ ህግ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">ፎቶ ጋላሪ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">ይጻፉልን</a></li>
+                </ul>
+                <div class="language-selector">
+                  <a href="../afar/customs.html" class="lang-btn">Afar</a>
+                    <a href="../am/customs.html" class="lang-btn">አማርኛ</a>
+                    <a href="../en/index.html" class="lang-btn active">English</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up">ማድዓ - የአፋር ባህላዊ ሕግ</h1>
+            <p data-aos="fade-up" data-aos-delay="100"><span style="color: #c2b280;">ከትውልድ ለትውልድ ሲተላለፍ የመጣው የአፋር ባህላዊ የህግ ስርዓት</span></p>
+        </div>
+    </section>
+
+<!-- Mada'a Introduction Section -->
+<section class="customs-section" style="padding: 50px 0;">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <!-- Left Side: Mada'a Cover -->
+            <div class="col-lg-5 mb-4" data-aos="fade-right">
+                <div class="madaa-cover-card">
+                    
+                    <!-- Cover Header -->
+                    <div class="madaa-cover-header">
+                        <h2 class="madaa-cover-title">QAFÁR MADQÁ</h2>
+                        <p class="madaa-cover-subtitle">የአፋር ባህላዊ ሕግ • Afar Customary Law</p>
+                    </div>
+                    
+                    <!-- Cover Body -->
+                    <div class="madaa-cover-body">
+                        
+                        <!-- Divider -->
+                        <div class="madaa-cover-divider">
+                            <span class="divider-line"></span>
+                            <span class="divider-icon"><i class="fas fa-balance-scale"></i></span>
+                            <span class="divider-line"></span>
+                        </div>
+                        
+                        <!-- 6 Versions Grid -->
+                        <div class="madaa-version-grid">
+                            <div class="madaa-version-item">
+                                <div class="version-name">Buxxutö Baxih Madqa</div>
+                                <div class="version-region">ቡዲቶ ባዲህ ማድዓ</div>
+                            </div>
+                            <div class="madaa-version-item">
+                                <div class="version-name">Burqili Madqá</div>
+                                <div class="version-region">ቡርዒሊ ማድዓ</div>
+                            </div>
+                            <div class="madaa-version-item">
+                                <div class="version-name">Afkiqek-Maqaadih Madqa</div>
+                                <div class="version-region">አፍኪዐክ ማዓዲህ ማድዓ</div>
+                            </div>
+                            <div class="madaa-version-item">
+                                <div class="version-name">Badoytä Meelah Madqa</div>
+                                <div class="version-region">ባዶይታ መላህ ማድዓ</div>
+                            </div>
+                            <div class="madaa-version-item">
+                                <div class="version-name">Debnek-Weqeimih Madqa</div>
+                                <div class="version-region">ዴብኔክ ዌኢሚህ ማድዓ</div>
+                            </div>
+                            <div class="madaa-version-item">
+                                <div class="version-name">Qafár Madqá</div>
+                                <div class="version-region">የአፋር ማድዓ</div>
+                            </div>
+                        </div>
+                        <!-- Footer -->
+                        <div class="madaa-cover-footer">
+                            <p>ምንጭ: በባህልና ቱሪዝም ቢሮ ከአውሮፓ ህብረት በተደረገ ድጋፍ የታተመ መጋቢት/2008</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Side: Introduction Text -->
+            <div class="col-lg-7" data-aos="fade-left">
+                <h2 style="color: var(--primary-blue); font-weight: 700; margin-bottom: 18px; font-size: 1.8rem;">ማድዓ ምንድነው?</h2>
+                <p style="color: #555; line-height: 1.9; margin-bottom: 16px; font-size: 0.98rem;">የአፋር ባህላዊ የእርቅ ሥርዓት <strong>"አፋሬ/Afarre "</strong> 
+                    ተብሎ ይጠራል። <br> 
+                    የእርቅ ሰርዓቱ የሚመራበት ህግ ደግሞ <strong>ማድዓ/Mada'a</strong> ተብሎ ይጠራል።
+                    በአፋሬ ባህላዊ የእርቅ ሰርዓት አገልግሎት ላይ የሚገኙ አምስት የተለያዩ ማድዓዎች/ህጎች አሉ።
+                    ይሁን እንጂ በዝርዝር ስታዩ አምስቱም ማድዓዎች (ህጎች) ልዩነታቸው እጂግ በጣም ትንሽ ነው። <br> 
+                    እንዲሁም ብቸኛው ልዩነታቸው ቅጣቶች ወይም ካሳ የሚከፍሉበት የእንስሳት አይነት ነው ማለት ይቻላል።
+                    ይህም በየአከባቢው በብዛይ በሚገኙት የእንስሳት መጠቀማቸው ብቻ ካልሆነ በዋናነት የአፋሬ ሰርዓት ላይ መሰረታዊ ልዩነት የላቸዉም።<br>
+                    እነዚህ የአፋሬ-ህግ ማድዓ ለዘመናት በቃል ሲተላለፍ የቆየ፣ ከጋብቻና ውርስ እስከ ከባድ ወንጀሎች እንዲሁም የተፈጥሮ ሀብት (ውኃና ሳር) አጠቃቀም ድረስ ሁሉንም የሕይወት ዘርፎች የሚገዛ ሁሉን አቀፍ የሕግ ሥርዓት ነው።</p>
+                <p style="color: #555; line-height: 1.9; margin-bottom: 16px; font-size: 0.95rem;">በአፋር ባህላዊ ሕግ ለተፈፀመ ጥፋት አጥፊው ብቻ ሳይሆን የአጥፊው ጎሳ በሙሉ ተጠያቂ የሚያደርግ ነው። <br> 
+                    ጥፋተኛው ጥፋቱን የፈፀመው ባለማወቅ ነው ወይስ ሆን ብሎ ነው የሚለውን ለይቶ አውቆ የሚቀጣ ነው።</p>
+               <i>
+                    <p style="color: #555; line-height: 1.9; font-size: 0.95rem;">በባህላዊ ሕጉ <strong>"ማድዓ"</strong> መሠረት የበደል ካሳ በቁም እንስሳት አሊያም በጥሬ ገንዘብ ለተበዳይ የሚከፈል ነው።</p>
+                     </i>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+    <!-- Core Principles -->
+    <section class="customs-section" id="core-principles" style="background: #f0f4f8;">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: var(--primary-blue); font-weight: 700;" data-aos="fade-up">የአፋር ባህላዊ ህግ (ማድዓ) ዋና መርሆዎች</h2>
+            <br>
+            <br>
+            <div class="row">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="principle-box">
+                        <i class="fas fa-handshake"></i>
+                        <h4>እርቅ (Mablo)</h4>
+                        <p style="color: #c2b280;">ዋናው ዓላማ ጥፋተኛውን ከመቅጣት ይልቅ በወገኖች መካከል ያለውን ሰላምና ስምምነት መመለስ ነው።</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="principle-box">
+                        <i class="fas fa-coins"></i>
+                        <h4>ካሳ</h4>
+                        <p style="color: #c2b280;">ስህተቶች የሚታረሙት በተቀመጡት መለኪያዎች ላይ በመመስረት፣ በተለይም በእንስሳት መልክ በሚከፈል ነው።</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="principle-box">
+                        <i class="fas fa-users"></i>
+                        <h4>የጋራ ኃላፊነት</h4>
+                        <p style="color: #c2b280;">ጎሳው ወይም ቤተሰቡ የአባላቱን ድርጊት እና ካሳ ለመክፈል ኃላፊነት ይወስዳሉ።</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="principle-box">
+                        <i class="fas fa-gavel"></i>
+                        <h4>የሽማግሌዎች ስልጣን</h4>
+                        <p style="color: #c2b280;">ውሳኔዎች የሚወሰኑት እንደ ዳኛና አስታራቂ ሆነው በሚያገለግሉና እጅግ በተከበሩ የሀገር ሽማግሌዎች ነው።</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="principle-box">
+                        <i class="fas fa-balance-scale"></i>
+                        <h4>ቀድሞ-ተኮር</h4>
+                        <p style="color: #c2b280;">ውሳኔዎች የሚመሩት በተጻፉ ህጎች ሳይሆን በቀደሙት ጉዳዮችና ልማዶች ነው።</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="principle-box">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>የመሀላ ቅድስና</h4>
+                        <p style="color: #c2b280;">በቁርአን ወይም በባህላዊ ምልክቶች የሚፈጸሙ መሃላዎች እንደ ቅዱስ እና አስገዳጅ ይቆጠራሉ።</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MADQA SECTION ==================== -->
+<section class="customs-section" id="areas-governed" style="background: #f0f4f8;">
+    <div class="container">
+        <div class="section-header" data-aos="fade-up">
+            <h2>ማድዓ - የአፋር ባህላዊ ሕግ ሥርዓት</h2>
+            <p class="section-subtitle">የአፋር ባህላዊ ህግ በአጠቃላይ <span style="color: #2c5f7c; font-style: bold;"> አፋሬ/Afare </span> ይባላል።</p>
+            <div class="title-divider"></div>
+        </div>
+
+        <!-- Single Intro Card (like screenshot) -->
+        <div class="madqa-intro-card" data-aos="fade-up">
+            <div class="card-title">
+                <i class="fas fa-gavel"></i>
+                <h3>የአፋሬ-ማድዓ - Afarre-Mada'a</h3>
+            </div>
+            <div class="card-badge">አምስቱም የአፋር ባህላዊ ሕጎች (ማድዓዎች) ዝርዝር አሰራር</div>
+            
+            <div class="card-content">
+                <p>የአፋር ህዝብ የራሱ የሆነ የባህላዊ የዕርቅ መንገድ አለው። <br>
+                በዚህ ፅሁፍ የአፋር መልከአ ምድር፤ የአፋር ብሄር ብሄረሰቦች የሚጠቀሙበት ባህላዊ የዕርቅ ስርአትን፤ የአፋርን
+                ባህላዊ የዕርቅ ክንውንን፤ አሁናዊ ትግበራውን፤ እንዲሁም የባህላዊ የዕርቅ ስርአቱ ያጋጠመውን እክልና የመፍትሄ ሀሳብ
+                እንደሚከተለው ይቀርባል፡፡
+                </p>
+            </div>
+            <button class="read-more-btn" id="openMadqaModal">
+                ዝርዝር ለማየት <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== MADQA MODAL (Amharic Version from PDF) ==================== -->
+<div id="madqaModal" class="madqa-modal">
+    <div class="modal-container">
+        <div class="modal-header">
+            <div class="modal-title">
+                <i class="fas fa-book-open"></i>
+                <h2>ማድዓ - የአፋር ባህላዊ ሕግ</h2>
+            </div>
+            <button class="modal-close">&times;</button>
+        </div>
+        <div class="modal-body" id="modalBody">
+            <!-- Full Amharic Content from PDF -->
+            <div class="madqa-full-content">
+                
+                <!-- Title Section -->
+                <div class="content-header">
+                    <h3>የአፋሬ-ማድዓ - Afarre-Mada'a</h3>
+                    <p class="subtitle">አምስቱም የአፋር ባህላዊ ሕጎች (ማድዓዎች) አሰራር ዝርዝር </p>
+                </div>
+
+                <!-- Section 1: Introduction -->
+                <div class="content-section">
+                    <h4>መግቢያ</h4>
+                    <p>የአፋር ባህላዊ ሕግ "ማድዓ" ለዘመናት በቃል ሲተላለፍ የቆየ፣ ከጋብቻና ውርስ እስከ ከባድ ወንጀሎች እንዲሁም የተፈጥሮ ሀብት (ውኃና ሳር) አጠቃቀም ድረስ ሁሉንም የሕይወት ዘርፎች የሚገዛ ሁሉን አቀፍ ስርዓት ነው፡፡ <br>
+                    እነዚህ ባህላዊ ህጎች ከነበሩበት ሰብስቦ በበጽሁፍ ማስቀመጥ አስፈለገ፡፡ <br>
+                    የመሰባሰቡ ሂደት በሁለት አይነት መንገድ የተካሄደ ሲሆን ይህም ለ7 ተከታታይ አመታት ተካሂዷል፡፡ <br>
+                    ይህም ከ2000 ዓ.ም እስከ 2006 ዓ.ም ድረስ ነበር፡፡
+                    </p>
+                </div>
+
+                <!-- Section 2: Five Madqa Laws -->
+                <div class="content-section">
+                    <h4>አምስቱ የአፋር ባህላዊ ህጎች </h4>                    
+                    <div class="law-grid">
+                        <div class="law-item">
+                            <strong>1. ቡርዒሊ ማድዓ</strong>
+                            <p>በኤርትራ ውስጥ ኢዲ በተባለ ቦታ ሊዩ ስሙ ማድዓህ ኣላይቶ (የህግ አላይቶ/ዛፍ) በተባለ ቦታ የተነደፈ ሲሆን
+                                በኤርትራ፣ በአፋር ክልል ዞን 2 እና ዞን 4 አከባቢዎች አግልግሎት ላይ ይውላል።</p>
+                        </div>
+                        <div class="law-item">
+                            <strong>2. ቡዲቶ ባዲህ ማድዓ</strong>
+                            <p>ሞጎሮስና ዳቡ መካከል በሚገኝ ረኩብ ሀዳ በተባለ ቦታ የተነደፈ ሲሆን
+                                በኤርትራና በአፋር ክልል ዞን 1፣ ዞን 3 ዞን 4፣ እና ዞን 5 አከባቢዎች አግልግሎት ላይ ይውላል።
+                            </p>
+                        </div>
+                        <div class="law-item">
+                            <strong>3. አፍኪዐክ ማዓዲህ ማድዓ</strong>
+                            <p>ከአይሳኢታ ዋላዓሳን በተባለ ቦታ የተነደፈ ሲሆን በአፋር ክልል ዞን 1፣ ዞን 4 እና ዞን 5 አከባቢዎች አግልግሎት ላይ ይውላል። </p>
+                        </div>
+                        <div class="law-item">
+                            <strong>4. ባዶይታ መላህ ማድዓ</strong>
+                            <p>አዳአር ወረዳ ቴውኦ በተባለ ቦታ የተነደፈ ሲሆን በአፋር ክልል ዞን 5 አከባቢዎች አግልግሎት ላይ ይውላል።</p>
+                        </div>
+                        <div class="law-item">
+                            <strong>5. ዴብኔክ ዌኢሚህ ማድዓ</strong>
+                            <p>በዌኢሚ ወንዝ አዳይሉ በተባለ ቦታ የተነደፈ ሲሆን በጅቡቲና አፋር ክልል ዞን 3 አካባቢ አግልግሎት ላይ ይውላል።</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 3: Nature and Characteristics -->
+                <div class="content-section">
+                    <h4>የባህላዊ ህጉ ምንነትና ባህሪያት</h4>
+                    <p>የአፋር ባህላዊ ህግ ትርጉም ሲንመለከት የቅጣት ውሳኔ የሚወሰነው በሁለት መሰረታዊ ነገሮች ላይ ነው፡፡ <br> እነሱም "የተከላከሉ ነገሮች ፈጽሞ መገኝትና ፈጽም የተባሉት ነገር ፋጽሞ አለመገኘት" ናቸው፡፡</p>
+                    
+                    <h5>ልዩ ባህሪያት</h5>
+                    <ul>
+                        <li><strong>1.</strong> አጥፊው ሳይያዝ ወይም ሳይታሰር መቅጣት መቻሉ</li>
+                        <li><strong>2.</strong> አውቆ መፈጸሙና ሳያውቅ መፈጸሙን ለይቶ መቅጣት</li>
+                        <li><strong>3.</strong> ጥፋት መፈጸሙን እያዩ ያለመከልከል (እያዩ ማለፍ) ያስቀጣል</li>
+                        <li><strong>4.</strong> አጥፍው ብቻ ሳይሆን የአጥፊው ጎሳ በሙሉ ተጠያቂ የሚያድርግ የጋራ ሃላፊነትና ተጠያቂነት የሚጥል መሆኑ</li>
+                        <li><strong>5.</strong> የፍርድ ሂደቱን ከህጻናትና ሴቶች በስተቀር ማንኛውም ሰው ችሎቱን መታደም ወይም ሀሳብ መስጠት ይችላል</li>
+                        <li><strong>6.</strong> ካሳ በእንስሳት ይከፈላል (ህይወት ባለው በእንስሳት እንጂ በገንዘብ አይደለም)</li>
+                    </ul>
+                </div>
+
+                <!-- Section 4: Court Process (Shengo) -->
+                <div class="content-section">
+                    <h4>የሽምግልና ሂደት (ሸንጎ)</h4>
+                    <ol>
+                        <li>አቤቱታ ይቀርባል</li>
+                        <li>አቤቱታ አቅራቢው ትልቅ ሰው ከሆነ የፍርድ ቀን ይወሰናል፤ ልጅ ከሆነ ዋስ/ተጠሪ አምጣ ይባላል</li>
+                        <li>ለቀረበው አቤቱታ ቀን ይቆረጣል</li>
+                        <li>የችሎት(ሸንጎ) ቀንና ቦታ ይሰየማል</li>
+                        <li>ሸንጎ ሲቀመጡ ምግብና ውሃ አቤቱታ አቅራቢው ይሸፍናል</li>
+                        <li>የመናገር እድል በመጀመሪያ ለአቤቱታ አቅራቢ ይሰጣል</li>
+                        <li>ቀጥሎ ለተከሳሽ ወገን እድል ይሰጣል</li>
+                        <li>ውሳኔ ከተሰጠ በኋላ በፋቲሃ (በዱግ) ይዛጋል</li>
+                    </ol>
+                </div>
+
+                <!-- Section 5: Life Compensation (Diyat) -->
+                <div class="content-section">
+                    <h4>የህይወት ካሳ ክፍያ (ዲያት)</h4>
+                    <div class="compensation-box">
+                        <div class="comp-row">
+                            <span>ወንድ:</span>
+                            <strong>100 ግመል</strong>
+                        </div>
+                        <div class="comp-row">
+                            <span>ሴት:</span>
+                            <strong>50 ግመል</strong>
+                        </div>
+                        <div class="comp-row">
+                            <span>እርጉዝ ሴት:</span>
+                            <strong>100 ግመል + 50 ግመል (ለማደጉ ሕጻን)</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 6: Body Parts Compensation -->
+                <div class="content-section">
+                    <h4>የሰውነት አካላት ካሳ (ዲክሃ)</h4>
+                    <div class="compensation-grid">
+                        <div class="comp-item">
+                            <span>ሁለት አይን:</span>
+                            <strong>50 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>ሁለት እግር:</span>
+                            <strong>50 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>ሁለት እጅ:</span>
+                            <strong>50 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>የወንድ ብልት:</span>
+                            <strong>50 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>ምላስ:</span>
+                            <strong>50 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>አፍንጫ:</span>
+                            <strong>12 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>አውራ ጣት:</span>
+                            <strong>12 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>ሌሎች ጣቶች:</span>
+                            <strong>10 ከብት</strong>
+                        </div>
+                        <div class="comp-item">
+                            <span>ጥርስ:</span>
+                            <strong>2 ከብት</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section 7: Punishable Offenses -->
+                <div class="content-section">
+                    <h4>የሚስቀጡ ጥፋቶች</h4>
+                    <div class="offenses-grid">
+                        <div class="offense-item">
+                            <strong>ድብደባ</strong>
+                            <p>ያለ መሳሪያ - 1 ከብት<br>በመሳሪያ - 12 ከብት</p>
+                        </div>
+                        <div class="offense-item">
+                            <strong>ሌብነት/ዘረፋ</strong>
+                            <p>12 ከብት + እቃው</p>
+                        </div>
+                        <div class="offense-item">
+                            <strong>ቃጠሎ (ቤት)</strong>
+                            <p>12 ከብት</p>
+                        </div>
+                        <div class="offense-item">
+                            <strong>ንክህ ያለት ሴት መድፈር</strong>
+                            <p>14 ከብት + 40 ፍየል</p>
+                        </div>
+                        <div class="offense-item">
+                            <strong>የደረሰች ገረድ መድፈር</strong>
+                            <p>12 ከብት</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Section 8: Homicide -->
+                <div class="content-section">
+                    <h4>ህይወት ማጥፋት ወንጀል (ቢሉ)</h4>
+                    <p>አፋር በአፋር እጅ ከተገደለ ገዳይ ጎሳ <strong>"ሜግሎ"</strong> ተብሎ ሸሽት ይገባሉ፡፡ ሜግሎ ማለት በተደረገው ግድያ እልባት እስከሚሰጥ ድረስ ገዳይና የገዳይ ጎሳ አባላት ወደ ገላልተኛ ጎሳ ዘንድ በመሄድ መጠላል ማለት ነው፡፡</p>
+                </div>
+
+                <!-- Section 9: Sources -->
+                <div class="content-section sources">
+                    <h4>ምንጮች</h4>
+                    <p>ይህ መረጃ የተሰበሰበው ከሚከተሉት የአፋር ሽማግሌዎች ነው፡-</p>
+                    <ul>
+                        <li>አቶ መህመድ አመር /ለከአይታ/</li>
+                        <li>አቶ በርከት መህመድ</li>
+                        <li>አቶ ኢብራሄም ህመድ</li>
+                        <li>አቶ ሸሂም መሀመድ</li>
+                    </ul>
+                      
+                    <p class="note">ማስታወሻ፡- <!--ከአምስቱ ባህላዊ ህጎች ቡርኢሊ ህግና ከዴብኔክ ዌኢማ ህግ ጎበአድ ቅርንጫፍ ውጭ ያሉት ክፍያ በከብት የሚተመን ሲሆን በቡርኢሊ ህግ ደግሞ ክፍያ በሴት ግልገል ይተመናል፡፡ --></p>
+                
+                </div>
+
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="modal-close-btn">ዝጋ</button>
+        </div>
+    </div>
+</div>
+    
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>ስለ አፋር ባህል ድህረ-ገፅ</h5>
+                    <p style="color: #f0f4f8;">በአፍሪካ ቀንድ ውስጥ የሚገኙትን የአፋር ሕዝቦች የበለጸገ የባህል ቅርስ ለመጠበቅ፣ ለመመዝገብ እና ለማጋራት ቁርጠኛ።</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5>ልዩ ልዩ ሊንኮች</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">ወደ መነሻ ገጽ</a></li>
+                        <li><a href="culture.html">ባህል</a></li>
+                        <li><a href="customs.html">ባህላዊ ህግ</a></li>
+                        <li><a href="/am/gallery.html">ፎቶ ጋላሪ</a></li>
+                    </ul>
+                </div>
+               
+                <div class="col-lg-4 col-md-4 mb-4">
+                    <h5>ይፃፉልን</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> ሰመራ አፋር ኢትዮጲያ</li>
+                        <li><i class="fas fa-envelope me-2"></i>info.afarculture@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p style="color: #c2b280;">©2024 የአፋር ባህል | መብቱ በህግ የተጠበቀ ነው።</p>
+                <p style="font-size: 0.9rem; color: #c2b280;">የበለፀጉ የአፋርን ባህልና ቅርስን ለማስተዋወቅ፣ ለመጠበቅና ለቀጣይ ትውልድ  ለማስተላለፍ የተነደፈ ድህርገፅ ነው።</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+   
+    <!-- ============================================== -->
+    <!-- AMHARIC MADA'A POPUP MODAL                       -->
+    <!-- ============================================== -->
+    <div class="modal-overlay" id="amharicMadaaModal" onclick="closeAmharicMadaaModal()">
+        <div class="amharic-modal-container" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeAmharicMadaaModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="amharic-modal-header">
+                
+                <div class="amharic-modal-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <h2>የአፋር ማዳአ - ባህላዊ ህግ</h2>
+                <p>አምስቱ የአፋር ማዳአ ስሪቶች አጠቃላይ እይታ</p>
+            </div>
+            
+            <div class="amharic-modal-body">
+                
+                <div class="amharic-section">
+                    <h3><i class="fas fa-globe-africa me-2"></i>መግቢያ</h3>
+                    <p>የአፋር ህዝብ በአፍሪካ ቀንድ በሶስት ሀገራት ውስጥ ይኖራል፦ ኢትዮጵያ፣ ኤርትራ እና ጅቡቲ። የአፋር ማዳአ (ባህላዊ ህግ) አምስት የተለያዩ ስሪቶች ያሉት ሲሆን፣ እያንዳንዳቸው በተለያዩ ክልሎች እና በተለያዩ ታሪካዊ ተጽእኖዎች ስር ተዘጋጅተዋል።</p>
+                </div>
+                
+                <div class="amharic-section">
+                    <h3><i class="fas fa-scroll me-2"></i>አምስቱ የአፋር ማዳአ ስሪቶች</h3>
+                    
+                    <div class="amharic-version">
+                        <h4>1. ቡርቂሊ ማድቃ</h4>
+                        <p><strong>ክልል፦</strong> ኤርትራ፣ ሰሜን ኢትዮጵያ</p>
+                        <p><strong>ካሳ፦</strong> በግመል የሚከፈል</p>
+                    </div>
+                    
+                    <div class="amharic-version">
+                        <h4>2. ቡኽሁቶ ማድቃ</h4>
+                        <p><strong>ክልል፦</strong> ኤርትራ፣ ኢትዮጵያ</p>
+                        <p><strong>ካሳ፦</strong> በፍየልና በግ የሚከፈል</p>
+                    </div>
+                    
+                    <div class="amharic-version">
+                        <h4>3. አፍኪቀክ ማቃድ</h4>
+                        <p><strong>ክልል፦</strong> አውሲ ራሱ፣ ጋቢ ራሱ</p>
+                        <p><strong>ካሳ፦</strong> ባህላዊ ካሳ</p>
+                    </div>
+                    
+                    <div class="amharic-version">
+                        <h4>4. ባዶይታ መኤላህ ማድቃ</h4>
+                        <p><strong>ክልል፦</strong> ቻሪ ራሱ</p>
+                        <p><strong>ካሳ፦</strong> ዘመናዊ መላመድ</p>
+                    </div>
+                    
+                    <div class="amharic-version">
+                        <h4>5. ደብነክ ወቂማ</h4>
+                        <p><strong>ክልል፦</strong> ጅቡቲ፣ ኢትዮጵያ</p>
+                        <p><strong>ካሳ፦</strong> ድብልቅ የእንስሳት ካሳ</p>
+                    </div>
+                </div>
+                
+                <div class="amharic-section">
+                    <h3><i class="fas fa-star me-2"></i>ዋና ዋና መርሆዎች</h3>
+                    <ul>
+                        <li><strong>እርቅ (ማብላ)፦</strong> ዋናው ግብ ቅጣት ሳይሆን ሰላምና ስምምነትን መመለስ ነው</li>
+                        <li><strong>ካሳ (ጉማ)፦</strong> በደሎች በካሳ ክፍያ ይቀጣሉ</li>
+                        <li><strong>የጋራ ኃላፊነት፦</strong> ጎሳው ለአባላቱ ድርጊት ኃላፊነቱን ይወስዳል</li>
+                        <li><strong>የሽማግሌዎች ስልጣን፦</strong> ውሳኔዎች በተከበሩ ሽማግሌዎች ምክር ቤት ይሰጣሉ</li>
+                    </ul>
+                </div>
+                
+                <div class="amharic-section">
+                    <h3><i class="fas fa-balance-scale me-2"></i>የካሳ መጠኖች (ምሳሌ)</h3>
+                    <table class="amharic-table">
+                        <thead>
+                            <tr><th>ጥፋት</th><th>ካሳ</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>ግድያ (ያልታሰበ)</td><td>100 ግመል</td></tr>
+                            <tr><td>ግድያ (ታስቦ)</td><td>100 ግመል + ስደት</td></tr>
+                            <tr><td>ዓይን ማጣት</td><td>50 ግመል</td></tr>
+                            <tr><td>እጅ/እግር ማጣት</td><td>50 ግመል</td></tr>
+                            <tr><td>አጥንት መሰበር</td><td>10-30 ግመል</td></tr>
+                            <tr><td>ስርቆት</td><td>መመለስ + 2-4x</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="table-note">ማስታወሻ፦ እነዚህ ግምታዊ ዋጋዎች ናቸው። ትክክለኛው ካሳ እንደ ክልሉና እንደ ሁኔታው ሊለያይ ይችላል።</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+        
+        /// ==================== MADQA MODAL ====================
+document.addEventListener('DOMContentLoaded', function() {
+    const modal = document.getElementById('madqaModal');
+    const openBtn = document.getElementById('openMadqaModal');
+    const closeBtns = document.querySelectorAll('.modal-close, .modal-close-btn');
+    
+    // Open modal
+    if (openBtn) {
+        openBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        });
+    }
+    
+    // Close modal function
+    function closeModal() {
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+    
+    // Add close event to all close buttons
+    closeBtns.forEach(btn => {
+        btn.addEventListener('click', closeModal);
+    });
+    
+    // Close when clicking outside modal
+    window.addEventListener('click', function(e) {
+        if (e.target === modal) {
+            closeModal();
+        }
+    });
+    
+    // Close with Escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal.style.display === 'block') {
+            closeModal();
+        }
+    });
+});
+    </script>
+</body>
+</html>
